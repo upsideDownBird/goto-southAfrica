@@ -1,0 +1,194 @@
+{
+  "title": "南非双人自驾行程",
+  "overview": "约翰内斯堡 → 克鲁格国家公园 → 伊丽莎白港 → 花园大道 → 开普敦 → N1自驾返回约堡 → 新加坡 → 重庆",
+  "days": [
+    {
+      "day": 2,
+      "title": "约翰内斯堡 → 克鲁格国家公园",
+      "distance": "约 550km / 6h",
+      "activities": [
+        "上午出发，经 Paul Kruger Gate 入园",
+        "傍晚轻松自驾 Safari，看日落"
+      ],
+      "accommodation": "Radisson"
+    },
+    {
+      "day": 3,
+      "title": "克鲁格国家公园（南部区域）",
+      "distance": null,
+      "activities": [
+        "清晨自驾 Safari：Sabie River、Lake Panic",
+        "中午营地休息，下午继续寻动物",
+        "徒步：园区内简易步道"
+      ],
+      "accommodation": "Skukuza 营地"
+    },
+    {
+      "day": 4,
+      "title": "克鲁格国家公园（中部区域）",
+      "distance": null,
+      "activities": [
+        "自驾 H1-2 主路、Letaba 区域",
+        "参观大象博物馆，Olifants River 观景"
+      ],
+      "accommodation": "Skukuza 营地"
+    },
+    {
+      "day": 5,
+      "title": "克鲁格国家公园（徒步日）",
+      "distance": null,
+      "activities": [
+        "上午：公园官方向导丛林徒步（2–3h）",
+        "下午：Lower Sabie 休闲游猎"
+      ],
+      "accommodation": "Kapama"
+    },
+    {
+      "day": 6,
+      "title": "克鲁格国家公园（东部深度）",
+      "distance": null,
+      "activities": [
+        "全天 Lower Sabie 环线，重点寻找五霸",
+        "整理行李，为次日南下做准备"
+      ],
+      "accommodation": "Kapama"
+    },
+    {
+      "day": 7,
+      "title": "克鲁格 → 伊丽莎白港",
+      "distance": "约 990km / 9h",
+      "activities": [
+        "全天南下，中途简单午餐、休息",
+        "傍晚抵达入住"
+      ],
+      "accommodation": "伊丽莎白港"
+    },
+    {
+      "day": 8,
+      "title": "伊丽莎白港 → 莫塞尔湾",
+      "distance": "约 300km / 3.5h",
+      "activities": [
+        "花园大道起点",
+        "徒步：St. Blaize Trail 海岸悬崖徒步"
+      ],
+      "accommodation": "莫塞尔湾"
+    },
+    {
+      "day": 9,
+      "title": "莫塞尔湾 → Wilderness → 克尼斯纳",
+      "distance": "约 160km / 2h",
+      "activities": [
+        "徒步：Half-Collared Kingfisher 森林溪流徒步",
+        "下午游览 Knysna Heads 岬角"
+      ],
+      "accommodation": "克尼斯纳"
+    },
+    {
+      "day": 10,
+      "title": "克尼斯纳 → 普利登堡湾",
+      "distance": "约 50km / 1h",
+      "activities": [
+        "徒步：Robberg Nature Reserve 半岛海景环线"
+      ],
+      "accommodation": "普利登堡湾"
+    },
+    {
+      "day": 11,
+      "title": "普利登堡湾 → 齐齐卡马",
+      "distance": "约 70km / 1h",
+      "activities": [
+        "徒步：Storm's River Mouth 悬索桥峡谷徒步"
+      ],
+      "accommodation": "齐齐卡马"
+    },
+    {
+      "day": 12,
+      "title": "齐齐卡马 → 奥茨胡恩",
+      "distance": "约 300km / 4h",
+      "activities": [
+        "进入小卡鲁高原，途经山脉风光",
+        "可选：Cango Caves 溶洞轻徒步"
+      ],
+      "accommodation": "奥茨胡恩"
+    },
+    {
+      "day": 13,
+      "title": "奥茨胡恩 → 赫曼努斯",
+      "distance": "约 300km / 4h",
+      "activities": [
+        "走 R62 风景公路，途经酒庄区",
+        "傍晚赫曼努斯海岸散步"
+      ],
+      "accommodation": "赫曼努斯"
+    },
+    {
+      "day": 14,
+      "title": "赫曼努斯 → 开普敦",
+      "distance": "约 120km / 2h",
+      "activities": [
+        "抵达开普敦",
+        "徒步：信号山轻徒步 + 日落"
+      ],
+      "accommodation": "开普敦"
+    },
+    {
+      "day": 15,
+      "title": "开普敦半岛一日",
+      "distance": null,
+      "activities": [
+        "好望角自然保护区 → 企鹅滩 → 查普曼峰公路",
+        "傍晚徒步：狮头山日落徒步"
+      ],
+      "accommodation": "开普敦"
+    },
+    {
+      "day": 16,
+      "title": "开普敦市区 & 桌山",
+      "distance": null,
+      "activities": [
+        "桌山（徒步或缆车 + 山顶步道）",
+        "下午 V&A Waterfront、坎普斯湾"
+      ],
+      "accommodation": "开普敦"
+    },
+    {
+      "day": 17,
+      "title": "开普敦 → 酒庄小镇一日",
+      "distance": null,
+      "activities": [
+        "斯泰伦博斯 / 法国小镇品酒、逛庄园",
+        "轻松林间步道，休闲为主"
+      ],
+      "accommodation": "开普敦"
+    },
+    {
+      "day": 18,
+      "title": "开普敦 → 科尔斯伯格（Colesberg）",
+      "distance": "约 750km / 8h",
+      "activities": [
+        "N1 主线北上，穿越卡鲁高原",
+        "中途休息、加油、简餐"
+      ],
+      "accommodation": "科尔斯伯格"
+    },
+    {
+      "day": 19,
+      "title": "科尔斯伯格 → 约翰内斯堡 → 返程",
+      "distance": "约 650km / 7h",
+      "activities": [
+        "下午抵达约堡，机场还车",
+        "乘机经新加坡转机返回重庆",
+        "行程结束"
+      ],
+      "accommodation": null
+    }
+  ],
+  "tips": {
+    "车型": "全程 SUV 更舒适稳妥",
+    "加油": "城镇加满，尽量不亮灯行驶",
+    "徒步": "防晒帽、徒步鞋、水、少量零食",
+    "克鲁格": "早晚动物活跃，中午休息",
+    "花园大道": "弯道多，慢行观景更舒服",
+    "开普敦→约堡 N1": "路况好，适合长途自驾"
+  }
+}

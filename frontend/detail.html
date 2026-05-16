@@ -1,0 +1,1351 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>路线详情 - 南非旅游助手</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <script src="lib/vue.global.prod.js"></script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Helvetica Neue', Helvetica, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif;
+      background: #f0f2f5;
+      min-height: 100vh;
+      color: #303133;
+    }
+
+    /* Header */
+    .page-header {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .page-header h1 { font-size: 18px; font-weight: 600; }
+    .page-header a {
+      color: white;
+      text-decoration: none;
+      font-size: 13px;
+      opacity: 0.85;
+      padding: 6px 14px;
+      border-radius: 6px;
+      transition: opacity 0.2s;
+    }
+    .page-header a:hover { opacity: 1; background: rgba(255,255,255,0.15); }
+
+    /* Main container */
+    .detail-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+
+    /* Title card */
+    .title-card {
+      background: white;
+      border-radius: 16px;
+      padding: 32px;
+      margin-bottom: 24px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+      text-align: center;
+    }
+    .title-card h2 {
+      font-size: 28px;
+      font-weight: 700;
+      color: #303133;
+      margin-bottom: 8px;
+    }
+    .title-card .subtitle {
+      font-size: 15px;
+      color: #909399;
+      margin-bottom: 20px;
+    }
+
+    /* Info bar */
+    .info-bar {
+      display: flex;
+      justify-content: center;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+    .info-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      color: #606266;
+    }
+    .info-item .icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+    }
+    .info-item .icon.blue { background: #ecf5ff; }
+    .info-item .icon.green { background: #f0f9eb; }
+    .info-item .icon.orange { background: #fdf6ec; }
+    .info-item .icon.purple { background: #f4ecff; }
+    .info-item .label { font-size: 12px; color: #c0c4cc; }
+    .info-item .value { font-size: 16px; font-weight: 600; color: #303133; }
+
+    /* Two-column layout */
+    .main-grid {
+      display: grid;
+      grid-template-columns: 1fr 380px;
+      gap: 24px;
+      align-items: start;
+    }
+    @media (max-width: 900px) {
+      .main-grid { grid-template-columns: 1fr; }
+    }
+
+    /* Day cards */
+    .day-cards { display: flex; flex-direction: column; gap: 12px; }
+    .day-card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+      border-left: 4px solid #667eea;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .day-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+    }
+    .day-card .day-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .day-badge {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 12px;
+      white-space: nowrap;
+    }
+    .day-route {
+      font-size: 16px;
+      font-weight: 600;
+      color: #303133;
+    }
+    .day-stats {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .day-stat {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 13px;
+      color: #909399;
+    }
+    .day-stat .num { font-weight: 600; color: #606266; }
+    .day-detail {
+      font-size: 13px;
+      color: #909399;
+      line-height: 1.8;
+    }
+    .day-detail .altitude-info {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: #fdf6ec;
+      color: #e6a23c;
+      padding: 2px 8px;
+      border-radius: 8px;
+      font-size: 12px;
+      margin-top: 4px;
+    }
+    .day-detail .spots-info {
+      margin-top: 6px;
+    }
+    .day-detail .spots-tag {
+      display: inline-block;
+      background: #f0f9eb;
+      color: #67c23a;
+      padding: 2px 8px;
+      border-radius: 8px;
+      font-size: 12px;
+      margin: 2px 4px 2px 0;
+    }
+    .day-detail .overnight {
+      margin-top: 6px;
+      color: #667eea;
+      font-weight: 500;
+    }
+    .day-card.highlight { border-left-color: #e6a23c; background: #fffbf5; }
+    .day-card.buffer { border-left-color: #67c23a; }
+
+    /* Right sidebar */
+    .sidebar { display: flex; flex-direction: column; gap: 16px; }
+
+    /* Section card */
+    .section-card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    }
+    .section-card h3 {
+      font-size: 16px;
+      font-weight: 600;
+      color: #303133;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Highlights */
+    .highlight-list { list-style: none; }
+    .highlight-list li {
+      padding: 8px 0;
+      font-size: 13px;
+      color: #606266;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      line-height: 1.5;
+    }
+    .highlight-list li::before {
+      content: '✓';
+      color: #67c23a;
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    /* Elevation chart */
+    .elevation-chart {
+      width: 100%;
+      height: 200px;
+    }
+
+    /* Schedule table */
+    .schedule-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+    }
+    .schedule-table th {
+      background: #f5f7fa;
+      padding: 8px 6px;
+      text-align: center;
+      font-weight: 600;
+      color: #909399;
+      border-bottom: 2px solid #ebeef5;
+    }
+    .schedule-table td {
+      padding: 8px 6px;
+      text-align: center;
+      color: #606266;
+      border-bottom: 1px solid #f0f0f0;
+    }
+    .schedule-table tr:hover td { background: #fafafa; }
+
+    /* Notes */
+    .note-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      padding: 8px 0;
+      font-size: 13px;
+      color: #606266;
+      line-height: 1.5;
+    }
+    .note-item .warn-icon {
+      color: #e6a23c;
+      font-size: 16px;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    /* Road legend */
+    .road-legend {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .road-legend-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      color: #606266;
+    }
+    .road-line {
+      width: 40px;
+      height: 4px;
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+    .road-line.good { background: #67c23a; }
+    .road-line.normal { background: #409eff; }
+    .road-line.rough { background: #e6a23c; }
+    .road-line.danger { background: #f56c6c; }
+
+    /* Road breakdown */
+    .road-breakdown {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .road-stat {
+      text-align: center;
+      flex: 1;
+      min-width: 70px;
+    }
+    .road-stat .val {
+      font-size: 18px;
+      font-weight: 700;
+      color: #303133;
+    }
+    .road-stat .lbl {
+      font-size: 11px;
+      color: #c0c4cc;
+      margin-top: 2px;
+    }
+
+    /* Tip */
+    .tip-box {
+      background: linear-gradient(135deg, #fdf6ec, #fef0e6);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-top: 16px;
+      font-size: 13px;
+      color: #e6a23c;
+      line-height: 1.6;
+    }
+
+    /* Route Map */
+    .route-map-section {
+      background: white;
+      border-radius: 16px;
+      margin-bottom: 24px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+      overflow: hidden;
+    }
+    .route-map-section h3 {
+      font-size: 16px;
+      font-weight: 600;
+      color: #303133;
+      padding: 16px 24px 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .route-map-container {
+      position: relative;
+      width: 100%;
+      height: 420px;
+      background: #0a1520;
+      overflow: hidden;
+    }
+    .route-map-container canvas {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+    .route-map-container svg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+    .map-loading {
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #4a7088;
+      font-size: 14px;
+      background: #0a1520;
+    }
+
+    /* Footer */
+    .page-footer {
+      text-align: center;
+      padding: 24px;
+      color: #c0c4cc;
+      font-size: 12px;
+    }
+
+    /* Passes list */
+    .pass-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 0;
+      border-bottom: 1px solid #f5f5f5;
+      font-size: 13px;
+    }
+    .pass-item:last-child { border-bottom: none; }
+    .pass-name { color: #303133; font-weight: 500; }
+    .pass-alt { color: #909399; }
+    .pass-risk {
+      padding: 2px 8px;
+      border-radius: 8px;
+      font-size: 11px;
+      font-weight: 600;
+    }
+    .risk-高 { background: #fef0f0; color: #f56c6c; }
+    .risk-中 { background: #fdf6ec; color: #e6a23c; }
+    .risk-低 { background: #f0f9eb; color: #67c23a; }
+
+    /* Included spots */
+    .spots-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .spot-chip {
+      background: #f0f2f5;
+      color: #606266;
+      padding: 4px 10px;
+      border-radius: 12px;
+      font-size: 12px;
+    }
+
+    /* Back button */
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: rgba(255,255,255,0.15);
+      color: white;
+      border: none;
+      padding: 6px 14px;
+      border-radius: 6px;
+      font-size: 13px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .back-btn:hover { background: rgba(255,255,255,0.25); }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <!-- Header -->
+    <div class="page-header">
+      <h1>路线详情</h1>
+      <div>
+        <a href="chat.html" class="back-btn">← 返回对话</a>
+        <a href="#" @click.prevent="viewOnMap" class="back-btn" style="margin-left:8px;">在地图上查看</a>
+      </div>
+    </div>
+
+    <div v-if="route" class="detail-container">
+      <!-- Title Card -->
+      <div class="title-card">
+        <h2>{{ routeTitle }}</h2>
+        <div class="subtitle">{{ routeSubtitle }}</div>
+        <div class="info-bar">
+          <div v-if="route.total_km > 0" class="info-item">
+            <div class="icon blue">🗺️</div>
+            <div>
+              <div class="label">总里程</div>
+              <div class="value">约{{ Math.round(route.total_km) }}km</div>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="icon green">📅</div>
+            <div>
+              <div class="label">{{ isTravelData ? '总天数' : '建议时长' }}</div>
+              <div class="value">{{ route.total_days }}天</div>
+            </div>
+          </div>
+          <div v-if="route.elevation && route.elevation.max_altitude > 0" class="info-item">
+            <div class="icon orange">⛰️</div>
+            <div>
+              <div class="label">最高海拔</div>
+              <div class="value">{{ Math.round(route.elevation.max_altitude) }}m</div>
+            </div>
+          </div>
+          <div v-if="route.total_score > 0" class="info-item">
+            <div class="icon purple">⭐</div>
+            <div>
+              <div class="label">综合评分</div>
+              <div class="value">{{ route.total_score.toFixed(1) }}</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Route Map -->
+      <div v-if="route.nodes && route.nodes.length >= 2" class="route-map-section">
+        <h3>🗺️ 路线地图</h3>
+        <div class="route-map-container" id="route-map-container">
+          <canvas id="route-map-canvas"></canvas>
+          <svg id="route-map-svg" xmlns="http://www.w3.org/2000/svg"></svg>
+          <div class="map-loading" id="route-map-loading">加载地图数据中...</div>
+        </div>
+      </div>
+
+      <!-- Main Grid -->
+      <div class="main-grid">
+        <!-- Left: Day Cards -->
+        <div class="day-cards">
+          <div
+            v-for="dp in route.daily_plans"
+            :key="dp.day"
+            :class="['day-card', dp.max_altitude > 4000 ? 'highlight' : '', isBufferDay(dp) ? 'buffer' : '']"
+          >
+            <div class="day-header">
+              <span class="day-badge">D{{ dp.day }}</span>
+              <span class="day-route">{{ isTravelData ? (dp.title || dp.end_place || '') : (dp.start_place + ' → ' + dp.end_place) }}</span>
+            </div>
+            <div class="day-stats">
+              <div v-if="dp.km > 0" class="day-stat">
+                🚗 <span class="num">{{ Math.round(dp.km) }}km</span>
+              </div>
+              <div v-if="dp.hours > 0" class="day-stat">
+                ⏱ <span class="num">{{ dp.hours }}h</span>
+              </div>
+              <div v-if="isTravelData && dp.distance" class="day-stat">
+                🚗 <span class="num">{{ dp.distance }}</span>
+              </div>
+            </div>
+            <div class="day-detail">
+              <div v-if="dp.max_altitude > 0" class="altitude-info">
+                海拔最高 {{ Math.round(dp.max_altitude) }}m
+                <span v-if="dp.max_altitude_point"> ({{ dp.max_altitude_point }})</span>
+              </div>
+              <div v-if="dp.spots_visited && dp.spots_visited.length" class="spots-info">
+                <span class="spots-tag" v-for="s in dp.spots_visited" :key="s">{{ s }}</span>
+              </div>
+              <div v-if="dp.passes && dp.passes.length" style="margin-top:6px;">
+                <span v-for="p in dp.passes" :key="p.name" style="font-size:12px; color:#909399;">
+                  翻越 {{ p.name }}({{ Math.round(p.altitude) }}m)&nbsp;
+                </span>
+              </div>
+              <div v-if="dp.overnight_place" class="overnight">
+                🏨 住宿: {{ dp.overnight_place }}
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Sidebar -->
+        <div class="sidebar">
+          <!-- Highlights -->
+          <div class="section-card">
+            <h3>✨ 行程亮点</h3>
+            <ul class="highlight-list">
+              <li v-for="(h, i) in highlights" :key="i">{{ h }}</li>
+            </ul>
+          </div>
+
+          <!-- Elevation Chart -->
+          <div v-if="!isTravelData" class="section-card">
+            <h3>📈 海拔变化</h3>
+            <canvas ref="elevCanvas" class="elevation-chart"></canvas>
+          </div>
+
+          <!-- Travel Tips -->
+          <div v-if="isTravelData && route.travel_tips && Object.keys(route.travel_tips).length" class="section-card">
+            <h3>💡 实用贴士</h3>
+            <ul class="highlight-list">
+              <li v-for="(val, key) in route.travel_tips" :key="key">{{ key }}：{{ val }}</li>
+            </ul>
+          </div>
+
+          <!-- Passes -->
+          <div v-if="route.passes && route.passes.length" class="section-card">
+            <h3>⛰️ 垭口信息</h3>
+            <div v-for="p in route.passes" :key="p.name" class="pass-item">
+              <span class="pass-name">{{ p.name }}</span>
+              <span class="pass-alt">{{ Math.round(p.altitude) }}m</span>
+              <span :class="['pass-risk', 'risk-' + p.altitude_risk]">{{ p.altitude_risk }}</span>
+            </div>
+          </div>
+
+          <!-- Included Spots -->
+          <div v-if="route.included_spots && route.included_spots.length" class="section-card">
+            <h3>景点总览</h3>
+            <div class="spots-grid">
+              <span class="spot-chip" v-for="s in route.included_spots" :key="s">{{ s }}</span>
+            </div>
+          </div>
+
+          <!-- Road Breakdown -->
+          <div v-if="!isTravelData" class="section-card">
+            <h3>🛣️ 路况分布</h3>
+            <div class="road-breakdown">
+              <div v-if="route.road_breakdown.highway_km > 0" class="road-stat">
+                <div class="val">{{ Math.round(route.road_breakdown.highway_km) }}</div>
+                <div class="lbl">高速 km</div>
+              </div>
+              <div v-if="route.road_breakdown.national_road_km > 0" class="road-stat">
+                <div class="val">{{ Math.round(route.road_breakdown.national_road_km) }}</div>
+                <div class="lbl">国道 km</div>
+              </div>
+              <div v-if="route.road_breakdown.provincial_road_km > 0" class="road-stat">
+                <div class="val">{{ Math.round(route.road_breakdown.provincial_road_km) }}</div>
+                <div class="lbl">省道 km</div>
+              </div>
+              <div v-if="route.road_breakdown.rural_road_km > 0" class="road-stat">
+                <div class="val">{{ Math.round(route.road_breakdown.rural_road_km) }}</div>
+                <div class="lbl">乡道 km</div>
+              </div>
+            </div>
+            <div class="road-legend" style="margin-top:12px;">
+              <div class="road-legend-item"><div class="road-line good"></div> 路面良好（柏油/高速）</div>
+              <div class="road-legend-item"><div class="road-line normal"></div> 路面一般（国道/省道）</div>
+              <div class="road-legend-item"><div class="road-line rough"></div> 部分砂石路面</div>
+              <div class="road-legend-item"><div class="road-line danger"></div> 山路险峻，谨慎驾驶</div>
+            </div>
+          </div>
+
+          <!-- Schedule -->
+          <div class="section-card">
+            <h3>⏰ 每日建议时间</h3>
+            <table class="schedule-table">
+              <thead>
+                <tr>
+                  <th>日期</th>
+                  <th>出发</th>
+                  <th>到达</th>
+                  <th>备注</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr v-for="dp in route.daily_plans" :key="dp.day">
+                  <td><strong>D{{ dp.day }}</strong></td>
+                  <td>{{ getDepartureTime(dp) }}</td>
+                  <td>{{ getArrivalTime(dp) }}</td>
+                  <td>{{ dp.overnight_place || '游玩' }}</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Notes -->
+          <div v-if="!isTravelData" class="section-card">
+            <h3>⚠️ 注意事项</h3>
+            <div v-for="(note, i) in notes" :key="i" class="note-item">
+              <span class="warn-icon">⚠️</span>
+              <span>{{ note }}</span>
+            </div>
+          </div>
+
+          <!-- Tip -->
+          <div class="tip-box">
+            💡 南非紫外线强烈，建议做好防晒措施；各地区气候差异较大，出发前请查看目的地天气预报！
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- No data -->
+    <div v-else class="detail-container" style="text-align:center; padding:80px 40px;">
+      <h2 style="color:#909399; margin-bottom:12px;">暂无路线数据</h2>
+      <p style="color:#c0c4cc; margin-bottom:24px;">请先在对话中规划路线，再查看详情</p>
+      <a href="chat.html" style="color:#667eea; text-decoration:none; font-size:14px;">← 返回对话</a>
+    </div>
+  </div>
+
+  <script>
+    const { createApp, ref, computed, onMounted, nextTick } = Vue;
+
+    createApp({
+      setup() {
+        const route = ref(null);
+        const elevCanvas = ref(null);
+
+        const isTravelData = computed(() => route.value && route.value.is_travel_data);
+
+        const routeTitle = computed(() => {
+          if (!route.value) return '';
+          if (route.value.is_travel_data) {
+            return route.value.travel_title || '行程详情';
+          }
+          const dp = route.value.daily_plans;
+          if (!dp || !dp.length) return '路线详情';
+          const start = dp[0].start_place;
+          const end = dp[dp.length - 1].end_place;
+          if (start === end) {
+            return `${start} ${route.value.total_days}日自驾环线攻略`;
+          }
+          return `${start} → ${end} ${route.value.total_days}日自驾攻略`;
+        });
+
+        const routeSubtitle = computed(() => {
+          if (!route.value) return '';
+          if (route.value.is_travel_data) {
+            return route.value.travel_overview || '';
+          }
+          const spots = route.value.included_spots || [];
+          if (spots.length > 0) {
+            return '经典路线 · ' + spots.slice(0, 5).join('、');
+          }
+          return '南非全景之旅';
+        });
+
+        const highlights = computed(() => {
+          if (!route.value) return [];
+          const list = [];
+          const r = route.value;
+
+          if (r.is_travel_data) {
+            const days = r.daily_plans || [];
+            const withAccom = days.filter(d => d.overnight_place);
+            if (days.length > 0) list.push(`全程 ${days.length} 天行程安排`);
+            if (withAccom.length > 0) list.push(`${withAccom.length} 晚住宿已规划`);
+            const activities = days.flatMap(d => d.spots_visited || []);
+            if (activities.length > 0) list.push(`共 ${activities.length} 项活动安排`);
+            if (r.travel_overview) list.push(r.travel_overview);
+            return list;
+          }
+
+          if (r.elevation && r.elevation.max_altitude > 4000) {
+            list.push(`最高海拔${Math.round(r.elevation.max_altitude)}m，体验高原风光`);
+          }
+          if (r.passes && r.passes.length > 0) {
+            list.push(`翻越${r.passes.length}个垭口: ${r.passes.map(p => p.name).join('、')}`);
+          }
+          if (r.included_spots && r.included_spots.length > 0) {
+            list.push(`经典景点覆盖: ${r.included_spots.join('、')}`);
+          }
+          list.push(`每天车程合理，全程不夜驾`);
+          if (r.total_days >= 5) {
+            list.push(`预留缓冲时间，行程更安全`);
+          }
+          if (r.total_score > 0) {
+            list.push(`综合评分 ${r.total_score.toFixed(1)} 分`);
+          }
+          return list;
+        });
+
+        const notes = computed(() => [
+          '高海拔地区注意预防高反，避免剧烈运动',
+          '备好常用药品、氧气瓶、保暖衣物',
+          '雨季(6-8月)注意塌方、落石、泥石流',
+          '部分路段无信号，提前下载离线地图',
+          '加油站分布不均，建议油量低于半箱时及时加油',
+        ]);
+
+        function isBufferDay(dp) {
+          if (route.value && route.value.is_travel_data) return false;
+          return dp.km < 50 || (dp.spots_visited && dp.spots_visited.length > 0 && dp.km < 100);
+        }
+
+        function getDepartureTime(dp) {
+          // 长途天早出发，短途天晚出发
+          if (dp.km > 300) return '7:00';
+          if (dp.km > 150) return '8:00';
+          return '9:00';
+        }
+
+        function getArrivalTime(dp) {
+          const depart = dp.km > 300 ? 7 : dp.km > 150 ? 8 : 9;
+          let hours = dp.hours;
+          // travel 数据没有 hours，从 km 估算
+          if (!hours && dp.km > 0) {
+            hours = Math.ceil(dp.km / 80);
+          }
+          const arrive = Math.min(depart + Math.max(hours, 1), 19);
+          return `${arrive}:00`;
+        }
+
+        function drawElevationChart() {
+          const canvas = elevCanvas.value;
+          if (!canvas || !route.value) return;
+          const ctx = canvas.getContext('2d');
+          const dpr = window.devicePixelRatio || 1;
+          const rect = canvas.getBoundingClientRect();
+          canvas.width = rect.width * dpr;
+          canvas.height = rect.height * dpr;
+          ctx.scale(dpr, dpr);
+          const W = rect.width;
+          const H = rect.height;
+          const dp = route.value.daily_plans;
+          if (!dp || !dp.length) return;
+
+          const altitudes = dp.map(d => d.max_altitude || 0);
+          const maxAlt = Math.max(...altitudes, 1000);
+          const minAlt = Math.min(...altitudes.filter(a => a > 0), 0);
+          const range = maxAlt - minAlt || 1;
+          const padL = 45, padR = 15, padT = 20, padB = 30;
+          const chartW = W - padL - padR;
+          const chartH = H - padT - padB;
+
+          // Grid
+          ctx.strokeStyle = '#f0f0f0';
+          ctx.lineWidth = 1;
+          const gridLines = 5;
+          for (let i = 0; i <= gridLines; i++) {
+            const y = padT + (chartH / gridLines) * i;
+            ctx.beginPath();
+            ctx.moveTo(padL, y);
+            ctx.lineTo(W - padR, y);
+            ctx.stroke();
+            const alt = Math.round(maxAlt - (range / gridLines) * i);
+            ctx.fillStyle = '#c0c4cc';
+            ctx.font = '11px sans-serif';
+            ctx.textAlign = 'right';
+            ctx.fillText(alt + 'm', padL - 6, y + 4);
+          }
+
+          // X labels
+          ctx.fillStyle = '#909399';
+          ctx.textAlign = 'center';
+          ctx.font = '11px sans-serif';
+          dp.forEach((d, i) => {
+            const x = padL + (chartW / (dp.length - 1 || 1)) * i;
+            ctx.fillText('D' + d.day, x, H - 8);
+          });
+
+          // Line
+          ctx.beginPath();
+          ctx.strokeStyle = '#667eea';
+          ctx.lineWidth = 2.5;
+          ctx.lineJoin = 'round';
+          const points = [];
+          dp.forEach((d, i) => {
+            const x = padL + (chartW / (dp.length - 1 || 1)) * i;
+            const y = padT + chartH - ((altitudes[i] - minAlt) / range) * chartH;
+            points.push({ x, y });
+            if (i === 0) ctx.moveTo(x, y);
+            else ctx.lineTo(x, y);
+          });
+          ctx.stroke();
+
+          // Fill area
+          ctx.beginPath();
+          points.forEach((p, i) => {
+            if (i === 0) ctx.moveTo(p.x, p.y);
+            else ctx.lineTo(p.x, p.y);
+          });
+          ctx.lineTo(points[points.length - 1].x, padT + chartH);
+          ctx.lineTo(points[0].x, padT + chartH);
+          ctx.closePath();
+          const grad = ctx.createLinearGradient(0, padT, 0, padT + chartH);
+          grad.addColorStop(0, 'rgba(102,126,234,0.25)');
+          grad.addColorStop(1, 'rgba(102,126,234,0.02)');
+          ctx.fillStyle = grad;
+          ctx.fill();
+
+          // Points
+          points.forEach((p, i) => {
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, 4, 0, Math.PI * 2);
+            ctx.fillStyle = altitudes[i] > 4000 ? '#f56c6c' : '#667eea';
+            ctx.fill();
+            ctx.strokeStyle = 'white';
+            ctx.lineWidth = 2;
+            ctx.stroke();
+          });
+        }
+
+        async function initRouteMap() {
+          const container = document.getElementById('route-map-container');
+          const canvas = document.getElementById('route-map-canvas');
+          const svgEl = document.getElementById('route-map-svg');
+          const loadingEl = document.getElementById('route-map-loading');
+          if (!container || !canvas || !svgEl || !route.value) return;
+
+          const nodes = route.value.nodes;
+          if (!nodes || nodes.length < 2) {
+            loadingEl.textContent = '路线节点数据不足，无法绘制地图';
+            return;
+          }
+
+          // Fetch graph data
+          let places, spots, waypoints, roads;
+          try {
+            [places, spots, waypoints, roads] = await Promise.all([
+              fetch(`${window.location.origin}/api/places`).then(r => r.json()),
+              fetch(`${window.location.origin}/api/spots`).then(r => r.json()),
+              fetch(`${window.location.origin}/api/waypoints`).then(r => r.json()),
+              fetch(`${window.location.origin}/api/roads`).then(r => r.json()),
+            ]);
+          } catch (e) {
+            loadingEl.textContent = '无法加载地图数据，请确保后端API已启动';
+            return;
+          }
+
+          loadingEl.style.display = 'none';
+          const nodeMap = {};
+          places.forEach(p => nodeMap[p.id] = { ...p, type: 'place' });
+          spots.forEach(s => nodeMap[s.id] = { ...s, type: 'spot' });
+          waypoints.forEach(w => nodeMap[w.id] = { ...w, type: 'waypoint' });
+
+          // Mercator projection
+          const allNodes = [...places, ...spots, ...waypoints];
+          const PAD = 0.15;
+          const latMin = Math.min(...allNodes.map(n => n.lat)) - PAD;
+          const latMax = Math.max(...allNodes.map(n => n.lat)) + PAD;
+          const lngMin = Math.min(...allNodes.map(n => n.lng)) - PAD;
+          const lngMax = Math.max(...allNodes.map(n => n.lng)) + PAD;
+
+          function mercatorY(lat) {
+            const r = Math.PI / 180;
+            return Math.log(Math.tan(Math.PI / 4 + lat * r / 2)) / r;
+          }
+          const projYMin = mercatorY(latMin);
+          const projYMax = mercatorY(latMax);
+          const projXRange = lngMax - lngMin;
+          const projYRange = projYMax - projYMin;
+
+          const MAP_W = 1400;
+          const MAP_H = Math.round(MAP_W * (projYRange / projXRange) * Math.cos((latMin + latMax) / 2 * Math.PI / 180));
+
+          function project(lng, lat) {
+            const x = ((lng - lngMin) / projXRange) * MAP_W;
+            const y = ((projYMax - mercatorY(lat)) / projYRange) * MAP_H;
+            return [x, y];
+          }
+
+          // Canvas setup
+          const ctx = canvas.getContext('2d');
+          const DPR = Math.min(window.devicePixelRatio || 1, 2);
+          const rect = container.getBoundingClientRect();
+          canvas.width = rect.width * DPR;
+          canvas.height = rect.height * DPR;
+          ctx.scale(DPR, DPR);
+          const CW = rect.width, CH = rect.height;
+
+          // Simplified terrain rendering (faster)
+          const scaleX = MAP_W / CW;
+          const scaleY = MAP_H / CH;
+          const imgData = ctx.createImageData(CW * DPR, CH * DPR);
+          const data = imgData.data;
+
+          // IDW altitude estimation
+          const nodeProjections = allNodes.map(n => {
+            const [px, py] = project(n.lng, n.lat);
+            return { px, py, alt: n.altitude || n.avg_altitude || 3000 };
+          });
+
+          function estimateAltitude(sx, sy) {
+            let wSum = 0, vSum = 0;
+            for (const np of nodeProjections) {
+              const dx = sx - np.px, dy = sy - np.py;
+              const d2 = dx * dx + dy * dy;
+              if (d2 < 0.5) return np.alt;
+              const w = 1 / Math.pow(d2, 1.8);
+              wSum += w;
+              vSum += w * np.alt;
+            }
+            return wSum > 0 ? (vSum / wSum) * 0.85 + 2500 * 0.15 : 2500;
+          }
+
+          // Perlin noise (simplified)
+          const perm = new Uint8Array(512);
+          for (let i = 0; i < 256; i++) perm[i] = i;
+          for (let i = 255; i > 0; i--) {
+            const j = (Math.sin(i * 9301 + 49297) * 0.5 + 0.5) * (i + 1) | 0;
+            [perm[i], perm[j]] = [perm[j], perm[i]];
+          }
+          for (let i = 0; i < 256; i++) perm[i + 256] = perm[i];
+          function fade(t) { return t * t * t * (t * (t * 6 - 15) + 10); }
+          function lerp(a, b, t) { return a + t * (b - a); }
+          function grad(hash, x, y) {
+            const h = hash & 3;
+            return h === 0 ? x + y : h === 1 ? -x + y : h === 2 ? x - y : -x - y;
+          }
+          function noise2D(x, y) {
+            const X = Math.floor(x) & 255, Y = Math.floor(y) & 255;
+            x -= Math.floor(x); y -= Math.floor(y);
+            const u = fade(x), v = fade(y);
+            const A = perm[X] + Y, B = perm[X + 1] + Y;
+            return lerp(
+              lerp(grad(perm[A], x, y), grad(perm[B], x - 1, y), u),
+              lerp(grad(perm[A + 1], x, y - 1), grad(perm[B + 1], x - 1, y - 1), u), v
+            );
+          }
+          function fbm(x, y, octaves) {
+            let val = 0, amp = 0.5, freq = 1;
+            for (let i = 0; i < octaves; i++) {
+              val += amp * noise2D(x * freq, y * freq);
+              amp *= 0.5; freq *= 2;
+            }
+            return val;
+          }
+
+          function terrainColor(alt, noise) {
+            let r, g, b;
+            if (alt < 1200) { r = 38 + noise * 15; g = 68 + noise * 20; b = 32 + noise * 10; }
+            else if (alt < 2000) { const t = (alt - 1200) / 800; r = lerp(42, 65, t) + noise * 15; g = lerp(72, 78, t) + noise * 18; b = lerp(35, 38, t) + noise * 8; }
+            else if (alt < 3000) { const t = (alt - 2000) / 1000; r = lerp(65, 85, t) + noise * 18; g = lerp(78, 72, t) + noise * 14; b = lerp(38, 42, t) + noise * 10; }
+            else if (alt < 4000) { const t = (alt - 3000) / 1000; r = lerp(85, 90, t) + noise * 15; g = lerp(72, 68, t) + noise * 12; b = lerp(42, 55, t) + noise * 10; }
+            else if (alt < 5000) { const t = (alt - 4000) / 1000; r = lerp(90, 105, t) + noise * 12; g = lerp(68, 80, t) + noise * 10; b = lerp(55, 75, t) + noise * 10; }
+            else { const t = Math.min((alt - 5000) / 1500, 1); r = lerp(105, 160, t) + noise * 10; g = lerp(80, 140, t) + noise * 8; b = lerp(75, 150, t) + noise * 8; }
+            return [Math.max(0, Math.min(255, r | 0)), Math.max(0, Math.min(255, g | 0)), Math.max(0, Math.min(255, b | 0))];
+          }
+
+          // Downsample for speed (render at half resolution)
+          const step = 2;
+          for (let y = 0; y < CH * DPR; y += step) {
+            for (let x = 0; x < CW * DPR; x += step) {
+              const sx = x * scaleX / DPR;
+              const sy = y * scaleY / DPR;
+              const alt = estimateAltitude(sx, sy);
+              const n1 = fbm(sx * 0.008, sy * 0.008, 3) * 300;
+              const h = alt + n1;
+              const texN = fbm(sx * 0.012, sy * 0.012, 2) * 30;
+              const [cr, cg, cb] = terrainColor(h, texN / 30);
+              // Simple hillshade
+              const hR = estimateAltitude(sx + scaleX * step, sy) + fbm((sx + scaleX * step) * 0.008, sy * 0.008, 3) * 300;
+              const hD = estimateAltitude(sx, sy + scaleY * step) + fbm(sx * 0.008, (sy + scaleY * step) * 0.008, 3) * 300;
+              const slope = Math.sqrt((hR - h) * (hR - h) + (hD - h) * (hD - h)) / 600;
+              const shade = Math.max(0.5, 1 - slope * 0.3);
+              for (let dy = 0; dy < step && y + dy < CH * DPR; dy++) {
+                for (let dx = 0; dx < step && x + dx < CW * DPR; dx++) {
+                  const idx = ((y + dy) * CW * DPR + (x + dx)) * 4;
+                  data[idx] = Math.max(0, Math.min(255, cr * shade | 0));
+                  data[idx + 1] = Math.max(0, Math.min(255, cg * shade | 0));
+                  data[idx + 2] = Math.max(0, Math.min(255, cb * shade | 0));
+                  data[idx + 3] = 255;
+                }
+              }
+            }
+          }
+          ctx.putImageData(imgData, 0, 0);
+
+          // Vignette
+          const vGrad = ctx.createRadialGradient(CW / 2, CH / 2, CW * 0.2, CW / 2, CH / 2, CW * 0.65);
+          vGrad.addColorStop(0, 'rgba(0,0,0,0)');
+          vGrad.addColorStop(1, 'rgba(0,0,0,0.3)');
+          ctx.fillStyle = vGrad;
+          ctx.fillRect(0, 0, CW, CH);
+
+          // SVG setup
+          svgEl.setAttribute('viewBox', `0 0 ${MAP_W} ${MAP_H}`);
+          const NS = 'http://www.w3.org/2000/svg';
+          function svgEl2(tag, attrs) {
+            const e = document.createElementNS(NS, tag);
+            for (const [k, v] of Object.entries(attrs || {})) e.setAttribute(k, v);
+            return e;
+          }
+
+          // Draw all roads (dimmed)
+          const roadsG = svgEl2('g', { opacity: '0.2' });
+          roads.forEach(r => {
+            const from = nodeMap[r.from_id], to = nodeMap[r.to_id];
+            if (!from || !to) return;
+            const [x1, y1] = project(from.lng, from.lat);
+            const [x2, y2] = project(to.lng, to.lat);
+            const line = svgEl2('line', {
+              x1, y1, x2, y2,
+              stroke: r.grade === '高速' ? '#5a90b0' : r.grade === '国省道' ? '#4a7a98' : '#3a6578',
+              'stroke-width': r.grade === '高速' ? 2.5 : r.grade === '国省道' ? 1.8 : 1.2,
+              'stroke-linecap': 'round',
+              'stroke-dasharray': r.is_branch ? '5 3' : ''
+            });
+            roadsG.appendChild(line);
+          });
+          svgEl.appendChild(roadsG);
+
+          // Calculate route bounding box for auto-fit
+          const routeNodes = nodes.map(id => nodeMap[id]).filter(Boolean);
+          if (routeNodes.length < 2) {
+            loadingEl.textContent = '路线节点无法匹配地图数据';
+            loadingEl.style.display = 'flex';
+            return;
+          }
+          const routeProjections = routeNodes.map(n => project(n.lng, n.lat));
+          const rxMin = Math.min(...routeProjections.map(p => p[0]));
+          const rxMax = Math.max(...routeProjections.map(p => p[0]));
+          const ryMin = Math.min(...routeProjections.map(p => p[1]));
+          const ryMax = Math.max(...routeProjections.map(p => p[1]));
+
+          // Draw route segments with day colors
+          const dayColors = ['#667eea', '#f56c6c', '#67c23a', '#e6a23c', '#9b59b6', '#3498db', '#1abc9c', '#e74c3c'];
+          const routeG = svgEl2('g', {});
+
+          // Build node-to-day mapping from daily_plans
+          const nodeDayMap = {};
+          if (route.value.daily_plans) {
+            route.value.daily_plans.forEach((dp, idx) => {
+              // Map places in this day's segment
+              const dayIdx = idx % dayColors.length;
+              // Find nodes between start_place and end_place in the route
+              let started = false;
+              for (const nid of nodes) {
+                const n = nodeMap[nid];
+                if (!n) continue;
+                if (n.name === dp.start_place) started = true;
+                if (started) nodeDayMap[nid] = dayIdx;
+                if (n.name === dp.end_place && started) break;
+              }
+            });
+          }
+
+          // Draw route glow + main line
+          for (let i = 0; i < routeProjections.length - 1; i++) {
+            const [x1, y1] = routeProjections[i];
+            const [x2, y2] = routeProjections[i + 1];
+            const dayColor = dayColors[nodeDayMap[nodes[i]] || (i % dayColors.length)];
+
+            // Glow
+            routeG.appendChild(svgEl2('line', {
+              x1, y1, x2, y2,
+              stroke: dayColor, 'stroke-width': 8, 'stroke-opacity': 0.2, 'stroke-linecap': 'round'
+            }));
+            // Main line
+            routeG.appendChild(svgEl2('line', {
+              x1, y1, x2, y2,
+              stroke: dayColor, 'stroke-width': 3.5, 'stroke-linecap': 'round'
+            }));
+          }
+          svgEl.appendChild(routeG);
+
+          // Draw route node markers
+          const markersG = svgEl2('g', {});
+          const placeRadius = { '省会': 8, '地级市': 6.5, '县级市': 5.5, '县城': 5, '乡镇': 4, '村落': 3.5 };
+          routeProjections.forEach(([x, y], i) => {
+            const node = routeNodes[i];
+            if (node.type === 'place') {
+              const r = placeRadius[node.level] || 5;
+              markersG.appendChild(svgEl2('circle', { cx: x, cy: y, r: r + 2, fill: 'none', stroke: 'white', 'stroke-width': 2, opacity: 0.8 }));
+              markersG.appendChild(svgEl2('circle', { cx: x, cy: y, r, fill: '#409eff', stroke: '#2070c0', 'stroke-width': 1.2 }));
+            } else if (node.type === 'spot') {
+              const sz = 6;
+              markersG.appendChild(svgEl2('polygon', {
+                points: `${x},${y-sz} ${x+sz},${y} ${x},${y+sz} ${x-sz},${y}`,
+                fill: '#67c23a', stroke: '#4a9a2a', 'stroke-width': 1
+              }));
+            } else {
+              markersG.appendChild(svgEl2('polygon', {
+                points: `${x},${y-6} ${x+5.5},${y+4} ${x-5.5},${y+4}`,
+                fill: '#e6a23c', stroke: '#b88520', 'stroke-width': 0.8
+              }));
+            }
+            // Label
+            const label = svgEl2('text', {
+              x: x + 10, y: y + 4,
+              fill: 'white', 'font-size': '12', 'font-weight': '600',
+              'paint-order': 'stroke', stroke: 'rgba(0,0,0,0.6)', 'stroke-width': 3
+            });
+            label.textContent = node.name;
+            markersG.appendChild(label);
+          });
+          svgEl.appendChild(markersG);
+
+          // Pan & zoom
+          let vb = { x: 0, y: 0, w: MAP_W, h: MAP_H };
+          // Fit to route with padding
+          const rpPad = 80;
+          const rw = rxMax - rxMin + rpPad * 2;
+          const ry = ryMax - ryMin + rpPad * 2;
+          const aspect = CW / CH;
+          if (rw / ry > aspect) {
+            vb.w = rw;
+            vb.h = rw / aspect;
+            vb.x = rxMin - rpPad;
+            vb.y = (ryMin + ryMax) / 2 - vb.h / 2;
+          } else {
+            vb.h = ry;
+            vb.w = ry * aspect;
+            vb.x = (rxMin + rxMax) / 2 - vb.w / 2;
+            vb.y = ryMin - rpPad;
+          }
+          svgEl.setAttribute('viewBox', `${vb.x} ${vb.y} ${vb.w} ${vb.h}`);
+
+          // Zoom with mouse wheel
+          container.addEventListener('wheel', e => {
+            e.preventDefault();
+            const rect = container.getBoundingClientRect();
+            const mx = (e.clientX - rect.left) / rect.width * vb.w + vb.x;
+            const my = (e.clientY - rect.top) / rect.height * vb.h + vb.y;
+            const factor = e.deltaY < 0 ? 1.2 : 1 / 1.2;
+            vb.x = mx - (mx - vb.x) / factor;
+            vb.y = my - (my - vb.y) / factor;
+            vb.w /= factor;
+            vb.h /= factor;
+            svgEl.setAttribute('viewBox', `${vb.x} ${vb.y} ${vb.w} ${vb.h}`);
+          }, { passive: false });
+
+          // Pan with mouse drag
+          let isPanning = false, panStart = null, panVBStart = null;
+          container.addEventListener('mousedown', e => {
+            isPanning = true;
+            panStart = { x: e.clientX, y: e.clientY };
+            panVBStart = { ...vb };
+            container.style.cursor = 'grabbing';
+          });
+          window.addEventListener('mousemove', e => {
+            if (!isPanning) return;
+            const rect = container.getBoundingClientRect();
+            const dx = (e.clientX - panStart.x) / rect.width * panVBStart.w;
+            const dy = (e.clientY - panStart.y) / rect.height * panVBStart.h;
+            vb.x = panVBStart.x - dx;
+            vb.y = panVBStart.y - dy;
+            svgEl.setAttribute('viewBox', `${vb.x} ${vb.y} ${vb.w} ${vb.h}`);
+          });
+          window.addEventListener('mouseup', () => {
+            isPanning = false;
+            container.style.cursor = 'default';
+          });
+        }
+
+        onMounted(() => {
+          const saved = localStorage.getItem('detail_route');
+          if (saved) {
+            try {
+              route.value = JSON.parse(saved);
+            } catch (e) {}
+          }
+          nextTick(() => {
+            if (!route.value || !route.value.is_travel_data) {
+              drawElevationChart();
+              initRouteMap();
+            }
+          });
+          window.addEventListener('resize', () => {
+            if (!route.value || !route.value.is_travel_data) {
+              nextTick(drawElevationChart);
+            }
+          });
+        });
+
+        async function viewOnMap() {
+          if (!route.value) return;
+
+          // 同步打开新标签页（用户交互上下文，不会被浏览器拦截）
+          const newTab = window.open('about:blank', '_blank');
+          if (!newTab) { alert('无法打开新标签页，请检查浏览器弹窗设置'); return; }
+
+          // 在新标签页中写入加载动画
+          newTab.document.write(`<!DOCTYPE html><html><head><meta charset="UTF-8"><title>生成路线中...</title><style>
+            body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#0a1520;font-family:'PingFang SC','Microsoft YaHei',sans-serif;color:#fff}
+            .spinner{width:48px;height:48px;border:4px solid rgba(255,255,255,0.2);border-top-color:#667eea;border-radius:50%;animation:spin 0.8s linear infinite}
+            @keyframes spin{to{transform:rotate(360deg)}}
+            .text{margin-top:20px;font-size:16px;color:#8899aa}
+          </style></head><body><div class="spinner"></div><div class="text">正在生成真实道路路线，请稍候...</div></body></html>`);
+          newTab.document.close();
+
+          // 在新标签页中显示错误信息
+          function showTabError(msg) {
+            try {
+              newTab.document.body.innerHTML = `<div style="text-align:center;padding:80px 40px;">
+                <div style="font-size:48px;margin-bottom:16px;">&#x26A0;</div>
+                <div style="font-size:16px;color:#f56c6c;margin-bottom:12px;">${msg}</div>
+                <div style="font-size:13px;color:#8899aa;">此窗口可关闭</div>
+              </div>`;
+            } catch (_) { newTab.close(); }
+          }
+
+          let nodes = route.value.nodes;
+          const API_BASE = window.location.origin;
+          const isTravel = route.value.is_travel_data;
+
+          // 行程数据且 nodes 为空 → 从 daily_plans 解析地点并生成节点
+          if ((!nodes || nodes.length < 2) && isTravel && route.value.daily_plans) {
+            try {
+              function cleanPlaceName(name) {
+                if (!name) return '';
+                return name.replace(/[（(][^）)]*[）)]/g, '').replace(/一日$|市区.*|半岛.*|返程/g, '').trim();
+              }
+              function extractPlacesFromTitle(title) {
+                if (!title || !title.includes('→')) return [];
+                return title.split('→').map(s => cleanPlaceName(s.trim())).filter(s => s && s.length >= 2);
+              }
+
+              const placeNames = [];
+              const seen = new Set();
+              for (const dp of route.value.daily_plans) {
+                for (const n of extractPlacesFromTitle(dp.title || (dp.start_place + ' → ' + dp.end_place))) {
+                  if (!seen.has(n)) { seen.add(n); placeNames.push(n); }
+                }
+              }
+
+              if (placeNames.length < 2) {
+                showTabError('行程中可识别的地点不足2个，无法生成路线');
+                return;
+              }
+
+              const resolved = [];
+              const datasetParam = isTravel ? '&dataset=south-africa' : '';
+              for (const name of placeNames) {
+                const resp = await fetch(`${API_BASE}/api/search?q=${encodeURIComponent(name)}${datasetParam}`);
+                if (resp.ok) {
+                  const results = await resp.json();
+                  if (results.length > 0) {
+                    const id = results[0].id;
+                    if (resolved.length === 0 || resolved[resolved.length - 1] !== id) resolved.push(id);
+                  }
+                }
+              }
+
+              if (resolved.length < 2) {
+                showTabError('可匹配的地点不足2个，无法生成路线');
+                return;
+              }
+
+              nodes = resolved;
+            } catch (e) {
+              showTabError('解析行程地点失败: ' + e.message);
+              return;
+            }
+          }
+
+          // 有路线节点数据 → 生成 OSRM 真实道路路线
+          if (nodes && nodes.length >= 2) {
+            try {
+              const resp = await fetch(`${API_BASE}/api/route/generate-historical`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                  nodes: nodes,
+                  route_name: routeTitle.value || '路线',
+                  target_file: isTravel ? 'south_africa_roadtrip' : 'tmp',
+                  dataset: isTravel ? 'south-africa' : '',
+                }),
+              });
+              if (!resp.ok) {
+                const err = await resp.json();
+                showTabError('生成路线失败: ' + (err.detail || resp.status));
+                return;
+              }
+              const data = await resp.json();
+              newTab.location.href = `/atlas/histoAtlas.html?file=${data.filename}`;
+            } catch (e) {
+              showTabError('生成路线失败: ' + e.message);
+            }
+            return;
+          }
+
+          showTabError('无法生成路线：缺少有效的节点数据');
+        }
+
+        return {
+          route,
+          elevCanvas,
+          isTravelData,
+          routeTitle,
+          routeSubtitle,
+          highlights,
+          notes,
+          isBufferDay,
+          getDepartureTime,
+          getArrivalTime,
+          viewOnMap,
+        };
+      },
+    }).mount('#app');
+  </script>
+</body>
+</html>

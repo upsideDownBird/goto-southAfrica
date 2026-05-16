@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a3a50"/>
+      <stop offset="100%" stop-color="#0d2137"/>
+    </linearGradient>
+    <linearGradient id="mountain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6db8d4"/>
+      <stop offset="100%" stop-color="#3a7a98"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="12" fill="url(#sky)"/>
+  <!-- 远山 -->
+  <polygon points="4,48 18,22 32,48" fill="#2a5068" opacity="0.6"/>
+  <polygon points="20,48 36,16 52,48" fill="url(#mountain)" opacity="0.8"/>
+  <polygon points="38,48 50,28 62,48" fill="#4a8aa8" opacity="0.7"/>
+  <!-- 雪顶 -->
+  <polygon points="36,16 32,24 40,24" fill="#e8f4f8" opacity="0.9"/>
+  <!-- 路线 -->
+  <path d="M8,52 Q20,38 32,42 Q44,46 56,34" fill="none" stroke="#e6a23c" stroke-width="3" stroke-linecap="round"/>
+  <!-- 路线点 -->
+  <circle cx="8" cy="52" r="3" fill="#67c23a"/>
+  <circle cx="32" cy="42" r="2.5" fill="#409eff"/>
+  <circle cx="56" cy="34" r="3" fill="#f56c6c"/>
+</svg>

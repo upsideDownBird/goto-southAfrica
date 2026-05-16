@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>克鲁格 Day 5-6 距离标注</title>
+<script src="https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.js"></script>
+<link href="https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.css" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, "Microsoft YaHei", sans-serif; }
+  #map { width: 100%; height: 100vh; }
+
+  .legend {
+    position: absolute; bottom: 30px; left: 16px;
+    background: rgba(255,255,255,0.95); border-radius: 8px;
+    padding: 16px 20px; box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+    font-size: 13px; line-height: 1.8; max-width: 340px;
+  }
+  .legend h3 { font-size: 15px; margin-bottom: 8px; }
+  .legend .item { display: flex; align-items: center; gap: 8px; }
+  .legend .dot { width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; }
+  .legend .line { width: 24px; height: 3px; flex-shrink: 0; border-radius: 2px; }
+  .legend .warn { color: #d32f2f; font-weight: 600; margin-top: 6px; }
+
+  .mapboxgl-popup-content {
+    font-family: -apple-system, "Microsoft YaHei", sans-serif;
+    padding: 12px 16px; border-radius: 8px;
+  }
+  .mapboxgl-popup-content h4 { margin: 0 0 4px; font-size: 14px; }
+  .mapboxgl-popup-content p { margin: 0; font-size: 12px; color: #555; }
+</style>
+</head>
+<body>
+<div id="map"></div>
+
+<div class="legend">
+  <h3>Day 5-6 距离问题</h3>
+  <div class="item"><div class="dot" style="background:#e53935"></div> Kapama 住宿（东北）</div>
+  <div class="item"><div class="dot" style="background:#1e88e5"></div> Lower Sabie 活动（南部）</div>
+  <div class="item"><div class="dot" style="background:#43a047"></div> Skukuza 营地（备选住宿）</div>
+  <div class="item"><div class="line" style="background:#e53935"></div> Day 6 往返路线 ~400km</div>
+  <div class="item"><div class="line" style="background:#43a047; border: 1px dashed #333"></div> 建议：住 Skukuza 替代 Kapama</div>
+  <div class="warn">Kapama→Lower Sabie 单程 200km/2.5h<br>往返 400km，全天不现实</div>
+</div>
+
+<script>
+// 替换为你的 Mapbox Access Token
+mapboxgl.accessToken = 'YOUR_MAPBOX_TOKEN';
+
+const locations = {
+  kapama:      { lng: 31.05, lat: -24.10, name: 'Kapama Private Reserve', desc: 'Day 5-6 住宿（东北部）', color: '#e53935' },
+  lowerSabie:  { lng: 31.55, lat: -25.12, name: 'Lower Sabie Restcamp', desc: 'Day 5 下午 & Day 6 全天活动区域（南部）', color: '#1e88e5' },
+  skukuza:     { lng: 31.40, lat: -25.00, name: 'Skukuza Restcamp', desc: 'Day 3-4 住宿 / 建议替代 Kapama', color: '#43a047' },
+  olifants:    { lng: 31.35, lat: -24.43, name: 'Olifants Restcamp', desc: 'Day 4 中部区域（参考）', color: '#fb8c00' },
+  letaba:      { lng: 31.35, lat: -24.35, name: 'Letaba Restcamp', desc: 'Day 4 中部区域（参考）', color: '#fb8c00' },
+};
+
+const map = new mapboxgl.Map({
+  container: 'map',
+  style: 'mapbox://styles/mapbox/satellite-streets-v12',
+  center: [31.25, -24.65],
+  zoom: 9,
+});
+
+map.addControl(new mapboxgl.NavigationControl(), 'top-right');
+
+map.on('load', () => {
+  // --- Route: Kapama → Lower Sabie (the problem route) ---
+  const kapamaToSabie = [
+    [locations.kapama.lng, locations.kapama.lat],
+    [31.10, -24.30],
+    [31.20, -24.60],
+    [31.35, -24.90],
+    [locations.lowerSabie.lng, locations.lowerSabie.lat],
+  ];
+
+  map.addSource('route-kapama-sabie', {
+    type: 'geojson',
+    data: {
+      type: 'Feature',
+      geometry: { type: 'LineString', coordinates: kapamaToSabie },
+    },
+  });
+  map.addLayer({
+    id: 'route-kapama-sabie',
+    type: 'line',
+    source: 'route-kapama-sabie',
+    paint: { 'line-color': '#e53935', 'line-width': 3, 'line-dasharray': [2, 2] },
+  });
+
+  // --- Route: Skukuza → Lower Sabie (the suggested alternative) ---
+  const skukuzaToSabie = [
+    [locations.skukuza.lng, locations.skukuza.lat],
+    [31.45, -25.05],
+    [locations.lowerSabie.lng, locations.lowerSabie.lat],
+  ];
+
+  map.addSource('route-skukuza-sabie', {
+    type: 'geojson',
+    data: {
+      type: 'Feature',
+      geometry: { type: 'LineString', coordinates: skukuzaToSabie },
+    },
+  });
+  map.addLayer({
+    id: 'route-skukuza-sabie',
+    type: 'line',
+    source: 'route-skukuza-sabie',
+    paint: { 'line-color': '#43a047', 'line-width': 3, 'line-dasharray': [4, 3] },
+  });
+
+  // --- Markers ---
+  for (const [key, loc] of Object.entries(locations)) {
+    const el = document.createElement('div');
+    el.style.cssText = `
+      width: 20px; height: 20px; border-radius: 50%;
+      background: ${loc.color}; border: 3px solid white;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.3); cursor: pointer;
+    `;
+
+    new mapboxgl.Marker(el)
+      .setLngLat([loc.lng, loc.lat])
+      .setPopup(
+        new mapboxgl.Popup({ offset: 20 }).setHTML(
+          `<h4>${loc.name}</h4><p>${loc.desc}</p>`
+        )
+      )
+      .addTo(map);
+  }
+
+  // --- Distance labels via DOM overlay ---
+  function addDistanceLabel(lng, lat, text, color) {
+    const popup = new mapboxgl.Popup({
+      closeButton: false, closeOnClick: false, offset: 8,
+      className: 'dist-label',
+    })
+    .setLngLat([lng, lat])
+    .setHTML(`<div style="
+      background:${color}; color:white; padding:4px 10px;
+      border-radius:12px; font-size:12px; font-weight:700;
+      white-space:nowrap; box-shadow:0 2px 6px rgba(0,0,0,0.25);
+    ">${text}</div>`)
+    .addTo(map);
+  }
+
+  // Midpoints for labels
+  addDistanceLabel(31.12, -24.48, '≈200km / 2.5h 单程', '#e53935');
+  addDistanceLabel(31.30, -24.55, '≈400km 往返（不现实）', '#e53935');
+  addDistanceLabel(31.43, -25.05, '≈50km（建议替代路线）', '#43a047');
+});
+</script>
+</body>
+</html>

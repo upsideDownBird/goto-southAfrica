@@ -1,0 +1,159 @@
+﻿{
+  "openstreetmap" : {
+    "name" : "OpenStreetMap",
+    "type" : "tile",
+    "url" : "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+    "params" : {
+      "noWrap": true,
+      "attribution" : "&copy; <a href='https://www.openstreetmap.org/copyright'>OpenStreetMap</a> contributors"
+    },
+    "mapbox" : {
+      "enable" : true,
+      "url" : "https://tile.openstreetmap.org/{z}/{x}/{y}.png"
+    }
+  },
+  "openTopoMap" : {
+    "name" : "OpenTopoMap",
+    "type" : "tile",
+    "url" : "https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png",
+    "params" : {
+      "noWrap": true,
+      "attribution" : "Map data: &copy; <a href='https://www.openstreetmap.org/copyright'>OpenStreetMap</a> contributors, <a href='http://viewfinderpanoramas.org'>SRTM</a> | Map style: &copy; <a href='https://opentopomap.org'>OpenTopoMap</a> (<a href='https://creativecommons.org/licenses/by-sa/3.0/'>CC-BY-SA</a>)"
+    },
+    "mapbox" : {
+      "enable" : true,
+      "url" : "https://tile.opentopomap.org/{z}/{x}/{y}.png"
+    }
+  },
+  "stamen_TerrainBackground" : {
+    "name" : "TerrainBackground",
+    "type" : "tile",
+    "url" : "https://stamen-tiles-{s}.a.ssl.fastly.net/terrain-background/{z}/{x}/{y}{r}.{ext}",
+    "params" : {
+      "noWrap": true,
+      "attribution" : "Map tiles by <a href='http://stamen.com'>Stamen Design</a>, <a href='http://creativecommons.org/licenses/by/3.0'>CC BY 3.0</a> &mdash; Map data &copy; <a href='https://www.openstreetmap.org/copyright'>OpenStreetMap</a> contributors",
+      "subdomains": "abcd",
+      "ext": "png"
+    },
+    "mapbox" : {
+      "enable" : false
+    }
+  },
+  "esri_WorldTerrain" : {
+    "name" : "Esri WorldTerrain",
+    "type" : "tile",
+    "url" : "https://server.arcgisonline.com/ArcGIS/rest/services/World_Terrain_Base/MapServer/tile/{z}/{y}/{x}",
+    "params" : {
+      "noWrap": true,
+      "attribution" : "Tiles &copy; Esri &mdash; Source: USGS, Esri, TANA, DeLorme, and NPS"
+    },
+    "mapbox" : {
+      "enable" : true,
+      "url" : "https://server.arcgisonline.com/ArcGIS/rest/services/World_Terrain_Base/MapServer/tile/{z}/{y}/{x}"
+    }
+  },
+  "esri_WorldPhysical" : {
+    "name" : "Esri WorldPhysical",
+    "type" : "tile",
+    "url" : "https://server.arcgisonline.com/ArcGIS/rest/services/World_Physical_Map/MapServer/tile/{z}/{y}/{x}",
+    "params" : {
+      "noWrap": true,
+      "attribution" : "Tiles &copy; Esri &mdash; Source: US National Park Service"
+    },
+    "mapbox" : {
+      "enable" : true,
+      "url" : "https://server.arcgisonline.com/ArcGIS/rest/services/World_Physical_Map/MapServer/tile/{z}/{y}/{x}"
+    }
+  },
+  "esri_WorldGrayCanvas" : {
+    "name" : "Esri WorldGrayCanvas",
+    "type" : "tile",
+    "url" : "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+    "params" : {
+      "noWrap": true,
+      "attribution" : "Tiles &copy; Esri &mdash; Esri, DeLorme, NAVTEQ"
+    },
+    "mapbox" : {
+      "enable" : true,
+      "url" : "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}"
+    }
+  },
+  "cartoDB_Positron" : {
+    "name" : "CartoDB Positron",
+    "type" : "tile",
+    "url" : "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+    "params" : {
+      "noWrap": true,
+      "attribution" : "&copy; <a href='https://www.openstreetmap.org/copyright'>OpenStreetMap</a> contributors &copy; <a href='https://carto.com/attributions'>CARTO</a>",
+      "subdomains": "abcd"
+    },
+    "mapbox" : {
+      "enable" : false
+    }
+  },
+  "cartoDB_PositronNoLabels" : {
+    "name" : "CartoDB PositronNoLabels",
+    "type" : "tile",
+    "url" : "https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png",
+    "params" : {
+      "noWrap": true,
+      "attribution" : "&copy; <a href='https://www.openstreetmap.org/copyright'>OpenStreetMap</a> contributors &copy; <a href='https://carto.com/attributions'>CARTO</a>",
+      "subdomains": "abcd"
+    },
+    "mapbox" : {
+      "enable" : false
+    }
+  },
+  "cartoDB_DarkMatterNoLabels" : {
+    "name" : "CartoDB DarkMatterNoLabels",
+    "type" : "tile",
+    "url" : "https://{s}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}{r}.png",
+    "params" : {
+      "noWrap": true,
+      "attribution" : "&copy; <a href='https://www.openstreetmap.org/copyright'>OpenStreetMap</a> contributors &copy; <a href='https://carto.com/attributions'>CARTO</a>",
+      "subdomains": "abcd"
+    },
+    "mapbox" : {
+      "enable" : false
+    }
+  },
+  "geoportailFrance_orthos" : {
+    "name" : "Geoportail Ortho",
+    "type" : "tile",
+    "url" : "https://wxs.ign.fr/{apikey}/geoportail/wmts?REQUEST=GetTile&SERVICE=WMTS&VERSION=1.0.0&STYLE={style}&TILEMATRIXSET=PM&FORMAT={format}&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+    "params" : {
+      "noWrap": true,
+      "attribution" : "<a target='_blank' href='https://www.geoportail.gouv.fr/'>Geoportail France</a>",
+      "apikey": "choisirgeoportail",
+      "format": "image/jpeg",
+      "style": "normal"
+    },
+    "mapbox" : {
+      "enable" : false
+    }
+  },
+  "arcgis" : {
+    "name" : "ArcGIS",
+    "type" : "tile",
+    "url" : "http://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+    "params" : {
+      "noWrap": true,
+      "attribution" : ""
+    },
+    "mapbox" : {
+      "enable" : false
+    }
+  },
+  "mundialis" : {
+    "name" : "Mundialis",
+    "type" : "wms",
+    "url" : "http://ows.mundialis.de/services/service?",
+    "layers": "SRTM30-Colored-Hillshade",
+    "attribution" : ""
+  },
+  "empty" : {
+    "name" : "Empty",
+    "type" : "empty",
+    "attribution" : ""
+  }
+}

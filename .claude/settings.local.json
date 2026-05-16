@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:www.baidu.com)",
+      "WebFetch(domain:baike.baidu.com)",
+      "WebFetch(domain:www.bing.com)",
+      "WebFetch(domain:en.wikipedia.org)",
+      "WebFetch(domain:you.ctrip.com)",
+      "WebFetch(domain:m.sohu.com)",
+      "WebFetch(domain:www.mafengwo.cn)",
+      "WebFetch(domain:www.travelchinaguide.com)",
+      "mcp__deepwiki__ask_question",
+      "WebFetch(domain:www.trip.com)",
+      "WebFetch(domain:www.rome2rio.com)",
+      "WebFetch(domain:travel.qunar.com)",
+      "WebFetch(domain:www.google.com)",
+      "WebFetch(domain:zh.wikipedia.org)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)"
+    ]
+  }
+}

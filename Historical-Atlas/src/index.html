@@ -1,0 +1,134 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <title>HistoAtlas</title>
+    <link rel="icon" type="image/png" href="img/icon.png" />
+    <link rel="stylesheet" href="styles/index.css" />
+    <meta name="viewport" content="initial-scale=1,maximum-scale=1,user-scalable=no">
+  </head>
+  <body>
+
+  <script type="text/javascript" src="node_modules/jquery/dist/jquery.min.js"></script>
+
+  <link href="node_modules/toastr/build/toastr.min.css" rel="stylesheet" />
+  <script src="node_modules/toastr/build/toastr.min.js"></script>
+
+  <link href="libs/fontawesome-free-6.2.0-web/css/fontawesome.css" rel="stylesheet">
+  <link href="libs/fontawesome-free-6.2.0-web/css/brands.css" rel="stylesheet">
+  <link href="libs/fontawesome-free-6.2.0-web/css/solid.css" rel="stylesheet">
+
+  <div id="index-page-content">
+    <div class="head">
+      <div class="head-left">
+        <div id="menu-change-lang"></div>
+
+        <button id="follow">Suivre le projet</button>
+        <div id="follow-div">
+          <p id="newsletter-follow-desc">Recevoir une newsletter (une fois par mois maximum) :</p>
+          <label for="mail-newsletter-follow" id="mail-newsletter-follow-label">Votre mail : </label><input id="mail-newsletter-follow" type="text" style="width: 250px;"></input><button id="follow-newsletter-send">Envoyer</button>
+          <input type="radio" id="lang-newsletter-follow-en" name="lang-newsletter-follow" value="en"><label for="lang-newsletter-follow-en" class="lang-label-follow">EN</label><input type="radio" id="lang-newsletter-follow-fr" name="lang-newsletter-follow" value="fr"><label for="lang-newsletter-follow-fr" class="lang-label-follow">FR</label><br/>
+        </div>
+      </div>
+
+      <div id="connexion-registration-div">
+        <div id="connexion-div">
+          <button id="connexion-button" class="button-loggin">Connexion</button>
+          <a href="pages/registration.html"><button id="registration-button" class="button-loggin">Inscription</button></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="description-div">
+      <h2 id="index-title">Histo Atlas</h2>
+      <div id="view-description" class="view-description" title="Voir la description">
+        <i class="fa-solid fa-chevron-down icon-view-description"></i>
+      </div>
+
+      <div id="description_fr" class="description">
+        <p>HistoAtlas est un logiciel libre et gratuit permettant de dessiner et de visualiser des cartes historiques avec la visualisation d’évolution dans le temps de frontières, zones culturelles ou autres.</p>
+
+        <p>Le mode visualisation permet de voir les cartes des autres utilisateurs en 2D ou 3D et de voir leur évolution dans le temps.</p>
+
+        <p>Le mode création de cartes permet :</p>
+        <ul>
+          <li>Dessin des zones et modification de leur design.</li>
+          <li>Ajouter des labels.</li>
+          <li>Ajouter des marqueurs avec des icônes et des descriptions.</li>
+          <li>Choix des fonds de plan.</li>
+          <li>Définition de zones de temps permettant de faire évoluer la carte dans le temps.</li>
+          <li>Définition de groupes de couches (diplomatie, alliances, cultures, ...).</li>
+        </ul>
+        
+        <p>Vous pouvez sauvegarder vos cartes en local ou sauvegarder vos cartes en ligne en vous inscrivant et les partager en ligne.</p>
+      </div>
+      <div id="description_en" class="description">
+        <p>Histo Atlas is a free software that allows you to draw and visualize historical maps with the visualization of evolution in time of borders, cultural areas or others.</p>
+
+        <p>The visualization mode allows you to see the maps of other users in 2D or 3D and to see their evolution over time.</p>
+
+        <p>The map creation mode allows :</p>
+        <ul>
+          <li>Drawing of areas and modification of their design.</li>
+          <li>Add labels.</li>
+          <li>Add markers with icons and descriptions.</li>
+          <li>Choice of backgrounds.</li>
+          <li>Definition of time area allowing the map to evolve over time.</li>
+          <li>Definition of layers groups (diplomacy, alliances, cultures, ...).</li>
+        </ul>
+        
+        <p>You can save your maps locally or save your maps online by registering and sharing them online.</p>
+      </div>
+
+      <div class="img-frame">
+        <img id="img-change-left" class="img-change" src="img/menu/angle-left-solid.svg" />
+        <img id="img-change-content-images" class="img-change-content" src="img/captures/map_rome.jpg" />
+        <img id="img-change-right" class="img-change" src="img/menu/angle-right-solid.svg" />
+      </div>
+    </div>
+
+    <a href="histoAtlas.html"  id="create-empty-map-link">
+      <div id="create-empty-map-content">
+        <img src="img/menu/map-solid.svg" class="icon-menu-new-map" /> 
+        <text id="create_empty_map">Créer une nouvelle carte</text>
+        <img src="img/menu/map-solid.svg" class="icon-menu-new-map" /> 
+      </div>
+    </a>
+
+    <!-- Display user maps -->
+    <fieldset class="fieldset-map-frame" id="user-maps-div">
+      <legend id="user-maps-title">Vos Cartes</legend>
+      <table id="user-maps"></table>
+    </fieldset>
+
+    <!-- Display highlighting maps -->
+    <fieldset class="fieldset-map-frame" id="featured-maps-div">
+      <legend id="featured-maps-title">Cartes mise en avant</legend>
+      <table id="featured-maps"></table>
+    </fieldset>
+
+    <!-- Display public maps -->
+    <fieldset class="fieldset-map-frame" id="public-maps-div">
+      <legend id="public-maps-title">Cartes mise en avant</legend>
+      <table id="public-maps"></table>
+    </fieldset>
+
+    <div id="index-links"></div>
+  </div>
+
+  <script type="text/javascript" src="config/config.js?v=10.1"></script>
+  <script type="text/javascript" src="data/mapData.js?v=10.1"></script>
+  <script type="text/javascript" src="dictionary/dictionary.js?v=10.1"></script>
+  <script type="text/javascript" src="pages/menu.js?v=10.1"></script>
+  <script type="text/javascript" src="menu/menuMapFrame.js?v=10.1"></script>
+  <script type="text/javascript" src="menu/menuLinkFrame.js?v=10.1"></script>
+
+  <script type="text/javascript" src="utils/utils.js?v=10.1"></script>
+  
+  <script type="text/javascript" src="menuHistoAtlas.js?v=10.1"></script>
+
+  <script>
+    let menuHistoAtlas = new MenuHistoAtlas();
+    menuHistoAtlas.init();
+  </script>
+  </body>
+</html>

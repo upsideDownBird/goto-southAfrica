@@ -1,0 +1,1932 @@
+{
+  "params": {
+    "zoom": 7,
+    "minZoom": 5,
+    "maxZoom": 18,
+    "defaultPosition": [
+      30.5,
+      114.0
+    ],
+    "backgroundDefault": "openstreetmap",
+    "backgrounds": [
+      "openstreetmap",
+      "esri_WorldPhysical",
+      "openTopoMap"
+    ],
+    "timeEnable": false,
+    "timeMin": 0,
+    "timeMax": 0,
+    "typeTime": "years",
+    "description": "长江文明之旅：重庆→上海",
+    "scrollTimeEnable": false,
+    "scrollTimeSpeed": 1,
+    "timeBarBigSize": false
+  },
+  "layers": [
+    {
+      "label": {
+        "value": "水路：重庆→宜昌（三峡段）",
+        "textSize": 0,
+        "customPositions": {}
+      },
+      "options": {
+        "color": "#1565C0",
+        "fillColor": "#1565C0",
+        "fillOpacity": 0.6,
+        "weight": 5
+      },
+      "number": 0,
+      "properties": [],
+      "zones": [
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  106.5516,
+                  29.563
+                ],
+                [
+                  107.7309,
+                  29.8637
+                ],
+                [
+                  108.0369,
+                  30.2996
+                ],
+                [
+                  108.4088,
+                  30.8078
+                ],
+                [
+                  108.6977,
+                  30.9305
+                ],
+                [
+                  109.4654,
+                  31.0186
+                ],
+                [
+                  109.8789,
+                  31.0748
+                ],
+                [
+                  110.3407,
+                  31.0424
+                ],
+                [
+                  110.9768,
+                  30.8239
+                ],
+                [
+                  111.2864,
+                  30.6918
+                ]
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 0,
+          "popupContent": "水路：重庆→宜昌（三峡段）"
+        }
+      ]
+    },
+    {
+      "label": {
+        "value": "陆路：宜昌→上海（沿江段）",
+        "textSize": 0,
+        "customPositions": {}
+      },
+      "options": {
+        "color": "#C62828",
+        "fillColor": "#C62828",
+        "fillOpacity": 0.6,
+        "weight": 4
+      },
+      "number": 0,
+      "properties": [],
+      "zones": [
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  111.2864,
+                  30.6918
+                ],
+                [
+                  112.2391,
+                  30.3261
+                ],
+                [
+                  114.3055,
+                  30.5928
+                ],
+                [
+                  116.0019,
+                  29.705
+                ],
+                [
+                  117.0631,
+                  30.5428
+                ],
+                [
+                  117.8121,
+                  30.9455
+                ],
+                [
+                  118.376,
+                  31.334
+                ],
+                [
+                  118.5076,
+                  31.6707
+                ],
+                [
+                  118.7969,
+                  32.0603
+                ],
+                [
+                  119.4528,
+                  32.1896
+                ],
+                [
+                  119.413,
+                  32.3942
+                ],
+                [
+                  119.9741,
+                  31.8106
+                ],
+                [
+                  120.3119,
+                  31.4906
+                ],
+                [
+                  120.5853,
+                  31.299
+                ],
+                [
+                  121.4737,
+                  31.2304
+                ]
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 0,
+          "popupContent": "陆路：宜昌→上海（沿江段）"
+        }
+      ]
+    },
+    {
+      "label": {
+        "value": "三峡段景点",
+        "textSize": 0,
+        "customPositions": {}
+      },
+      "options": {
+        "color": "#42A5F5",
+        "fillColor": "#42A5F5",
+        "fillOpacity": 0.12,
+        "weight": 1
+      },
+      "number": 2,
+      "properties": [],
+      "zones": [
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                106.5516,
+                29.563
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 0,
+          "popupContent": "<b>重庆</b><br>巴蜀文化、码头文化、陪都文化"
+        },
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                107.7309,
+                29.8637
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 1,
+          "popupContent": "<b>丰都</b><br>冥界文化、道教文化"
+        },
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                108.0369,
+                30.2996
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 2,
+          "popupContent": "<b>忠县</b><br>巴蔓子文化、柑橘之乡"
+        },
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                108.4088,
+                30.8078
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 3,
+          "popupContent": "<b>万州</b><br>三峡移民文化、盐井文化"
+        },
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                108.6977,
+                30.9305
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 4,
+          "popupContent": "<b>云阳</b><br>三国文化、张飞文化"
+        },
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                109.4654,
+                31.0186
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 5,
+          "popupContent": "<b>奉节</b><br>诗词文化、白帝城、夔门文化"
+        },
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                109.8789,
+                31.0748
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 6,
+          "popupContent": "<b>巫山</b><br>神女文化、巫山云雨"
+        },
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                110.3407,
+                31.0424
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 7,
+          "popupContent": "<b>巴东</b><br>土家族文化、纤夫文化"
+        },
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                110.9768,
+                30.8239
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 8,
+          "popupContent": "<b>秭归</b><br>屈原文化、端午文化"
+        },
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                111.2864,
+                30.6918
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 9,
+          "popupContent": "<b>宜昌</b><br>水电文化、巴楚文化、三峡门户"
+        }
+      ]
+    },
+    {
+      "label": {
+        "value": "沿江段城镇",
+        "textSize": 0,
+        "customPositions": {}
+      },
+      "options": {
+        "color": "#EF5350",
+        "fillColor": "#EF5350",
+        "fillOpacity": 0.12,
+        "weight": 1
+      },
+      "number": 3,
+      "properties": [],
+      "zones": [
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                111.2864,
+                30.6918
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 0,
+          "popupContent": "<b>宜昌</b><br>水电文化、巴楚文化、三峡门户"
+        },
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                112.2391,
+                30.3261
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 1,
+          "popupContent": "<b>荆州</b><br>三国文化、楚文化、城墙文化"
+        },
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                114.3055,
+                30.5928
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 2,
+          "popupContent": "<b>武汉</b><br>楚文化、辛亥革命、码头文化、九省通衢"
+        },
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                116.0019,
+                29.705
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 3,
+          "popupContent": "<b>九江</b><br>书院文化、白鹿洞书院、陶渊明故里"
+        },
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                117.0631,
+                30.5428
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 4,
+          "popupContent": "<b>安庆</b><br>黄梅戏文化、桐城派文化"
+        },
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                117.8121,
+                30.9455
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 5,
+          "popupContent": "<b>铜陵</b><br>青铜文化、古铜都"
+        },
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                118.376,
+                31.334
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 6,
+          "popupContent": "<b>芜湖</b><br>商埠文化、铁画艺术"
+        },
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                118.5076,
+                31.6707
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 7,
+          "popupContent": "<b>马鞍山</b><br>李白文化、诗歌文化"
+        },
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                118.7969,
+                32.0603
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 8,
+          "popupContent": "<b>南京</b><br>六朝古都、十朝都会、民国文化、秦淮文化"
+        },
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                119.4528,
+                32.1896
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 9,
+          "popupContent": "<b>镇江</b><br>三国文化、镇江三山"
+        },
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                119.413,
+                32.3942
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 10,
+          "popupContent": "<b>扬州</b><br>盐商文化、园林文化、大运河文化"
+        },
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                119.9741,
+                31.8106
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 11,
+          "popupContent": "<b>常州</b><br>春秋文化、淹城遗址"
+        },
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                120.3119,
+                31.4906
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 12,
+          "popupContent": "<b>无锡</b><br>吴文化、太湖文化、民族工商业"
+        },
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                120.5853,
+                31.299
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 13,
+          "popupContent": "<b>苏州</b><br>吴文化、园林文化、丝绸文化"
+        },
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                121.4737,
+                31.2304
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 14,
+          "popupContent": "<b>上海</b><br>海派文化、近代开埠、江南文化"
+        }
+      ]
+    }
+  ],
+  "markers": [
+    {
+      "label": "重庆",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>重庆</b><br>巴蜀文化、码头文化、陪都文化",
+      "position": [
+        29.563,
+        106.5516
+      ],
+      "color": "#1565C0",
+      "size": 28,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-city",
+      "imgKey": "fa-solid fa-city"
+    },
+    {
+      "label": "丰都",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>丰都</b><br>冥界文化、道教文化",
+      "position": [
+        29.8637,
+        107.7309
+      ],
+      "color": "#1976D2",
+      "size": 22,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-city",
+      "imgKey": "fa-solid fa-city"
+    },
+    {
+      "label": "忠县",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>忠县</b><br>巴蔓子文化、柑橘之乡",
+      "position": [
+        30.2996,
+        108.0369
+      ],
+      "color": "#1E88E5",
+      "size": 22,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-city",
+      "imgKey": "fa-solid fa-city"
+    },
+    {
+      "label": "万州",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>万州</b><br>三峡移民文化、盐井文化",
+      "position": [
+        30.8078,
+        108.4088
+      ],
+      "color": "#2196F3",
+      "size": 22,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-city",
+      "imgKey": "fa-solid fa-city"
+    },
+    {
+      "label": "云阳",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>云阳</b><br>三国文化、张飞文化",
+      "position": [
+        30.9305,
+        108.6977
+      ],
+      "color": "#42A5F5",
+      "size": 22,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-city",
+      "imgKey": "fa-solid fa-city"
+    },
+    {
+      "label": "奉节",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>奉节</b><br>诗词文化、白帝城、夔门文化",
+      "position": [
+        31.0186,
+        109.4654
+      ],
+      "color": "#1565C0",
+      "size": 22,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-city",
+      "imgKey": "fa-solid fa-city"
+    },
+    {
+      "label": "巫山",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>巫山</b><br>神女文化、巫山云雨",
+      "position": [
+        31.0748,
+        109.8789
+      ],
+      "color": "#1976D2",
+      "size": 22,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-city",
+      "imgKey": "fa-solid fa-city"
+    },
+    {
+      "label": "巴东",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>巴东</b><br>土家族文化、纤夫文化",
+      "position": [
+        31.0424,
+        110.3407
+      ],
+      "color": "#1E88E5",
+      "size": 22,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-city",
+      "imgKey": "fa-solid fa-city"
+    },
+    {
+      "label": "秭归",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>秭归</b><br>屈原文化、端午文化",
+      "position": [
+        30.8239,
+        110.9768
+      ],
+      "color": "#2196F3",
+      "size": 22,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-city",
+      "imgKey": "fa-solid fa-city"
+    },
+    {
+      "label": "宜昌",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>宜昌</b><br>水电文化、巴楚文化、三峡门户",
+      "position": [
+        30.6918,
+        111.2864
+      ],
+      "color": "#6A1B9A",
+      "size": 22,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-city",
+      "imgKey": "fa-solid fa-city"
+    },
+    {
+      "label": "荆州",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>荆州</b><br>三国文化、楚文化、城墙文化",
+      "position": [
+        30.3261,
+        112.2391
+      ],
+      "color": "#C62828",
+      "size": 22,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-city",
+      "imgKey": "fa-solid fa-city"
+    },
+    {
+      "label": "武汉",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>武汉</b><br>楚文化、辛亥革命、码头文化、九省通衢",
+      "position": [
+        30.5928,
+        114.3055
+      ],
+      "color": "#D32F2F",
+      "size": 28,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-city",
+      "imgKey": "fa-solid fa-city"
+    },
+    {
+      "label": "九江",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>九江</b><br>书院文化、白鹿洞书院、陶渊明故里",
+      "position": [
+        29.705,
+        116.0019
+      ],
+      "color": "#E53935",
+      "size": 22,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-city",
+      "imgKey": "fa-solid fa-city"
+    },
+    {
+      "label": "安庆",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>安庆</b><br>黄梅戏文化、桐城派文化",
+      "position": [
+        30.5428,
+        117.0631
+      ],
+      "color": "#C62828",
+      "size": 22,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-city",
+      "imgKey": "fa-solid fa-city"
+    },
+    {
+      "label": "铜陵",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>铜陵</b><br>青铜文化、古铜都",
+      "position": [
+        30.9455,
+        117.8121
+      ],
+      "color": "#D32F2F",
+      "size": 22,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-city",
+      "imgKey": "fa-solid fa-city"
+    },
+    {
+      "label": "芜湖",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>芜湖</b><br>商埠文化、铁画艺术",
+      "position": [
+        31.334,
+        118.376
+      ],
+      "color": "#E53935",
+      "size": 22,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-city",
+      "imgKey": "fa-solid fa-city"
+    },
+    {
+      "label": "马鞍山",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>马鞍山</b><br>李白文化、诗歌文化",
+      "position": [
+        31.6707,
+        118.5076
+      ],
+      "color": "#C62828",
+      "size": 22,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-city",
+      "imgKey": "fa-solid fa-city"
+    },
+    {
+      "label": "南京",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>南京</b><br>六朝古都、十朝都会、民国文化、秦淮文化",
+      "position": [
+        32.0603,
+        118.7969
+      ],
+      "color": "#B71C1C",
+      "size": 28,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-city",
+      "imgKey": "fa-solid fa-city"
+    },
+    {
+      "label": "镇江",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>镇江</b><br>三国文化、镇江三山",
+      "position": [
+        32.1896,
+        119.4528
+      ],
+      "color": "#C62828",
+      "size": 22,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-city",
+      "imgKey": "fa-solid fa-city"
+    },
+    {
+      "label": "扬州",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>扬州</b><br>盐商文化、园林文化、大运河文化",
+      "position": [
+        32.3942,
+        119.413
+      ],
+      "color": "#D32F2F",
+      "size": 22,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-city",
+      "imgKey": "fa-solid fa-city"
+    },
+    {
+      "label": "常州",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>常州</b><br>春秋文化、淹城遗址",
+      "position": [
+        31.8106,
+        119.9741
+      ],
+      "color": "#E53935",
+      "size": 22,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-city",
+      "imgKey": "fa-solid fa-city"
+    },
+    {
+      "label": "无锡",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>无锡</b><br>吴文化、太湖文化、民族工商业",
+      "position": [
+        31.4906,
+        120.3119
+      ],
+      "color": "#C62828",
+      "size": 22,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-city",
+      "imgKey": "fa-solid fa-city"
+    },
+    {
+      "label": "苏州",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>苏州</b><br>吴文化、园林文化、丝绸文化",
+      "position": [
+        31.299,
+        120.5853
+      ],
+      "color": "#D32F2F",
+      "size": 22,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-city",
+      "imgKey": "fa-solid fa-city"
+    },
+    {
+      "label": "上海",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>上海</b><br>海派文化、近代开埠、江南文化",
+      "position": [
+        31.2304,
+        121.4737
+      ],
+      "color": "#B71C1C",
+      "size": 28,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-city",
+      "imgKey": "fa-solid fa-city"
+    },
+    {
+      "label": "洪崖洞",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>洪崖洞</b><br>巴渝传统吊脚楼建筑群，重庆城市名片",
+      "position": [
+        29.5634,
+        106.5706
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "磁器口古镇",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>磁器口古镇</b><br>千年古镇，嘉陵江畔水陆码头，巴渝民俗缩影",
+      "position": [
+        29.5873,
+        106.446
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "丰都鬼城",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>丰都鬼城</b><br>中国冥界文化中心，道教与民间信仰融合",
+      "position": [
+        29.8637,
+        107.7309
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "石宝寨",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>石宝寨</b><br>江上明珠，中国现存最高穿斗式木构建筑",
+      "position": [
+        30.3503,
+        108.1553
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "张飞庙",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>张飞庙</b><br>三国文化纪念地，纪念蜀汉名将张飞",
+      "position": [
+        30.9305,
+        108.6977
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "白帝城",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>白帝城</b><br>刘备托孤地，李白'朝辞白帝彩云间'诗篇诞生处",
+      "position": [
+        31.0395,
+        109.5727
+      ],
+      "color": "#0D47A1",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "瞿塘峡",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>瞿塘峡</b><br>长江三峡第一峡，夔门天下雄，10元人民币背景图",
+      "position": [
+        31.0186,
+        109.65
+      ],
+      "color": "#0D47A1",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "巫峡",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>巫峡</b><br>三峡中最秀丽的峡谷，巫山十二峰，神女峰传说",
+      "position": [
+        31.0748,
+        109.95
+      ],
+      "color": "#0D47A1",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "小三峡",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>小三峡</b><br>大宁河峡谷风光，悬棺之谜，古栈道遗迹",
+      "position": [
+        31.15,
+        109.88
+      ],
+      "color": "#0D47A1",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "西陵峡",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>西陵峡</b><br>三峡中最长的峡谷，三峡大坝所在地",
+      "position": [
+        30.85,
+        111.1
+      ],
+      "color": "#0D47A1",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "三峡大坝",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>三峡大坝</b><br>世界最大水利枢纽工程，现代中国工程奇迹",
+      "position": [
+        30.8231,
+        111.0034
+      ],
+      "color": "#0D47A1",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "葛洲坝",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>葛洲坝</b><br>长江第一坝，三峡工程先导工程",
+      "position": [
+        30.743,
+        111.2639
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "屈原故里",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>屈原故里</b><br>屈原出生地，端午文化发源地，世界非物质文化遗产",
+      "position": [
+        30.8239,
+        110.9768
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "荆州古城墙",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>荆州古城墙</b><br>中国南方保存最完整的古城墙，关羽大意失荆州",
+      "position": [
+        30.3261,
+        112.2391
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "荆州博物馆",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>荆州博物馆</b><br>馆藏西汉男尸、越王勾践剑等国宝级文物",
+      "position": [
+        30.32,
+        112.23
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "黄鹤楼",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>黄鹤楼</b><br>天下江山第一楼，崔颢'黄鹤一去不复返'千古名篇",
+      "position": [
+        30.5465,
+        114.323
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "湖北省博物馆",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>湖北省博物馆</b><br>曾侯乙编钟、越王勾践剑等镇馆之宝，荆楚文化精华",
+      "position": [
+        30.566,
+        114.348
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "武昌起义纪念馆",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>武昌起义纪念馆</b><br>辛亥革命首义地，终结两千年封建帝制",
+      "position": [
+        30.543,
+        114.31
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "庐山",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>庐山</b><br>白鹿洞书院（理学圣地），飞流直下三千尺，世界文化遗产",
+      "position": [
+        29.5588,
+        115.976
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "鄱阳湖",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>鄱阳湖</b><br>中国最大淡水湖，候鸟越冬圣地，鄱阳湖大战古战场",
+      "position": [
+        29.1,
+        116.2
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "白鹿洞书院",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>白鹿洞书院</b><br>中国四大书院之首，朱熹讲学地，理学发源地",
+      "position": [
+        29.42,
+        115.98
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "振风塔",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>振风塔</b><br>万里长江第一塔，明代建筑，安庆地标",
+      "position": [
+        30.53,
+        117.05
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "铜陵古铜矿遗址",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>铜陵古铜矿遗址</b><br>中国最早的铜采冶遗址，三千年青铜文明",
+      "position": [
+        30.9455,
+        117.8121
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "鸠兹古镇",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>鸠兹古镇</b><br>芜湖古城，徽商重要商埠",
+      "position": [
+        31.334,
+        118.376
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "采石矶",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>采石矶</b><br>李白终老之地，长江三矶之首，捉月台传说",
+      "position": [
+        31.68,
+        118.44
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "李白墓",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>李白墓</b><br>诗仙长眠之地，当涂青山文化遗址",
+      "position": [
+        31.58,
+        118.52
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "中山陵",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>中山陵</b><br>国父孙中山陵寝，民国建筑经典",
+      "position": [
+        32.0603,
+        118.846
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "明孝陵",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>明孝陵</b><br>明太祖朱元璋陵寝，世界文化遗产，神道石刻精美",
+      "position": [
+        32.0578,
+        118.825
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "夫子庙·秦淮河",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>夫子庙·秦淮河</b><br>六朝金粉地，秦淮河畔科举文化与市井繁华",
+      "position": [
+        32.018,
+        118.786
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "南京城墙",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>南京城墙</b><br>世界最长古城墙，明初都城防御体系",
+      "position": [
+        32.04,
+        118.77
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "总统府",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>总统府</b><br>近代中国政治中心，太平天国天王府遗址",
+      "position": [
+        32.035,
+        118.795
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "金山寺",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>金山寺</b><br>'白蛇传'水漫金山传说发生地，江天禅寺",
+      "position": [
+        32.21,
+        119.36
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "北固山",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>北固山</b><br>'何处望神州，满眼风光北固楼'，甘露寺，刘备招亲地",
+      "position": [
+        32.22,
+        119.42
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "瘦西湖",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>瘦西湖</b><br>扬州第一名胜，二十四桥明月夜",
+      "position": [
+        32.3942,
+        119.413
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "个园",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>个园</b><br>中国四大名园之一，盐商私家园林，四季假山",
+      "position": [
+        32.39,
+        119.44
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "淹城遗址",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>淹城遗址</b><br>春秋时期古城遗址，三城三河形制，中国最早城市遗址之一",
+      "position": [
+        31.79,
+        119.95
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "鼋头渚",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>鼋头渚</b><br>太湖佳绝处，郭沫若'太湖佳绝处，毕竟在鼋头'",
+      "position": [
+        31.52,
+        120.22
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "惠山古镇",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>惠山古镇</b><br>无锡历史文化的根，祠堂群文化，惠山泥人",
+      "position": [
+        31.55,
+        120.27
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "拙政园",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>拙政园</b><br>中国四大名园之首，苏州园林代表，世界文化遗产",
+      "position": [
+        31.325,
+        120.63
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "虎丘",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>虎丘</b><br>'到苏州不游虎丘，乃憾事也'——苏轼，云岩寺塔（东方比萨斜塔）",
+      "position": [
+        31.313,
+        120.57
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "平江路",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>平江路</b><br>苏州最古老的水巷，原汁原味的水乡生活",
+      "position": [
+        31.316,
+        120.64
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "外滩",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>外滩</b><br>万国建筑博览群，近代中国开埠通商的见证",
+      "position": [
+        31.24,
+        121.49
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "豫园",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>豫园</b><br>明代江南古典园林，'奇秀甲于东南'",
+      "position": [
+        31.228,
+        121.49
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "东方明珠",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>东方明珠</b><br>上海地标建筑，浦东开发开放的象征",
+      "position": [
+        31.2397,
+        121.4997
+      ],
+      "color": "#1565C0",
+      "size": 20,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-landmark",
+      "imgKey": "fa-solid fa-landmark"
+    },
+    {
+      "label": "解放碑",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>解放碑</b><br>抗战胜利纪功碑，重庆精神象征",
+      "position": [
+        29.563,
+        106.57
+      ],
+      "color": "#FF6F00",
+      "size": 18,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-location-dot",
+      "imgKey": "fa-solid fa-location-dot"
+    },
+    {
+      "label": "夔门",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>夔门</b><br>瞿塘峡西端入口，'夔门天下雄'，10元人民币背景",
+      "position": [
+        31.0186,
+        109.6
+      ],
+      "color": "#FF6F00",
+      "size": 18,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-location-dot",
+      "imgKey": "fa-solid fa-location-dot"
+    },
+    {
+      "label": "神女峰",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>神女峰</b><br>巫峡十二峰最秀丽山峰，神女瑶姬传说",
+      "position": [
+        31.08,
+        109.96
+      ],
+      "color": "#FF6F00",
+      "size": 18,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-location-dot",
+      "imgKey": "fa-solid fa-location-dot"
+    },
+    {
+      "label": "三峡船闸",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>三峡船闸</b><br>世界最大五级船闸，船舶翻越三峡大坝的通航设施",
+      "position": [
+        30.82,
+        111.01
+      ],
+      "color": "#FF6F00",
+      "size": 18,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-location-dot",
+      "imgKey": "fa-solid fa-location-dot"
+    },
+    {
+      "label": "葛洲坝船闸",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>葛洲坝船闸</b><br>长江第一坝船闸，三峡工程先导实验",
+      "position": [
+        30.743,
+        111.2639
+      ],
+      "color": "#FF6F00",
+      "size": 18,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-location-dot",
+      "imgKey": "fa-solid fa-location-dot"
+    },
+    {
+      "label": "宜昌长江公路大桥",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>宜昌长江公路大桥</b><br>长江中下游分界标志性建筑",
+      "position": [
+        30.71,
+        111.38
+      ],
+      "color": "#FF6F00",
+      "size": 18,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-location-dot",
+      "imgKey": "fa-solid fa-location-dot"
+    },
+    {
+      "label": "荆州关帝庙",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>荆州关帝庙</b><br>全国三大关帝庙之一，关羽镇守荆州纪念",
+      "position": [
+        30.3261,
+        112.2391
+      ],
+      "color": "#FF6F00",
+      "size": 18,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-location-dot",
+      "imgKey": "fa-solid fa-location-dot"
+    },
+    {
+      "label": "武汉长江大桥",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>武汉长江大桥</b><br>万里长江第一桥，'一桥飞架南北，天堑变通途'",
+      "position": [
+        30.546,
+        114.28
+      ],
+      "color": "#FF6F00",
+      "size": 18,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-location-dot",
+      "imgKey": "fa-solid fa-location-dot"
+    },
+    {
+      "label": "九江长江大桥",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>九江长江大桥</b><br>京九铁路跨长江大桥，连接鄂赣两省",
+      "position": [
+        29.72,
+        116.0
+      ],
+      "color": "#FF6F00",
+      "size": 18,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-location-dot",
+      "imgKey": "fa-solid fa-location-dot"
+    },
+    {
+      "label": "安庆长江大桥",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>安庆长江大桥</b><br>皖西南交通枢纽",
+      "position": [
+        30.53,
+        117.02
+      ],
+      "color": "#FF6F00",
+      "size": 18,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-location-dot",
+      "imgKey": "fa-solid fa-location-dot"
+    },
+    {
+      "label": "铜陵长江大桥",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>铜陵长江大桥</b><br>中国第一座跨度最大的预应力混凝土斜拉桥",
+      "position": [
+        30.94,
+        117.78
+      ],
+      "color": "#FF6F00",
+      "size": 18,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-location-dot",
+      "imgKey": "fa-solid fa-location-dot"
+    },
+    {
+      "label": "芜湖长江大桥",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>芜湖长江大桥</b><br>公铁两用斜拉桥，中国桥梁建设里程碑",
+      "position": [
+        31.33,
+        118.35
+      ],
+      "color": "#FF6F00",
+      "size": 18,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-location-dot",
+      "imgKey": "fa-solid fa-location-dot"
+    },
+    {
+      "label": "南京长江大桥",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>南京长江大桥</b><br>中国自行设计建造的双层式公铁两用桥，自力更生象征",
+      "position": [
+        32.12,
+        118.74
+      ],
+      "color": "#FF6F00",
+      "size": 18,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-location-dot",
+      "imgKey": "fa-solid fa-location-dot"
+    },
+    {
+      "label": "润扬长江大桥",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>润扬长江大桥</b><br>连接镇江与扬州的悬索桥",
+      "position": [
+        32.22,
+        119.36
+      ],
+      "color": "#FF6F00",
+      "size": 18,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-location-dot",
+      "imgKey": "fa-solid fa-location-dot"
+    },
+    {
+      "label": "江阴长江大桥",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>江阴长江大桥</b><br>中国首座跨径超千米特大型悬索桥",
+      "position": [
+        31.94,
+        120.28
+      ],
+      "color": "#FF6F00",
+      "size": 18,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-location-dot",
+      "imgKey": "fa-solid fa-location-dot"
+    },
+    {
+      "label": "苏通长江大桥",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>苏通长江大桥</b><br>世界最大跨径斜拉桥，连接苏州与南通",
+      "position": [
+        31.79,
+        120.98
+      ],
+      "color": "#FF6F00",
+      "size": 18,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-location-dot",
+      "imgKey": "fa-solid fa-location-dot"
+    },
+    {
+      "label": "吴淞口",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>吴淞口</b><br>长江入海口，黄浦江与长江交汇处",
+      "position": [
+        31.39,
+        121.51
+      ],
+      "color": "#FF6F00",
+      "size": 18,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-location-dot",
+      "imgKey": "fa-solid fa-location-dot"
+    }
+  ],
+  "fontawsome": [
+    "fa-solid fa-city",
+    "fa-solid fa-landmark",
+    "fa-solid fa-location-dot"
+  ]
+}

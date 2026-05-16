@@ -1,0 +1,1572 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>南非旅游助手 - 路线规划</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="lib/element-plus.css">
+  <script src="lib/vue.global.prod.js"></script>
+  <script src="lib/element-plus.min.js"></script>
+  <script src="lib/axios.min.js"></script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Helvetica Neue', Helvetica, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif;
+      background: #f5f7fa;
+      height: 100vh;
+      overflow: hidden;
+    }
+    .chat-container {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      max-width: 900px;
+      margin: 0 auto;
+      background: white;
+      box-shadow: 0 0 30px rgba(0,0,0,0.08);
+    }
+    .chat-header {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-shrink: 0;
+    }
+    .chat-header h1 { font-size: 20px; font-weight: 600; }
+    .chat-header .subtitle { font-size: 13px; opacity: 0.8; margin-top: 2px; }
+    .chat-header .nav-links { display: flex; gap: 12px; }
+    .chat-header .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-size: 13px;
+      opacity: 0.85;
+      padding: 4px 10px;
+      border-radius: 6px;
+      transition: opacity 0.2s;
+    }
+    .chat-header .nav-links a:hover { opacity: 1; background: rgba(255,255,255,0.15); }
+    .messages-area {
+      flex: 1;
+      overflow-y: auto;
+      padding: 20px 24px;
+      scroll-behavior: smooth;
+    }
+    .message {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 20px;
+      animation: fadeIn 0.3s ease;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .message.user { flex-direction: row-reverse; }
+    .message .avatar {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 600;
+      flex-shrink: 0;
+      color: white;
+    }
+    .message.user .avatar { background: linear-gradient(135deg, #667eea, #764ba2); }
+    .message.assistant .avatar { background: linear-gradient(135deg, #67c23a, #409eff); }
+    .message .bubble {
+      max-width: 75%;
+      padding: 12px 16px;
+      border-radius: 16px;
+      font-size: 14px;
+      line-height: 1.6;
+      word-break: break-word;
+    }
+    .message.user .bubble {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      border-bottom-right-radius: 4px;
+    }
+    .message.assistant .bubble {
+      background: #f4f4f5;
+      color: #303133;
+      border-bottom-left-radius: 4px;
+    }
+    .bubble p { margin: 0 0 8px 0; }
+    .bubble p:last-child { margin-bottom: 0; }
+    .bubble strong { font-weight: 600; }
+    .bubble ul, .bubble ol { margin: 4px 0; padding-left: 20px; }
+    .bubble li { margin-bottom: 2px; }
+    .bubble code {
+      background: rgba(0,0,0,0.06);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: 13px;
+    }
+    .bubble pre {
+      background: rgba(0,0,0,0.04);
+      padding: 10px 12px;
+      border-radius: 8px;
+      overflow-x: auto;
+      margin: 8px 0;
+      font-size: 13px;
+    }
+    .bubble .route-card {
+      background: white;
+      border: 1px solid #e4e7ed;
+      border-radius: 10px;
+      padding: 14px;
+      margin: 8px 0;
+    }
+    .bubble .route-card .route-title {
+      font-weight: 600;
+      font-size: 15px;
+      margin-bottom: 8px;
+      color: #303133;
+    }
+    .bubble .route-card .route-meta {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 8px;
+      font-size: 13px;
+      color: #909399;
+    }
+    .bubble .route-card .route-meta span { display: flex; align-items: center; gap: 4px; }
+    .bubble .route-card .daily-plan {
+      font-size: 13px;
+      color: #606266;
+      line-height: 1.8;
+    }
+    .typing-indicator {
+      display: flex;
+      gap: 4px;
+      padding: 8px 0;
+    }
+    .typing-indicator span {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #c0c4cc;
+      animation: typing 1.4s infinite;
+    }
+    .typing-indicator span:nth-child(2) { animation-delay: 0.2s; }
+    .typing-indicator span:nth-child(3) { animation-delay: 0.4s; }
+    @keyframes typing {
+      0%, 60%, 100% { transform: translateY(0); }
+      30% { transform: translateY(-6px); }
+    }
+    .input-area {
+      padding: 16px 24px;
+      border-top: 1px solid #ebeef5;
+      flex-shrink: 0;
+      background: white;
+    }
+    .input-row {
+      display: flex;
+      gap: 12px;
+      align-items: flex-end;
+    }
+    .input-row textarea {
+      flex: 1;
+      border: 1px solid #dcdfe6;
+      border-radius: 12px;
+      padding: 10px 16px;
+      font-size: 14px;
+      font-family: inherit;
+      resize: none;
+      outline: none;
+      transition: border-color 0.2s;
+      min-height: 42px;
+      max-height: 120px;
+      line-height: 1.5;
+    }
+    .input-row textarea:focus { border-color: #667eea; }
+    .input-row textarea::placeholder { color: #c0c4cc; }
+    .send-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      border: none;
+      color: white;
+      font-size: 18px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.2s, transform 0.2s;
+      flex-shrink: 0;
+    }
+    .send-btn:hover { opacity: 0.9; transform: scale(1.05); }
+    .send-btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+    .input-hint {
+      font-size: 12px;
+      color: #c0c4cc;
+      margin-top: 8px;
+      text-align: center;
+    }
+    .view-route-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 10px;
+      padding: 8px 18px;
+      background: linear-gradient(135deg, #67c23a 0%, #409eff 100%);
+      color: white;
+      border: none;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+    .view-route-btn:hover { opacity: 0.9; transform: translateY(-1px); }
+    .view-detail-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 10px;
+      margin-left: 8px;
+      padding: 8px 18px;
+      background: linear-gradient(135deg, #e6a23c 0%, #f56c6c 100%);
+      color: white;
+      border: none;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+    .view-detail-btn:hover { opacity: 0.9; transform: translateY(-1px); }
+    .route-data-badge {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 3px 10px;
+      background: rgba(103,194,58,0.1);
+      color: #67c23a;
+      border-radius: 10px;
+      font-size: 11px;
+    }
+    .welcome-message {
+      text-align: center;
+      padding: 60px 40px;
+      color: #909399;
+    }
+    .welcome-message h2 {
+      font-size: 22px;
+      color: #303133;
+      margin-bottom: 12px;
+    }
+    .welcome-message p { font-size: 14px; margin-bottom: 6px; }
+    .welcome-message .examples {
+      margin-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+    }
+    .welcome-message .example-chip {
+      background: #f0f2f5;
+      border: 1px solid #e4e7ed;
+      border-radius: 20px;
+      padding: 8px 16px;
+      font-size: 13px;
+      color: #606266;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .welcome-message .example-chip:hover {
+      background: #ecf5ff;
+      border-color: #b3d8ff;
+      color: #409eff;
+    }
+    /* 行程卡片样式 */
+    .travel-card {
+      background: linear-gradient(135deg, #f5f7fa 0%, #e4e7ed 100%);
+      border: 1px solid #dcdfe6;
+      border-radius: 12px;
+      padding: 16px;
+      margin: 12px 0;
+      max-width: 95%;
+    }
+    .travel-card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+    .travel-card-title {
+      font-size: 15px;
+      font-weight: 600;
+      color: #303133;
+    }
+    .travel-card-actions {
+      display: flex;
+      gap: 8px;
+    }
+    .travel-card-actions button {
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s;
+    }
+    .travel-edit-btn {
+      background: #409eff;
+      color: white;
+    }
+    .travel-edit-btn:hover {
+      background: #66b1ff;
+    }
+    .travel-save-btn {
+      background: #67c23a;
+      color: white;
+    }
+    .travel-save-btn:hover {
+      background: #85ce61;
+    }
+    .travel-cancel-btn {
+      background: #909399;
+      color: white;
+    }
+    .travel-cancel-btn:hover {
+      background: #a6a9ad;
+    }
+    .travel-overview {
+      font-size: 13px;
+      color: #909399;
+      margin-bottom: 12px;
+      line-height: 1.6;
+    }
+    .travel-content {
+      font-size: 13px;
+      line-height: 1.8;
+      color: #606266;
+      max-height: 500px;
+      overflow-y: auto;
+    }
+    .travel-content::-webkit-scrollbar {
+      width: 4px;
+    }
+    .travel-content::-webkit-scrollbar-thumb {
+      background: #c0c4cc;
+      border-radius: 2px;
+    }
+    .travel-day-card {
+      background: white;
+      border: 1px solid #e4e7ed;
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-bottom: 8px;
+    }
+    .travel-day-card:last-child {
+      margin-bottom: 0;
+    }
+    .travel-day-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+    }
+    .travel-day-num {
+      font-size: 14px;
+      font-weight: 600;
+      color: #303133;
+    }
+    .travel-day-distance {
+      font-size: 12px;
+      color: #909399;
+      background: #f0f2f5;
+      padding: 2px 8px;
+      border-radius: 10px;
+    }
+    .travel-day-title {
+      font-size: 13px;
+      color: #606266;
+      margin-bottom: 6px;
+    }
+    .travel-day-activities {
+      font-size: 12px;
+      color: #909399;
+      padding-left: 16px;
+      margin: 0;
+    }
+    .travel-day-activities li {
+      margin-bottom: 2px;
+    }
+    .travel-day-accommodation {
+      font-size: 12px;
+      color: #67c23a;
+      margin-top: 4px;
+    }
+    .travel-tips {
+      background: #fdf6ec;
+      border: 1px solid #faecd8;
+      border-radius: 8px;
+      padding: 10px 14px;
+      margin-top: 12px;
+    }
+    .travel-tips-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: #e6a23c;
+      margin-bottom: 6px;
+    }
+    .travel-tips-list {
+      font-size: 12px;
+      color: #909399;
+      margin: 0;
+      padding-left: 16px;
+    }
+    .travel-tips-list li {
+      margin-bottom: 2px;
+    }
+    /* 编辑模式 */
+    .travel-edit-day {
+      background: white;
+      border: 1px solid #dcdfe6;
+      border-radius: 10px;
+      padding: 12px;
+      margin-bottom: 8px;
+    }
+    .travel-edit-day label {
+      display: block;
+      font-size: 12px;
+      color: #909399;
+      margin-bottom: 4px;
+    }
+    .travel-edit-day input,
+    .travel-edit-day textarea {
+      width: 100%;
+      border: 1px solid #dcdfe6;
+      border-radius: 6px;
+      padding: 6px 10px;
+      font-size: 13px;
+      font-family: inherit;
+      outline: none;
+      transition: border-color 0.2s;
+      margin-bottom: 6px;
+    }
+    .travel-edit-day input:focus,
+    .travel-edit-day textarea:focus {
+      border-color: #409eff;
+    }
+    .travel-edit-day textarea {
+      min-height: 60px;
+      resize: vertical;
+    }
+    .travel-edit-actions {
+      display: flex;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .travel-edit-actions button {
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s;
+    }
+    .travel-add-day-btn {
+      background: #e6a23c;
+      color: white;
+      margin-top: 8px;
+    }
+    .travel-add-day-btn:hover {
+      background: #ebb563;
+    }
+    .travel-remove-day-btn {
+      background: #f56c6c;
+      color: white;
+      font-size: 11px;
+      padding: 4px 10px;
+    }
+    .travel-remove-day-btn:hover {
+      background: #f78989;
+    }
+    .travel-save-btn {
+      background: linear-gradient(135deg, #67c23a 0%, #85ce61 100%);
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .travel-save-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(103, 194, 58, 0.3);
+    }
+    /* 行程修改确认卡片 */
+    .travel-update-card {
+      background: linear-gradient(135deg, #ecf5ff 0%, #e4e7ed 100%);
+      border: 2px solid #409eff;
+      border-radius: 12px;
+      padding: 16px;
+      margin-top: 12px;
+    }
+    .travel-update-card h4 {
+      color: #409eff;
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
+    .travel-update-preview {
+      background: white;
+      border: 1px solid #dcdfe6;
+      border-radius: 8px;
+      padding: 12px;
+      max-height: 300px;
+      overflow-y: auto;
+      font-size: 13px;
+      line-height: 1.8;
+      white-space: pre-wrap;
+      margin-bottom: 12px;
+    }
+    .travel-update-preview::-webkit-scrollbar {
+      width: 4px;
+    }
+    .travel-update-preview::-webkit-scrollbar-thumb {
+      background: #c0c4cc;
+      border-radius: 2px;
+    }
+    .travel-update-actions {
+      display: flex;
+      gap: 10px;
+      justify-content: flex-end;
+    }
+    .travel-confirm-btn {
+      background: linear-gradient(135deg, #409eff 0%, #66b1ff 100%);
+      color: white;
+      border: none;
+      padding: 10px 24px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .travel-confirm-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(64, 158, 255, 0.3);
+    }
+    .travel-reject-btn {
+      background: #909399;
+      color: white;
+      border: none;
+      padding: 10px 24px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .travel-reject-btn:hover {
+      background: #a6a9ad;
+    }
+    .travel-summary {
+      background: #f0f9eb;
+      border: 1px solid #e1f3d8;
+      border-radius: 8px;
+      padding: 12px;
+      margin-top: 12px;
+      font-size: 13px;
+      color: #67c23a;
+    }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <div class="chat-container">
+      <!-- 头部 -->
+      <div class="chat-header">
+        <div>
+          <h1>南非旅游助手</h1>
+          <div class="subtitle">智能路线规划 · 多轮对话</div>
+        </div>
+        <div class="nav-links">
+          <a href="index.html">数据管理</a>
+          <a href="#" @click.prevent="resetChat">新对话</a>
+          <a href="#" @click.prevent="viewTravelDescription">行程描述</a>
+          <a href="#" @click.prevent="viewTravelDetail">行程详情</a>
+        </div>
+      </div>
+
+      <!-- 消息区域 -->
+      <div class="messages-area" ref="messagesArea">
+        <!-- 欢迎消息 -->
+        <div v-if="messages.length === 0" class="welcome-message">
+          <h2>你好，我是南非旅游助手</h2>
+          <p>告诉我你的旅行需求，我来帮你规划南非最佳路线</p>
+          <p style="font-size:13px; color:#c0c4cc;">支持多轮对话，可以随时调整方案</p>
+        </div>
+
+        <!-- 行程卡片 -->
+        <div v-if="travelData && messages.length === 0" class="travel-card">
+          <div class="travel-card-header">
+            <div class="travel-card-title">{{ travelData.title || '已保存的行程' }}</div>
+            <div class="travel-card-actions">
+              <button v-if="!travelEditing" class="travel-edit-btn" @click="startEditTravel">编辑行程</button>
+              <button v-if="travelEditing" class="travel-save-btn" @click="saveTravel">保存修改</button>
+              <button v-if="travelEditing" class="travel-cancel-btn" @click="cancelEditTravel">取消</button>
+            </div>
+          </div>
+
+          <!-- 查看模式 -->
+          <div v-if="!travelEditing" class="travel-content">
+            <div v-if="travelData.overview" class="travel-overview">{{ travelData.overview }}</div>
+            <div v-for="day in travelData.days" :key="day.day" class="travel-day-card">
+              <div class="travel-day-header">
+                <span class="travel-day-num">Day {{ day.day }}</span>
+                <span v-if="day.distance" class="travel-day-distance">{{ day.distance }}</span>
+              </div>
+              <div class="travel-day-title">{{ day.title }}</div>
+              <ul v-if="day.activities && day.activities.length" class="travel-day-activities">
+                <li v-for="act in day.activities" :key="act">{{ act }}</li>
+              </ul>
+              <div v-if="day.accommodation" class="travel-day-accommodation">住宿：{{ day.accommodation }}</div>
+            </div>
+            <div v-if="travelData.tips && Object.keys(travelData.tips).length" class="travel-tips">
+              <div class="travel-tips-title">简明实用贴士</div>
+              <ul class="travel-tips-list">
+                <li v-for="(val, key) in travelData.tips" :key="key">{{ key }}：{{ val }}</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 编辑模式 -->
+          <div v-else class="travel-content">
+            <div style="margin-bottom:8px;">
+              <label>行程标题</label>
+              <input v-model="travelEditData.title" placeholder="行程标题" />
+            </div>
+            <div style="margin-bottom:8px;">
+              <label>路线概览</label>
+              <input v-model="travelEditData.overview" placeholder="路线概览" />
+            </div>
+            <div v-for="(day, idx) in travelEditData.days" :key="idx" class="travel-edit-day">
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+                <strong>Day {{ day.day }}</strong>
+                <button class="travel-remove-day-btn" @click="removeEditDay(idx)">删除</button>
+              </div>
+              <label>天数</label>
+              <input v-model.number="day.day" type="number" min="1" />
+              <label>标题</label>
+              <input v-model="day.title" placeholder="当日标题" />
+              <label>车程</label>
+              <input v-model="day.distance" placeholder="如：约 550km / 6h" />
+              <label>活动（每行一条）</label>
+              <textarea :value="day.activities.join('\n')" @input="day.activities = $event.target.value.split('\n').filter(Boolean)" placeholder="活动内容"></textarea>
+              <label>住宿</label>
+              <input v-model="day.accommodation" placeholder="住宿地点" />
+            </div>
+            <div class="travel-edit-actions">
+              <button class="travel-add-day-btn" @click="addEditDay">+ 添加一天</button>
+            </div>
+            <div style="margin-top:10px;">
+              <label>贴士（JSON key-value）</label>
+              <textarea v-model="travelEditTipsRaw" placeholder='{"车型":"SUV","加油":"城镇加满"}' style="width:100%; min-height:80px; border:1px solid #dcdfe6; border-radius:6px; padding:6px 10px; font-size:13px; font-family:inherit; outline:none;"></textarea>
+            </div>
+          </div>
+        </div>
+
+        <!-- 消息列表 -->
+        <div v-for="(msg, i) in messages" :key="i" :class="['message', msg.role]">
+          <div class="avatar">{{ msg.role === 'user' ? '我' : 'AI' }}</div>
+          <div class="bubble">
+            <div v-html="renderMarkdown(msg.content)"></div>
+
+            <!-- 行程修改确认卡片 -->
+            <div v-if="msg.travelUpdate && !msg.travelUpdate.confirmed" class="travel-update-card">
+              <h4>行程修改预览</h4>
+              <div class="travel-update-preview">{{ typeof msg.travelUpdate.newContent === 'object' ? formatTravelPreview(msg.travelUpdate.newContent) : msg.travelUpdate.newContent }}</div>
+              <div class="travel-update-actions">
+                <button class="travel-reject-btn" @click="rejectTravelUpdate(i)">取消</button>
+                <button class="travel-confirm-btn" @click="confirmTravelUpdate(i)">确认保存修改</button>
+              </div>
+            </div>
+
+            <!-- 已确认保存提示 -->
+            <div v-if="msg.travelUpdate && msg.travelUpdate.confirmed" class="travel-summary">
+              行程已更新保存
+            </div>
+          </div>
+        </div>
+
+        <!-- 打字指示器 -->
+        <div v-if="loading" class="message assistant">
+          <div class="avatar">AI</div>
+          <div class="bubble">
+            <div class="typing-indicator">
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 路线查看按钮 -->
+        <div v-if="showRouteButtons" style="text-align:center; padding: 8px 0;">
+          <button class="view-route-btn" @click="viewRouteOnMap">
+            &#128506; 在地图上查看路线
+          </button>
+          <button class="view-detail-btn" @click="viewRouteDetail">
+            &#128203; 查看详情
+          </button>
+        </div>
+        <!-- 行程整体路线按钮 -->
+        <div v-if="showTravelRouteBtn" style="text-align:center; padding: 8px 0;">
+          <button class="view-route-btn" @click="viewTravelRouteOnMap">
+            &#128506; 查看行程整体路线地图
+          </button>
+        </div>
+        <!-- 无路线数据时的提示 -->
+        <div v-if="showMapHint" style="text-align:center; padding: 8px 0;">
+          <button class="view-route-btn" disabled style="opacity:0.5; cursor:not-allowed;">
+            &#128506; 请先规划路线后再查看地图
+          </button>
+        </div>
+      </div>
+
+      <!-- 输入区域 -->
+      <div class="input-area">
+        <div class="input-row">
+          <textarea
+            v-model="input"
+            @keydown.enter.exact="sendMessage"
+            placeholder="描述你的旅行需求..."
+            rows="1"
+            ref="inputField"
+          ></textarea>
+          <button class="send-btn" @click="sendMessage" :disabled="!input.trim() || loading">
+            &#10148;
+          </button>
+        </div>
+        <div class="input-hint">Enter 发送 · 支持多轮对话调整方案</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const { createApp, ref, computed, nextTick, onMounted } = Vue;
+
+    const app = createApp({
+      setup() {
+        const messages = ref([]);
+        const input = ref('');
+        const loading = ref(false);
+        const messagesArea = ref(null);
+        const inputField = ref(null);
+        const lastRouteData = ref(null);
+        const API_BASE = window.location.origin;
+
+        // 行程记忆相关
+        const travelData = ref(null);
+        const travelEditing = ref(false);
+        const travelEditData = ref({ title: '', overview: '', days: [], tips: {} });
+        const travelEditTipsRaw = ref('{}');
+
+        // 检查助手消息是否涉及方案决策/确认
+        const decisionKeywords = [
+          /方案[一二三四五六七八九十\d]/, /方案[：:]/, /选项[一二三四\d]/,
+          /您.*选/, /你.*选/, /哪.*方案/, /哪个.*方案/,
+          /是否.*确认/, /是否.*保存/, /要.*保存/, /需要.*保存/,
+          /确认.*行程/, /确认.*路线/, /确认.*方案/,
+        ];
+        function isDecisionMessage() {
+          for (let i = messages.value.length - 1; i >= 0; i--) {
+            const msg = messages.value[i];
+            if (msg.role === 'assistant') {
+              return decisionKeywords.some(p => p.test(msg.content || ''));
+            }
+          }
+          return false;
+        }
+        function userWantsMap() {
+          return messages.value.some(
+            m => m.role === 'user' && /查看.*路线|查看.*地图|看.*地图|看.*路线|在地图上|整体路线|行程.*地图|路线.*地图/.test(m.content)
+          );
+        }
+
+        // 尝试从 localStorage 恢复路线数据
+        function tryRestoreRouteData() {
+          if (lastRouteData.value && lastRouteData.value.length > 0) return true;
+          const cached = localStorage.getItem('chat_last_route');
+          if (cached) {
+            try {
+              lastRouteData.value = JSON.parse(cached);
+              return lastRouteData.value && lastRouteData.value.length > 0;
+            } catch (e) {}
+          }
+          return false;
+        }
+
+        // 是否显示路线按钮（有路线数据）
+        const showRouteButtons = computed(() => {
+          if (loading.value) return false;
+          if (lastRouteData.value && lastRouteData.value.length > 0) return true;
+          if (isDecisionMessage() || userWantsMap()) {
+            return tryRestoreRouteData();
+          }
+          return false;
+        });
+
+        // 用户请求查看地图但暂无路线数据
+        const showMapHint = computed(() => {
+          if (loading.value) return false;
+          if (showRouteButtons.value) return false;
+          if (showTravelRouteBtn.value) return false;
+          return userWantsMap();
+        });
+
+        // 显示行程整体路线按钮（有行程数据且用户想看地图或处于决策阶段）
+        const showTravelRouteBtn = computed(() => {
+          if (loading.value) return false;
+          if (!travelData.value) return false;
+          if (showRouteButtons.value) return false;
+          return userWantsMap() || isDecisionMessage();
+        });
+
+        // 检测当前对话是否关于特定天数的路线
+        function detectRouteType() {
+          // 检查最近的用户消息中是否包含特定天数的提及
+          const recentMessages = messages.value.slice(-5);
+          const dayPatterns = [
+            /DAY\s*(\d+)/i,
+            /第\s*(\d+)\s*天/,
+            /day\s*(\d+)/i,
+            /天\s*(\d+)/i
+          ];
+
+          for (const msg of recentMessages) {
+            if (msg.role === 'user') {
+              for (const pattern of dayPatterns) {
+                const match = msg.content.match(pattern);
+                if (match) {
+                  const dayNum = parseInt(match[1]);
+                  if (dayNum > 0 && dayNum <= 31) {
+                    console.log('[chat] 检测到特定天数路线:', dayNum);
+                    return { type: 'specific', day: dayNum };
+                  }
+                }
+              }
+            }
+          }
+
+          // 检查路线数据是否只包含特定天数
+          if (lastRouteData.value && lastRouteData.value.length > 0) {
+            const route = lastRouteData.value[0];
+            if (route.daily_plans && route.daily_plans.length <= 2) {
+              // 如果只有1-2天的行程，可能是特定天数
+              const days = route.daily_plans.map(dp => dp.day);
+              console.log('[chat] 路线数据包含特定天数:', days);
+              return { type: 'specific', days: days };
+            }
+          }
+
+          console.log('[chat] 检测到整体路线');
+          return { type: 'overall' };
+        }
+
+        // 加载行程数据
+        async function loadTravel() {
+          try {
+            const resp = await fetch(`${API_BASE}/api/travel/load`);
+            if (resp.ok) {
+              const data = await resp.json();
+              if (data.exists && data.content) {
+                travelData.value = data.content;
+                console.log('[travel] 已加载行程数据');
+              }
+            }
+          } catch (err) {
+            console.warn('[travel] 加载行程失败:', err);
+          }
+        }
+
+        // 开始编辑行程
+        function startEditTravel() {
+          if (travelData.value) {
+            travelEditData.value = JSON.parse(JSON.stringify(travelData.value));
+            travelEditTipsRaw.value = JSON.stringify(travelData.value.tips || {}, null, 2);
+          }
+          travelEditing.value = true;
+        }
+
+        // 取消编辑
+        function cancelEditTravel() {
+          travelEditing.value = false;
+        }
+
+        // 添加一天
+        function addEditDay() {
+          const maxDay = travelEditData.value.days.reduce((m, d) => Math.max(m, d.day), 0);
+          travelEditData.value.days.push({
+            day: maxDay + 1,
+            title: '',
+            distance: null,
+            activities: [],
+            accommodation: null
+          });
+        }
+
+        // 删除一天
+        function removeEditDay(idx) {
+          travelEditData.value.days.splice(idx, 1);
+        }
+
+        // 保存行程
+        async function saveTravel() {
+          try {
+            // 解析贴士 JSON
+            let tips = {};
+            try {
+              tips = JSON.parse(travelEditTipsRaw.value);
+            } catch (e) {
+              messages.value.push({ role: 'assistant', content: '贴士 JSON 格式错误，请检查' });
+              scrollToBottom();
+              return;
+            }
+            travelEditData.value.tips = tips;
+
+            const resp = await fetch(`${API_BASE}/api/travel/save`, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ content: travelEditData.value }),
+            });
+            if (resp.ok) {
+              travelData.value = JSON.parse(JSON.stringify(travelEditData.value));
+              travelEditing.value = false;
+              messages.value.push({
+                role: 'assistant',
+                content: '行程已保存到 travel.json'
+              });
+              syncTravelRoute(JSON.stringify(travelEditData.value));
+              scrollToBottom();
+            } else {
+              throw new Error('保存失败');
+            }
+          } catch (err) {
+            messages.value.push({
+              role: 'assistant',
+              content: `保存失败: ${err.message}`
+            });
+            scrollToBottom();
+          }
+        }
+
+        // 简单的 Markdown 渲染
+        function renderMarkdown(text) {
+          if (!text) return '';
+          let html = text
+            // 转义 HTML
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            // 粗体
+            .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+            // 行内代码
+            .replace(/`([^`]+)`/g, '<code>$1</code>')
+            // 换行
+            .replace(/\n/g, '<br>');
+          return html;
+        }
+
+        function scrollToBottom() {
+          nextTick(() => {
+            if (messagesArea.value) {
+              messagesArea.value.scrollTop = messagesArea.value.scrollHeight;
+            }
+          });
+        }
+
+        async function sendMessage(e) {
+          if (e && e.shiftKey) return; // Shift+Enter 换行
+          if (e) e.preventDefault();
+
+          const text = input.value.trim();
+          if (!text || loading.value) return;
+
+          messages.value.push({ role: 'user', content: text });
+          input.value = '';
+          loading.value = true;
+          scrollToBottom();
+
+          try {
+            // 构建请求体，包含行程上下文
+            const requestBody = {
+              message: text,
+              travel_context: travelData.value ? JSON.stringify(travelData.value) : null
+            };
+
+            const resp = await fetch(`${API_BASE}/api/chat`, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(requestBody),
+            });
+            const data = await resp.json();
+            console.log('[chat] API response:', data);
+            console.log('[chat] route_data:', data.route_data);
+
+            if (!resp.ok) {
+              messages.value.push({
+                role: 'assistant',
+                content: `抱歉，出了点问题：${data.detail || '未知错误'}`
+              });
+            } else {
+              // 检查回复中是否包含行程修改
+              const reply = data.reply;
+              const travelUpdate = checkTravelUpdate(reply);
+
+              const newMsg = {
+                role: 'assistant',
+                content: reply,
+                travelUpdate: travelUpdate ? { newContent: travelUpdate, confirmed: false } : null
+              };
+              messages.value.push(newMsg);
+
+              if (data.route_data && data.route_data.length > 0) {
+                lastRouteData.value = data.route_data;
+                localStorage.setItem('chat_last_route', JSON.stringify(data.route_data));
+                console.log('[chat] 路线数据已保存，共', data.route_data.length, '条');
+              }
+            }
+          } catch (err) {
+            messages.value.push({
+              role: 'assistant',
+              content: `网络错误，请确认后端服务已启动（localhost:8000）`
+            });
+          }
+
+          loading.value = false;
+          scrollToBottom();
+
+          // 保存到 localStorage
+          localStorage.setItem('chat_messages', JSON.stringify(messages.value));
+        }
+
+        // 检查回复中是否包含行程修改
+        function checkTravelUpdate(reply) {
+          // 先尝试从回复中提取 JSON 格式的行程数据
+          const jsonMatch = reply.match(/```json\s*([\s\S]*?)```/);
+          if (jsonMatch) {
+            try {
+              const parsed = JSON.parse(jsonMatch[1]);
+              if (parsed.days || parsed.title) {
+                return parsed;
+              }
+            } catch (e) {}
+          }
+
+          // 尝试直接解析整个回复为 JSON
+          try {
+            const parsed = JSON.parse(reply);
+            if (parsed.days || parsed.title) {
+              return parsed;
+            }
+          } catch (e) {}
+
+          // 回退：检查是否包含 Day 或 天 的行程格式（文本模式）
+          const travelPatterns = [
+            /Day\s*\d+/i,
+            /第\s*\d+\s*天/,
+            /住宿[：:]/,
+            /车程[：:]/,
+            /行程安排/
+          ];
+          const hasTravel = travelPatterns.some(pattern => pattern.test(reply));
+
+          if (hasTravel) {
+            const dayMatch = reply.match(/(Day\s*\d+[\s\S]*?)(?:简明实用贴士|$)/i);
+            if (dayMatch) {
+              return dayMatch[1].trimEnd();
+            }
+            return reply;
+          }
+          return null;
+        }
+
+        // 同步行程路线到 south_africa_roadtrip.json
+        async function syncTravelRoute(content) {
+          let data = content;
+          if (typeof content === 'string') {
+            try { data = JSON.parse(content); } catch (e) {}
+          }
+          const placeNames = extractPlaceNames(data);
+          if (placeNames.length < 2) {
+            console.warn('[travel] 地名不足，跳过路线同步:', placeNames);
+            return;
+          }
+          try {
+            console.log('[travel] 同步行程路线:', placeNames);
+            const resp = await fetch(`${API_BASE}/api/route/generate-from-names`, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                place_names: placeNames,
+                route_name: '行程整体路线',
+                target_file: 'south_africa_roadtrip'
+              }),
+            });
+            if (resp.ok) {
+              const data = await resp.json();
+              console.log('[travel] 路线已同步:', data);
+            } else {
+              console.warn('[travel] 路线同步失败:', resp.status);
+            }
+          } catch (err) {
+            console.warn('[travel] 路线同步异常:', err);
+          }
+        }
+
+        // 合并行程修改：将新天数合并到现有行程中，保留未修改的部分
+        function mergeTravelContent(existing, newContent) {
+          // 如果 newContent 是字符串（LLM 返回的文本），尝试解析为 JSON
+          let newData;
+          if (typeof newContent === 'string') {
+            try {
+              newData = JSON.parse(newContent);
+            } catch (e) {
+              // 解析失败，尝试从文本中提取行程结构
+              console.warn('[travel] 无法解析为 JSON，返回原始内容');
+              return existing;
+            }
+          } else {
+            newData = newContent;
+          }
+
+          // 如果 existing 为空，直接返回新数据
+          if (!existing || !existing.days) {
+            return newData;
+          }
+
+          const existingDays = existing.days || [];
+          const newDays = newData.days || [];
+          const mergedDays = [...existingDays];
+
+          for (const newDay of newDays) {
+            const idx = mergedDays.findIndex(d => d.day === newDay.day);
+            if (idx >= 0) {
+              mergedDays[idx] = newDay;
+            } else {
+              mergedDays.push(newDay);
+            }
+          }
+
+          // 按天数排序
+          mergedDays.sort((a, b) => a.day - b.day);
+
+          return {
+            ...existing,
+            ...newData,
+            days: mergedDays
+          };
+        }
+
+        // 确认保存行程修改
+        async function confirmTravelUpdate(messageIndex) {
+          const msg = messages.value[messageIndex];
+          if (!msg || !msg.travelUpdate) return;
+
+          // 将修改内容合并到现有行程中
+          const mergedContent = travelData.value
+            ? mergeTravelContent(travelData.value, msg.travelUpdate.newContent)
+            : (typeof msg.travelUpdate.newContent === 'string'
+                ? JSON.parse(msg.travelUpdate.newContent)
+                : msg.travelUpdate.newContent);
+
+          try {
+            const resp = await fetch(`${API_BASE}/api/travel/save`, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ content: mergedContent }),
+            });
+            if (resp.ok) {
+              travelData.value = mergedContent;
+              msg.travelUpdate.confirmed = true;
+              messages.value.push({
+                role: 'assistant',
+                content: '行程已更新保存！修改内容已合并到 travel.json 文件。'
+              });
+              scrollToBottom();
+              syncTravelRoute(JSON.stringify(mergedContent));
+            }
+          } catch (err) {
+            console.error('[travel] 保存行程失败:', err);
+            messages.value.push({
+              role: 'assistant',
+              content: `保存失败: ${err.message}`
+            });
+          }
+        }
+
+        // 格式化行程预览
+        function formatTravelPreview(data) {
+          if (!data) return '';
+          let text = '';
+          if (data.title) text += data.title + '\n';
+          if (data.overview) text += data.overview + '\n\n';
+          if (data.days) {
+            for (const day of data.days) {
+              text += `Day ${day.day}｜${day.title}`;
+              if (day.distance) text += ` (${day.distance})`;
+              text += '\n';
+              if (day.activities) {
+                for (const act of day.activities) {
+                  text += `  - ${act}\n`;
+                }
+              }
+              if (day.accommodation) text += `  住宿：${day.accommodation}\n`;
+              text += '\n';
+            }
+          }
+          return text.trim();
+        }
+
+        // 取消行程修改
+        function rejectTravelUpdate(messageIndex) {
+          const msg = messages.value[messageIndex];
+          if (!msg || !msg.travelUpdate) return;
+
+          msg.travelUpdate = null;
+          messages.value.push({
+            role: 'assistant',
+            content: '已取消行程修改。'
+          });
+          scrollToBottom();
+        }
+
+        function sendExample(text) {
+          input.value = text;
+          sendMessage();
+        }
+
+        async function resetChat() {
+          try {
+            await fetch(`${API_BASE}/api/chat/reset`, { method: 'POST' });
+          } catch (e) {}
+          messages.value = [];
+          lastRouteData.value = null;
+          localStorage.removeItem('chat_messages');
+          localStorage.removeItem('chat_last_route');
+        }
+
+        async function viewRouteOnMap() {
+          if (!lastRouteData.value || !lastRouteData.value.length) {
+            console.warn('[chat] lastRouteData 为空');
+            return;
+          }
+          console.log('[chat] lastRouteData 原始数据:', JSON.stringify(lastRouteData.value).substring(0, 500));
+          const validRoutes = lastRouteData.value.filter(r => r.nodes && r.nodes.length >= 2);
+          if (!validRoutes.length) {
+            console.warn('[chat] 没有有效的路线数据');
+            return;
+          }
+
+          const route = validRoutes[0];
+          const segmentCount = route.nodes.length - 1;
+          const estimatedTime = Math.ceil(segmentCount * 1.5);
+
+          // 检测路线类型
+          const routeType = detectRouteType();
+          const isSpecificRoute = routeType.type === 'specific';
+
+          // 显示加载提示
+          const loadingMsg = isSpecificRoute
+            ? `正在生成第 ${routeType.day || routeType.days?.join(', ')} 天的真实道路路线（约 ${estimatedTime} 秒）...`
+            : `正在生成整体路线的真实道路路线（约 ${estimatedTime} 秒）...`;
+          messages.value.push({ role: 'assistant', content: loadingMsg });
+          scrollToBottom();
+
+          console.log('[chat] 生成 OSRM 路线:', route.route_id, '节点:', route.nodes.length, '类型:', routeType.type);
+
+          // 调用后端 API 生成 OSRM 路线
+          try {
+            loading.value = true;
+
+            // 根据路线类型选择目标文件
+            const targetFile = isSpecificRoute ? 'tmp' : 'south_africa_roadtrip';
+
+            const resp = await fetch(`${API_BASE}/api/route/generate-historical`, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                nodes: route.nodes,
+                route_name: route.route_id || 'AI推荐路线',
+                target_file: targetFile,
+                dataset: 'south-africa'
+              }),
+            });
+
+            if (!resp.ok) {
+              const err = await resp.json();
+              throw new Error(err.detail || '生成路线失败');
+            }
+
+            const data = await resp.json();
+            console.log('[chat] OSRM 路线已生成:', data);
+
+            // 跳转到 Historical-Atlas
+            window.location.href = `/atlas/histoAtlas.html?file=${data.filename}`;
+          } catch (err) {
+            console.error('[chat] 生成路线失败:', err);
+            messages.value.push({ role: 'assistant', content: `生成路线失败: ${err.message}` });
+            scrollToBottom();
+          } finally {
+            loading.value = false;
+          }
+        }
+
+        function viewRouteDetail() {
+          if (!lastRouteData.value || !lastRouteData.value.length) {
+            console.warn('[chat] lastRouteData 为空');
+            return;
+          }
+          const validRoutes = lastRouteData.value.filter(r => r.nodes && r.nodes.length >= 2);
+          if (!validRoutes.length) return;
+
+          // 检测路线类型
+          const routeType = detectRouteType();
+          const route = validRoutes[0];
+
+          // 添加路线类型信息到路由数据
+          const routeWithType = {
+            ...route,
+            routeType: routeType.type,
+            specificDay: routeType.day || routeType.days
+          };
+
+          console.log('[chat] 查看详情，路线类型:', routeType.type);
+          localStorage.setItem('detail_route', JSON.stringify(routeWithType));
+          window.location.href = 'detail.html';
+        }
+
+        // 从行程数据中提取地名列表（按顺序）
+        function extractPlaceNames(content) {
+          if (!content) return [];
+          const names = [];
+          const seen = new Set();
+
+          let data;
+          if (typeof content === 'string') {
+            try { data = JSON.parse(content); } catch (e) { return []; }
+          } else {
+            data = content;
+          }
+
+          // 从 overview 字段提取（如 "约翰内斯堡 → 克鲁格国家公园 → 开普敦"）
+          if (data.overview) {
+            const parts = data.overview.split(/→|->|—|–/);
+            for (const part of parts) {
+              const name = part.trim().replace(/^[\s\d｜|:]+/, '').replace(/\(.*?\)/g, '').trim();
+              if (name && name.length >= 2 && !seen.has(name)) {
+                names.push(name);
+                seen.add(name);
+              }
+            }
+          }
+
+          // 从 days 的 title 字段提取
+          if (names.length < 2 && data.days) {
+            for (const day of data.days) {
+              if (day.title) {
+                const parts = day.title.split(/→|->|—|–/);
+                for (const part of parts) {
+                  const name = part.trim().replace(/\(.*?\)/g, '').trim();
+                  if (name && name.length >= 2 && !seen.has(name)) {
+                    names.push(name);
+                    seen.add(name);
+                  }
+                }
+              }
+            }
+          }
+
+          console.log('[chat] 从行程提取地名:', names);
+          return names;
+        }
+
+        // 查看行程整体路线地图（直接加载已同步的 south_africa_roadtrip.json）
+        function viewTravelRouteOnMap() {
+          if (!travelData.value) {
+            messages.value.push({ role: 'assistant', content: '暂无行程数据，请先规划路线。' });
+            scrollToBottom();
+            return;
+          }
+          window.location.href = '/atlas/histoAtlas.html?file=south_africa_roadtrip';
+        }
+
+        // 行程描述：在新选项卡中以纯文本展示 travel.json 内容
+        function viewTravelDescription() {
+          const data = travelData.value;
+          if (!data) {
+            messages.value.push({ role: 'assistant', content: '暂无行程数据。' });
+            scrollToBottom();
+            return;
+          }
+
+          let text = '';
+          if (data.title) text += data.title + '\n';
+          text += '='.repeat(40) + '\n\n';
+          if (data.overview) text += '路线概览\n' + data.overview + '\n\n';
+
+          if (data.days && data.days.length) {
+            text += '每日行程\n';
+            text += '-'.repeat(40) + '\n';
+            for (const day of data.days) {
+              text += `\nDay ${day.day}  ${day.title}`;
+              if (day.distance) text += `  (${day.distance})`;
+              text += '\n';
+              if (day.activities && day.activities.length) {
+                for (const act of day.activities) {
+                  text += `  · ${act}\n`;
+                }
+              }
+              if (day.accommodation) text += `  住宿：${day.accommodation}\n`;
+            }
+          }
+
+          if (data.tips && Object.keys(data.tips).length) {
+            text += '\n' + '-'.repeat(40) + '\n';
+            text += '实用贴士\n';
+            for (const [k, v] of Object.entries(data.tips)) {
+              text += `  · ${k}：${v}\n`;
+            }
+          }
+
+          const blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
+          const url = URL.createObjectURL(blob);
+          window.open(url, '_blank');
+        }
+
+        // 行程详情：在新选项卡中打开 detail.html，数据来自 travel.json
+        function viewTravelDetail() {
+          const data = travelData.value;
+          if (!data) {
+            messages.value.push({ role: 'assistant', content: '暂无行程数据。' });
+            scrollToBottom();
+            return;
+          }
+
+          // 将 travel.json 格式转换为 detail.html 可读取的格式
+          const days = data.days || [];
+          const totalDays = days.length > 0
+            ? Math.max(...days.map(d => d.day))
+            : 0;
+
+          // 解析距离字符串提取公里数
+          function parseKm(dist) {
+            if (!dist) return 0;
+            const m = dist.match(/([\d.]+)\s*km/);
+            return m ? parseFloat(m[1]) : 0;
+          }
+
+          const totalKm = days.reduce((sum, d) => sum + parseKm(d.distance), 0);
+
+          // 构造 daily_plans 格式
+          const dailyPlans = days.map(d => ({
+            day: d.day,
+            title: d.title || '',
+            start_place: d.title ? d.title.split('→')[0]?.trim() || '' : '',
+            end_place: d.title ? (d.title.includes('→') ? d.title.split('→').pop().trim() : d.title) : '',
+            km: parseKm(d.distance),
+            distance: d.distance || '',
+            hours: 0,
+            max_altitude: 0,
+            max_altitude_point: '',
+            spots_visited: d.activities || [],
+            passes: [],
+            overnight_place: d.accommodation || '',
+          }));
+
+          const routeData = {
+            total_km: totalKm,
+            total_days: totalDays,
+            total_score: 0,
+            elevation: { min_altitude: 0, max_altitude: 0, avg_altitude: 0 },
+            road_breakdown: { highway_km: 0, national_road_km: 0, provincial_road_km: 0, rural_road_km: 0 },
+            daily_plans: dailyPlans,
+            passes: [],
+            included_spots: [],
+            nodes: [],
+            is_travel_data: true,
+            travel_title: data.title || '',
+            travel_overview: data.overview || '',
+            travel_tips: data.tips || {},
+          };
+
+          localStorage.setItem('detail_route', JSON.stringify(routeData));
+          window.open('detail.html', '_blank');
+        }
+
+        // 恢复历史消息
+        onMounted(() => {
+          // 加载行程数据
+          loadTravel();
+
+          const saved = localStorage.getItem('chat_messages');
+          if (saved) {
+            try {
+              messages.value = JSON.parse(saved);
+              scrollToBottom();
+            } catch (e) {}
+          }
+          // 恢复路线数据
+          const savedRoute = localStorage.getItem('chat_last_route');
+          if (savedRoute) {
+            try {
+              lastRouteData.value = JSON.parse(savedRoute);
+              console.log('[chat] 从 localStorage 恢复路线数据');
+            } catch (e) {}
+          }
+          if (inputField.value) inputField.value.focus();
+        });
+
+        return {
+          messages,
+          input,
+          loading,
+          messagesArea,
+          inputField,
+          lastRouteData,
+          showRouteButtons,
+          showMapHint,
+          showTravelRouteBtn,
+          travelData,
+          travelEditing,
+          travelEditData,
+          travelEditTipsRaw,
+          renderMarkdown,
+          sendMessage,
+          sendExample,
+          resetChat,
+          viewRouteOnMap,
+          viewRouteDetail,
+          viewTravelRouteOnMap,
+          viewTravelDescription,
+          viewTravelDetail,
+          startEditTravel,
+          cancelEditTravel,
+          saveTravel,
+          addEditDay,
+          removeEditDay,
+          formatTravelPreview,
+          confirmTravelUpdate,
+          rejectTravelUpdate,
+        };
+      },
+    });
+
+    app.use(ElementPlus);
+    app.mount('#app');
+  </script>
+</body>
+</html>

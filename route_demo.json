@@ -1,0 +1,120 @@
+{
+  "description": "川西大环线 7 日自驾",
+  "stops": [
+    {
+      "node": "place_chengdu",
+      "icon": "fa-solid fa-city",
+      "color": "#1565c0",
+      "size": 28,
+      "popup": "<h3>成都 · 起点</h3>海拔 500m<br>四川省会，美食之都"
+    },
+    {
+      "node": "place_rilong",
+      "icon": "fa-solid fa-mountain",
+      "color": "#00897b",
+      "size": 22,
+      "road": {
+        "color": "#d32f2f",
+        "weight": 6,
+        "popup": "<b>D1 成都 → 日隆</b><br>G350 · 230km · 4h<br>翻越巴朗山垭口(4523m)"
+      },
+      "popup": "<h3>日隆 · 四姑娘山</h3>海拔 3200m<br>蜀山之后"
+    },
+    {
+      "node": "place_danba",
+      "icon": "fa-solid fa-church",
+      "color": "#6a1b9a",
+      "size": 22,
+      "road": {
+        "color": "#f57c00",
+        "weight": 4,
+        "popup": "<b>D2 日隆 → 丹巴</b><br>S303 · 110km · 2.5h<br>美人谷 · 甲居藏寨"
+      },
+      "popup": "<h3>丹巴 · 甲居藏寨</h3>海拔 1800m<br>中国最美乡村"
+    },
+    {
+      "node": "place_seda",
+      "icon": "fa-solid fa-landmark-dome",
+      "color": "#c62828",
+      "size": 24,
+      "road": {
+        "color": "#f57c00",
+        "weight": 4,
+        "popup": "<b>D3 丹巴 → 色达</b><br>G350+G227 · 380km · 7h<br>色达五明佛学院"
+      },
+      "popup": "<h3>色达 · 五明佛学院</h3>海拔 4000m<br>世界最大佛学院"
+    },
+    {
+      "node": "place_ganzi",
+      "icon": "fa-solid fa-tent",
+      "color": "#2e7d32",
+      "size": 20,
+      "road": {
+        "color": "#43a047",
+        "weight": 3,
+        "popup": "<b>D4 色达 → 甘孜</b><br>G227 · 150km · 3h<br>高原草甸风光"
+      },
+      "popup": "<h3>甘孜县城</h3>海拔 3400m<br>补给休整点"
+    },
+    {
+      "node": "place_daocheng",
+      "icon": "fa-solid fa-bed",
+      "color": "#0277bd",
+      "size": 20,
+      "road": {
+        "color": "#43a047",
+        "weight": 3,
+        "popup": "<b>D5 甘孜 → 稻城</b><br>S217 · 420km · 8h<br>途经海子山(4500m)"
+      },
+      "popup": "<h3>稻城</h3>海拔 3700m<br>香格里拉之魂"
+    },
+    {
+      "node": "spot_yading",
+      "icon": "fa-solid fa-star",
+      "color": "#f9a825",
+      "size": 30,
+      "road": {
+        "color": "#7b1fa2",
+        "weight": 3,
+        "popup": "<b>D6 稻城 → 亚丁</b><br>景区路 · 110km · 2h<br>最后的香格里拉"
+      },
+      "popup": "<h3>稻城亚丁 ⭐</h3>海拔 4500m<br>三神山 · 牛奶海 · 五色海"
+    },
+    {
+      "node": "place_xinduqiao",
+      "icon": "fa-solid fa-camera-retro",
+      "color": "#00695c",
+      "size": 20,
+      "road": {
+        "color": "#ef6c00",
+        "weight": 4,
+        "popup": "<b>D7 稻城 → 新都桥</b><br>S217+G318 · 340km · 6h<br>摄影家天堂"
+      },
+      "popup": "<h3>新都桥</h3>海拔 3400m<br>光与影的世界"
+    },
+    {
+      "node": "place_kangding",
+      "icon": "fa-solid fa-hot-tub-person",
+      "color": "#ad1457",
+      "size": 20,
+      "road": {
+        "color": "#ef6c00",
+        "weight": 4,
+        "popup": "<b>D7 新都桥 → 康定</b><br>G318 · 80km · 1.5h<br>翻越折多山(4298m)"
+      },
+      "popup": "<h3>康定</h3>海拔 2560m<br>跑马山下泡温泉"
+    },
+    {
+      "node": "place_chengdu",
+      "icon": "fa-solid fa-house-chimney",
+      "color": "#1565c0",
+      "size": 28,
+      "road": {
+        "color": "#d32f2f",
+        "weight": 6,
+        "popup": "<b>D7 康定 → 成都</b><br>雅康高速 · 280km · 3.5h<br>🎉 旅程结束"
+      },
+      "popup": "<h3>成都 · 终点</h3>海拔 500m<br>全程约 2500km"
+    }
+  ]
+}

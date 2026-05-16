@@ -1,0 +1,533 @@
+{
+  "params": {
+    "zoom": 9,
+    "minZoom": 7,
+    "maxZoom": 16,
+    "defaultPosition": [
+      -24.85,
+      31.55
+    ],
+    "backgroundDefault": "openstreetmap",
+    "backgrounds": [
+      "openstreetmap",
+      "arcgis",
+      "esri_WorldPhysical"
+    ],
+    "timeEnable": false,
+    "timeMin": 0,
+    "timeMax": 0,
+    "typeTime": "years",
+    "description": "克鲁格国家公园 Day 5-6 行程详图\n\nDay 5:\n  ① Kapama 出发 → ② Orpen Gate 入园 → ③ Satara 徒步(2-3h)\n  ④ 驾车经 H1-2 → Tshokwane → Skukuza → H4-1 → ⑤ Lower Sabie 游猎\n  ⑥ 返回 Kapama\n\nDay 6:\n  ⑦ Kapama 出发 → ⑧ Lower Sabie 环线深度游猎(五霸)\n  ⑨ 返回 Kapama\n\n⚠️ Kapama → Lower Sabie 单程约 200km / 2.5h\n建议: 住宿改到 Skukuza，距 Lower Sabie 仅 ~43km",
+    "scrollTimeEnable": false,
+    "scrollTimeSpeed": 1,
+    "timeBarBigSize": false
+  },
+  "layers": [
+    {
+      "label": {
+        "value": "Kapama 住宿区域",
+        "textSize": 0,
+        "customPositions": {}
+      },
+      "options": {
+        "color": "#C62828",
+        "fillColor": "#C62828",
+        "fillOpacity": 0.2,
+        "weight": 2
+      },
+      "number": 0,
+      "properties": [],
+      "zones": [
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [30.98, -24.35],
+                  [30.98, -24.52],
+                  [31.14, -24.52],
+                  [31.14, -24.35],
+                  [30.98, -24.35]
+                ]
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 0,
+          "popupContent": "<b>Kapama Private Reserve</b><br>Day 5-6 住宿（公园外东北侧）<br>经 R40/R531 约 60km 到 Orpen Gate<br>距 Lower Sabie 单程 ~200km / 2.5h"
+        }
+      ]
+    },
+    {
+      "label": {
+        "value": "Day5 徒步区域 (Satara)",
+        "textSize": 0,
+        "customPositions": {}
+      },
+      "options": {
+        "color": "#E65100",
+        "fillColor": "#E65100",
+        "fillOpacity": 0.18,
+        "weight": 2
+      },
+      "number": 1,
+      "properties": [],
+      "zones": [
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [31.72, -24.34],
+                  [31.72, -24.46],
+                  [31.84, -24.46],
+                  [31.84, -24.34],
+                  [31.72, -24.34]
+                ]
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 1,
+          "popupContent": "<b>Day5 ③ 徒步区域</b><br>公园官方向导丛林徒步 (2-3h)<br>Satara Restcamp 附近"
+        }
+      ]
+    },
+    {
+      "label": {
+        "value": "Lower Sabie 游猎区域",
+        "textSize": 0,
+        "customPositions": {}
+      },
+      "options": {
+        "color": "#1565C0",
+        "fillColor": "#1565C0",
+        "fillOpacity": 0.18,
+        "weight": 2
+      },
+      "number": 2,
+      "properties": [],
+      "zones": [
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [31.78, -25.00],
+                  [31.78, -25.25],
+                  [32.08, -25.25],
+                  [32.08, -25.00],
+                  [31.78, -25.00]
+                ]
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 2,
+          "popupContent": "<b>Lower Sabie 游猎区域</b><br>Day5 ⑤ 下午休闲游猎<br>Day6 ⑧ 全天深度游猎（寻找五霸）<br>H4-1 Sabie River Road 沿线"
+        }
+      ]
+    },
+    {
+      "label": {
+        "value": "Day5 ①→③ Kapama → 徒步起点",
+        "textSize": 0,
+        "customPositions": {}
+      },
+      "options": {
+        "color": "#FF8F00",
+        "fillColor": "#FF8F00",
+        "fillOpacity": 0.8,
+        "weight": 3
+      },
+      "number": 3,
+      "properties": [],
+      "zones": [
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [31.05, -24.43],
+                [31.12, -24.44],
+                [31.22, -24.46],
+                [31.33, -24.48],
+                [31.46, -24.49],
+                [31.55, -24.45],
+                [31.65, -24.42],
+                [31.776, -24.399]
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 3,
+          "popupContent": "<b>Day5 ①→③ Kapama → Satara (驾车)</b><br>R40/R531 → Orpen Gate (约60km)<br>H1-3 → Satara (约50km)<br>全程约 110km / 1.5-2h"
+        }
+      ]
+    },
+    {
+      "label": {
+        "value": "Day5 ③ 徒步步行路线",
+        "textSize": 0,
+        "customPositions": {}
+      },
+      "options": {
+        "color": "#E65100",
+        "fillColor": "#E65100",
+        "fillOpacity": 0.9,
+        "weight": 4
+      },
+      "number": 4,
+      "properties": [],
+      "zones": [
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [31.755, -24.395],
+                [31.770, -24.378],
+                [31.792, -24.382],
+                [31.805, -24.396],
+                [31.800, -24.412],
+                [31.782, -24.418],
+                [31.768, -24.408],
+                [31.755, -24.395]
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 4,
+          "popupContent": "<b>Day5 ③ 徒步步行路线</b><br>官方向导丛林徒步 (2-3h)<br>持枪向导带领，步行探索灌木丛<br>全程约 5-8km，步行速度慢"
+        }
+      ]
+    },
+    {
+      "label": {
+        "value": "Day5 ③→⑤ Satara → Lower Sabie",
+        "textSize": 0,
+        "customPositions": {}
+      },
+      "options": {
+        "color": "#1565C0",
+        "fillColor": "#1565C0",
+        "fillOpacity": 0.8,
+        "weight": 3
+      },
+      "number": 5,
+      "properties": [],
+      "zones": [
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [31.776, -24.399],
+                [31.790, -24.480],
+                [31.810, -24.580],
+                [31.859, -24.786],
+                [31.800, -24.880],
+                [31.700, -24.950],
+                [31.593, -24.990],
+                [31.660, -25.005],
+                [31.760, -25.050],
+                [31.860, -25.090],
+                [31.920, -25.120]
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 5,
+          "popupContent": "<b>Day5 ③→⑤ Satara → Lower Sabie (驾车)</b><br>H1-2 南下经 Tshokwane → Skukuza<br>转 H4-1 东行至 Lower Sabie<br>全程约 150km / 3h"
+        }
+      ]
+    },
+    {
+      "label": {
+        "value": "Day5 ⑤→⑥ Lower Sabie → Kapama",
+        "textSize": 0,
+        "customPositions": {}
+      },
+      "options": {
+        "color": "#C62828",
+        "fillColor": "#C62828",
+        "fillOpacity": 0.6,
+        "weight": 2
+      },
+      "number": 6,
+      "properties": [],
+      "zones": [
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [31.920, -25.120],
+                [31.860, -25.090],
+                [31.760, -25.050],
+                [31.660, -25.005],
+                [31.593, -24.990],
+                [31.700, -24.950],
+                [31.800, -24.880],
+                [31.859, -24.786],
+                [31.810, -24.580],
+                [31.790, -24.480],
+                [31.776, -24.399],
+                [31.65, -24.42],
+                [31.55, -24.45],
+                [31.46, -24.49],
+                [31.33, -24.48],
+                [31.22, -24.46],
+                [31.12, -24.44],
+                [31.05, -24.43]
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 6,
+          "popupContent": "<b>Day5 ⑤→⑥ Lower Sabie → Kapama (返程)</b><br>H4-1 → Skukuza → H1-2 → Tshokwane → Satara<br>H1-3 → Orpen Gate → R531/R40 → Kapama<br>返程约 200km / 2.5-3h（日落后赶路）"
+        }
+      ]
+    },
+    {
+      "label": {
+        "value": "Day6 ⑦→⑧ Kapama → Lower Sabie",
+        "textSize": 0,
+        "customPositions": {}
+      },
+      "options": {
+        "color": "#0D47A1",
+        "fillColor": "#0D47A1",
+        "fillOpacity": 0.7,
+        "weight": 3
+      },
+      "number": 7,
+      "properties": [],
+      "zones": [
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [31.05, -24.43],
+                [31.12, -24.44],
+                [31.22, -24.46],
+                [31.33, -24.48],
+                [31.46, -24.49],
+                [31.55, -24.45],
+                [31.65, -24.42],
+                [31.776, -24.399],
+                [31.790, -24.480],
+                [31.810, -24.580],
+                [31.859, -24.786],
+                [31.800, -24.880],
+                [31.700, -24.950],
+                [31.593, -24.990],
+                [31.660, -25.005],
+                [31.760, -25.050],
+                [31.860, -25.090],
+                [31.920, -25.120]
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 7,
+          "popupContent": "<b>Day6 ⑦→⑧ Kapama → Lower Sabie (全程驾车)</b><br>经 Orpen Gate → H1-3 → Satara<br>H1-2 → Skukuza → H4-1 → Lower Sabie<br>全程约 200km / 2.5h"
+        }
+      ]
+    },
+    {
+      "label": {
+        "value": "Day6 ⑧ Lower Sabie 游猎环线",
+        "textSize": 0,
+        "customPositions": {}
+      },
+      "options": {
+        "color": "#0D47A1",
+        "fillColor": "#0D47A1",
+        "fillOpacity": 0.9,
+        "weight": 4
+      },
+      "number": 8,
+      "properties": [],
+      "zones": [
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [31.920, -25.120],
+                [31.930, -25.060],
+                [31.950, -24.980],
+                [31.930, -24.900],
+                [31.900, -24.840],
+                [31.850, -24.860],
+                [31.830, -24.920],
+                [31.840, -25.000],
+                [31.870, -25.070],
+                [31.920, -25.120]
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 8,
+          "popupContent": "<b>Day6 ⑧ Lower Sabie 游猎环线</b><br>全天深度游猎，重点寻找非洲五霸<br>H4-2 北上 + S30/S128 泥路 + H4-1 返回<br>全天驾车约 100-150km"
+        }
+      ]
+    },
+    {
+      "label": {
+        "value": "Day6 ⑧→⑨ Lower Sabie → Kapama",
+        "textSize": 0,
+        "customPositions": {}
+      },
+      "options": {
+        "color": "#C62828",
+        "fillColor": "#C62828",
+        "fillOpacity": 0.6,
+        "weight": 2
+      },
+      "number": 9,
+      "properties": [],
+      "zones": [
+        {
+          "geom": {
+            "type": "Feature",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [31.920, -25.120],
+                [31.860, -25.090],
+                [31.760, -25.050],
+                [31.660, -25.005],
+                [31.593, -24.990],
+                [31.700, -24.950],
+                [31.800, -24.880],
+                [31.859, -24.786],
+                [31.810, -24.580],
+                [31.790, -24.480],
+                [31.776, -24.399],
+                [31.65, -24.42],
+                [31.55, -24.45],
+                [31.46, -24.49],
+                [31.33, -24.48],
+                [31.22, -24.46],
+                [31.12, -24.44],
+                [31.05, -24.43]
+              ]
+            },
+            "properties": {}
+          },
+          "startDate": 0,
+          "endDate": 0,
+          "number": 9,
+          "popupContent": "<b>Day6 ⑧→⑨ Lower Sabie → Kapama (返程)</b><br>H4-1 → H1-2 → H1-3 → Orpen Gate → Kapama<br>返程约 200km / 2.5-3h（日落后赶路）"
+        }
+      ]
+    }
+  ],
+  "markers": [
+    {
+      "label": "① Kapama (住宿)",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>① Kapama Private Reserve</b><br>Day5-6 住宿（公园外东北侧）<br>距 Orpen Gate 约 60km<br>距 Lower Sabie 单程 ~200km / 2.5h",
+      "position": [-24.43, 31.05],
+      "color": "#C62828",
+      "size": 32,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-bed",
+      "imgKey": "fa-solid fa-bed"
+    },
+    {
+      "label": "② Orpen Gate",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>② Orpen Gate</b><br>Day5 入园口<br>Kapama 经 R40/R531 约 60km<br>H1-3 起点通往 Satara",
+      "position": [-24.49, 31.46],
+      "color": "#FF8F00",
+      "size": 24,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-door-open",
+      "imgKey": "fa-solid fa-door-open"
+    },
+    {
+      "label": "③ Satara 徒步",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>③ Day5 徒步起点 (Satara)</b><br>官方向导丛林徒步 (2-3h)<br>持枪向导带领，近距离体验丛林生态<br>从 Kapama 驾车约 1.5h 到达",
+      "position": [-24.399, 31.776],
+      "color": "#E65100",
+      "size": 30,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-person-hiking",
+      "imgKey": "fa-solid fa-person-hiking"
+    },
+    {
+      "label": "④ Tshokwane",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>④ Tshokwane 野餐站</b><br>Day5 途经休息点<br>Satara ↔ Skukuza 之间 (H1-2)",
+      "position": [-24.786, 31.859],
+      "color": "#558B2F",
+      "size": 18,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-tree",
+      "imgKey": "fa-solid fa-tree"
+    },
+    {
+      "label": "⑤ Skukuza",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>⑤ Skukuza Restcamp</b><br>Day5 途经转 H4-1<br>克鲁格最大营地 (Day3-4 已住)<br>距 Lower Sabie 仅 43km / 1h<br>💡 建议替代 Kapama 住宿",
+      "position": [-24.990, 31.593],
+      "color": "#2E7D32",
+      "size": 26,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-campground",
+      "imgKey": "fa-solid fa-campground"
+    },
+    {
+      "label": "⑥ Lower Sabie (游猎)",
+      "startDate": 0,
+      "endDate": 0,
+      "popUpContent": "<b>⑥ Lower Sabie Restcamp</b><br>Day5 下午: 休闲游猎<br>Day6 全天: 深度游猎（寻找五霸）<br>Sabie River 沿岸，动物密度极高",
+      "position": [-25.12, 31.92],
+      "color": "#1565C0",
+      "size": 32,
+      "isFontAwsome": true,
+      "img": "fa-solid fa-paw",
+      "imgKey": "fa-solid fa-paw"
+    }
+  ]
+}

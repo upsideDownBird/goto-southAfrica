@@ -1,0 +1,1577 @@
+[
+  {
+    "id": "spot_hailuogou",
+    "name": "海螺沟",
+    "category": [
+      "冰川",
+      "温泉",
+      "森林"
+    ],
+    "altitude": 2850,
+    "altitude_risk": "低",
+    "scenic_score": 9,
+    "visit_hours": 6.0,
+    "ticket_price": 90,
+    "best_season": "10-次年4月",
+    "access_difficulty": "一般",
+    "near_place": "place_luding",
+    "lat": 29.5712,
+    "lng": 102.0133
+  },
+  {
+    "id": "spot_mugecuo",
+    "name": "木格措",
+    "category": [
+      "湖泊",
+      "森林",
+      "温泉"
+    ],
+    "altitude": 2600,
+    "altitude_risk": "低",
+    "scenic_score": 8,
+    "visit_hours": 4.0,
+    "ticket_price": 195,
+    "best_season": "5-10月",
+    "access_difficulty": "轻松",
+    "near_place": "place_kangding",
+    "lat": 30.0942,
+    "lng": 101.8264
+  },
+  {
+    "id": "spot_tagong",
+    "name": "塔公草原",
+    "category": [
+      "草原",
+      "寺庙"
+    ],
+    "altitude": 3700,
+    "altitude_risk": "中",
+    "scenic_score": 8,
+    "visit_hours": 3.0,
+    "ticket_price": 20,
+    "best_season": "5-10月",
+    "access_difficulty": "轻松",
+    "near_place": "place_bamei",
+    "lat": 30.5967,
+    "lng": 101.4923
+  },
+  {
+    "id": "spot_jiaju",
+    "name": "甲居藏寨",
+    "category": [
+      "古镇",
+      "碉楼"
+    ],
+    "altitude": 2000,
+    "altitude_risk": "低",
+    "scenic_score": 8,
+    "visit_hours": 3.0,
+    "ticket_price": 50,
+    "best_season": "3-5月,9-11月",
+    "access_difficulty": "轻松",
+    "near_place": "place_danba",
+    "lat": 30.8787,
+    "lng": 101.8556
+  },
+  {
+    "id": "spot_siguniang",
+    "name": "四姑娘山",
+    "category": [
+      "雪山",
+      "峡谷"
+    ],
+    "altitude": 5000,
+    "altitude_risk": "极高",
+    "scenic_score": 10,
+    "visit_hours": 8.0,
+    "ticket_price": 80,
+    "best_season": "6-10月",
+    "access_difficulty": "较难",
+    "near_place": "place_rilong",
+    "lat": 31.0987,
+    "lng": 102.9012
+  },
+  {
+    "id": "spot_gongga",
+    "name": "贡嘎雪山",
+    "category": [
+      "雪山"
+    ],
+    "altitude": 7556,
+    "altitude_risk": "极高",
+    "scenic_score": 10,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "10-次年4月",
+    "access_difficulty": "较难",
+    "near_place": "place_luding",
+    "lat": 29.5935,
+    "lng": 101.8813
+  },
+  {
+    "id": "spot_bipenggou",
+    "name": "毕棚沟",
+    "category": [
+      "雪山",
+      "森林",
+      "湖泊"
+    ],
+    "altitude": 3500,
+    "altitude_risk": "中",
+    "scenic_score": 8,
+    "visit_hours": 5.0,
+    "ticket_price": 80,
+    "best_season": "5-11月",
+    "access_difficulty": "一般",
+    "near_place": "place_lixian",
+    "lat": 31.3325,
+    "lng": 102.9944
+  },
+  {
+    "id": "spot_yala",
+    "name": "雅拉雪山",
+    "category": [
+      "雪山",
+      "湖泊"
+    ],
+    "altitude": 5884,
+    "altitude_risk": "极高",
+    "scenic_score": 9,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "5-10月",
+    "access_difficulty": "较难",
+    "near_place": "place_bamei",
+    "lat": 30.4987,
+    "lng": 101.3456
+  },
+  {
+    "id": "spot_huahu",
+    "name": "花湖",
+    "category": [
+      "湿地",
+      "湖泊"
+    ],
+    "altitude": 3400,
+    "altitude_risk": "中",
+    "scenic_score": 8,
+    "visit_hours": 3.0,
+    "ticket_price": 75,
+    "best_season": "6-9月",
+    "access_difficulty": "轻松",
+    "near_place": "place_ganzi",
+    "lat": 33.5432,
+    "lng": 102.4567
+  },
+  {
+    "id": "spot_seda",
+    "name": "色达五明佛学院",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 4000,
+    "altitude_risk": "高",
+    "scenic_score": 9,
+    "visit_hours": 4.0,
+    "ticket_price": 0,
+    "best_season": "5-10月",
+    "access_difficulty": "一般",
+    "near_place": "place_seda",
+    "lat": 32.2683,
+    "lng": 100.3321
+  },
+  {
+    "id": "spot_yading",
+    "name": "稻城亚丁",
+    "category": [
+      "雪山",
+      "湖泊",
+      "草原"
+    ],
+    "altitude": 4500,
+    "altitude_risk": "高",
+    "scenic_score": 10,
+    "visit_hours": 10.0,
+    "ticket_price": 146,
+    "best_season": "4-10月",
+    "access_difficulty": "较难",
+    "near_place": "place_daocheng",
+    "lat": 29.0376,
+    "lng": 100.2984
+  },
+  {
+    "id": "spot_zheduoshan",
+    "name": "折多山观景台",
+    "category": [
+      "雪山",
+      "观景台"
+    ],
+    "altitude": 4298,
+    "altitude_risk": "高",
+    "scenic_score": 7,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "5-10月",
+    "access_difficulty": "轻松",
+    "near_place": "place_kangding",
+    "lat": 30.0554,
+    "lng": 101.8665
+  },
+  {
+    "id": "spot_haizi",
+    "name": "海子山",
+    "category": [
+      "石林",
+      "湖泊"
+    ],
+    "altitude": 4600,
+    "altitude_risk": "高",
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "5-10月",
+    "access_difficulty": "一般",
+    "near_place": "place_litang",
+    "lat": 29.5432,
+    "lng": 100.2345
+  },
+  {
+    "id": "spot_xinduqiao",
+    "name": "新都桥摄影天堂",
+    "category": [
+      "观景台",
+      "草原"
+    ],
+    "altitude": 3460,
+    "altitude_risk": "中",
+    "scenic_score": 8,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "4-11月",
+    "access_difficulty": "轻松",
+    "near_place": "place_xinduqiao",
+    "lat": 30.0629,
+    "lng": 101.4898
+  },
+  {
+    "id": "spot_gou",
+    "name": "措普沟",
+    "category": [
+      "湖泊",
+      "温泉",
+      "森林"
+    ],
+    "altitude": 3800,
+    "altitude_risk": "中",
+    "scenic_score": 9,
+    "visit_hours": 6.0,
+    "ticket_price": 120,
+    "best_season": "5-10月",
+    "access_difficulty": "较难",
+    "near_place": "place_batang",
+    "lat": 29.8765,
+    "lng": 100.3456
+  },
+  {
+    "id": "spot_jiuzhaigou",
+    "name": "九寨沟",
+    "category": [
+      "湖泊",
+      "森林"
+    ],
+    "altitude": 2500,
+    "altitude_risk": "低",
+    "scenic_score": 10,
+    "visit_hours": 7.0,
+    "ticket_price": 169,
+    "best_season": "9-11月",
+    "access_difficulty": "轻松",
+    "near_place": "place_jiuzhaigou",
+    "lat": 33.263,
+    "lng": 103.92
+  },
+  {
+    "id": "spot_huanglong",
+    "name": "黄龙",
+    "category": [
+      "湖泊",
+      "冰川"
+    ],
+    "altitude": 3500,
+    "altitude_risk": "中",
+    "scenic_score": 9,
+    "visit_hours": 5.0,
+    "ticket_price": 200,
+    "best_season": "9-10月",
+    "access_difficulty": "一般",
+    "near_place": "place_songpan",
+    "lat": 32.75,
+    "lng": 103.82
+  },
+  {
+    "id": "spot_ruergai_grassland",
+    "name": "若尔盖大草原",
+    "category": [
+      "草原",
+      "湿地"
+    ],
+    "altitude": 3500,
+    "altitude_risk": "中",
+    "scenic_score": 9,
+    "visit_hours": 5.0,
+    "ticket_price": 0,
+    "best_season": "6-9月",
+    "access_difficulty": "一般",
+    "near_place": "place_zoige",
+    "lat": 33.583,
+    "lng": 102.964
+  },
+  {
+    "id": "spot_hongyuan_grassland",
+    "name": "红原草原",
+    "category": [
+      "草原",
+      "湿地"
+    ],
+    "altitude": 3700,
+    "altitude_risk": "中",
+    "scenic_score": 7,
+    "visit_hours": 3.5,
+    "ticket_price": 0,
+    "best_season": "6-9月",
+    "access_difficulty": "一般",
+    "near_place": "place_hongyuan",
+    "lat": 32.791,
+    "lng": 102.543
+  },
+  {
+    "id": "spot_lianhua_lake",
+    "name": "莲花湖",
+    "category": [
+      "湖泊",
+      "森林"
+    ],
+    "altitude": 4200,
+    "altitude_risk": "高",
+    "scenic_score": 7,
+    "visit_hours": 5.5,
+    "ticket_price": 60,
+    "best_season": "6-10月",
+    "access_difficulty": "较难",
+    "near_place": "place_kangding",
+    "lat": 29.85,
+    "lng": 101.72
+  },
+  {
+    "id": "spot_yuzixi",
+    "name": "鱼子西",
+    "category": [
+      "观景台",
+      "草原"
+    ],
+    "altitude": 4010,
+    "altitude_risk": "高",
+    "scenic_score": 8,
+    "visit_hours": 2.5,
+    "ticket_price": 20,
+    "best_season": "5-10月",
+    "access_difficulty": "一般",
+    "near_place": "place_kangding",
+    "lat": 30.12,
+    "lng": 101.81
+  },
+  {
+    "id": "spot_moshi",
+    "name": "墨石公园",
+    "category": [
+      "石林"
+    ],
+    "altitude": 3500,
+    "altitude_risk": "中",
+    "scenic_score": 8,
+    "visit_hours": 2.5,
+    "ticket_price": 60,
+    "best_season": "4-10月",
+    "access_difficulty": "轻松",
+    "near_place": "place_bamei",
+    "lat": 30.52,
+    "lng": 101.38
+  },
+  {
+    "id": "spot_tagongsi",
+    "name": "塔公寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 3730,
+    "altitude_risk": "中",
+    "scenic_score": 7,
+    "visit_hours": 1.5,
+    "ticket_price": 20,
+    "best_season": "5-10月",
+    "access_difficulty": "轻松",
+    "near_place": "place_bamei",
+    "lat": 30.58,
+    "lng": 101.51
+  },
+  {
+    "id": "spot_changqing",
+    "name": "长青春科尔寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 4014,
+    "altitude_risk": "高",
+    "scenic_score": 7,
+    "visit_hours": 1.5,
+    "ticket_price": 20,
+    "best_season": "5-10月",
+    "access_difficulty": "轻松",
+    "near_place": "place_litang",
+    "lat": 29.9965,
+    "lng": 100.2699
+  },
+  {
+    "id": "spot_maoya",
+    "name": "毛垭大草原",
+    "category": [
+      "草原"
+    ],
+    "altitude": 4050,
+    "altitude_risk": "高",
+    "scenic_score": 7,
+    "visit_hours": 2.5,
+    "ticket_price": 0,
+    "best_season": "6-9月",
+    "access_difficulty": "轻松",
+    "near_place": "place_litang",
+    "lat": 29.95,
+    "lng": 100.18
+  },
+  {
+    "id": "spot_tianzangtai",
+    "name": "天葬台",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 4150,
+    "altitude_risk": "高",
+    "scenic_score": 8,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "5-10月",
+    "access_difficulty": "一般",
+    "near_place": "place_seda",
+    "lat": 32.3,
+    "lng": 100.35
+  },
+  {
+    "id": "spot_kasa_lake",
+    "name": "卡萨湖",
+    "category": [
+      "湖泊"
+    ],
+    "altitude": 3510,
+    "altitude_risk": "中",
+    "scenic_score": 6,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "5-10月",
+    "access_difficulty": "轻松",
+    "near_place": "place_luhuo",
+    "lat": 31.52,
+    "lng": 100.55
+  },
+  {
+    "id": "spot_longdeng",
+    "name": "龙灯草原",
+    "category": [
+      "草原"
+    ],
+    "altitude": 3750,
+    "altitude_risk": "中",
+    "scenic_score": 6,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "6-9月",
+    "access_difficulty": "一般",
+    "near_place": "place_daofu",
+    "lat": 31.05,
+    "lng": 100.98
+  },
+  {
+    "id": "spot_yulonglacuo",
+    "name": "玉隆拉措",
+    "category": [
+      "湖泊",
+      "冰川"
+    ],
+    "altitude": 4040,
+    "altitude_risk": "高",
+    "scenic_score": 7,
+    "visit_hours": 3.5,
+    "ticket_price": 80,
+    "best_season": "6-10月",
+    "access_difficulty": "一般",
+    "near_place": "place_dege",
+    "lat": 31.85,
+    "lng": 98.75
+  },
+  {
+    "id": "spot_degePrinting",
+    "name": "德格印经院",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 3270,
+    "altitude_risk": "中",
+    "scenic_score": 8,
+    "visit_hours": 2.5,
+    "ticket_price": 50,
+    "best_season": "5-10月",
+    "access_difficulty": "一般",
+    "near_place": "place_dege",
+    "lat": 32.0023,
+    "lng": 98.5807
+  },
+  {
+    "id": "spot_wuxuhai",
+    "name": "伍须海",
+    "category": [
+      "湖泊",
+      "森林"
+    ],
+    "altitude": 3750,
+    "altitude_risk": "中",
+    "scenic_score": 7,
+    "visit_hours": 4.5,
+    "ticket_price": 70,
+    "best_season": "6-10月",
+    "access_difficulty": "较难",
+    "near_place": "place_jiulong",
+    "lat": 28.85,
+    "lng": 101.35
+  },
+  {
+    "id": "spot_luhuohotspring",
+    "name": "炉霍温泉",
+    "category": [
+      "温泉"
+    ],
+    "altitude": 3200,
+    "altitude_risk": "中",
+    "scenic_score": 5,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_luhuo",
+    "lat": 31.3852,
+    "lng": 100.6787
+  },
+  {
+    "id": "spot_huiyuan",
+    "name": "惠远寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 3500,
+    "altitude_risk": "中",
+    "scenic_score": 7,
+    "visit_hours": 1.5,
+    "ticket_price": 20,
+    "best_season": "5-10月",
+    "access_difficulty": "一般",
+    "near_place": "place_bamei",
+    "lat": 30.1,
+    "lng": 101.48
+  },
+  {
+    "id": "spot_jingang",
+    "name": "金刚寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 2600,
+    "altitude_risk": "低",
+    "scenic_score": 5,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_kangding",
+    "lat": 30.05,
+    "lng": 101.96
+  },
+  {
+    "id": "spot_namo",
+    "name": "南无寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 2600,
+    "altitude_risk": "低",
+    "scenic_score": 5,
+    "visit_hours": 1.0,
+    "ticket_price": 10,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_kangding",
+    "lat": 30.05,
+    "lng": 101.97
+  },
+  {
+    "id": "spot_gaoertemple",
+    "name": "高尔寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 4412,
+    "altitude_risk": "高",
+    "scenic_score": 6,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "5-10月",
+    "access_difficulty": "较难",
+    "near_place": "place_yajiang",
+    "lat": 30.0,
+    "lng": 101.9
+  },
+  {
+    "id": "spot_lingque",
+    "name": "灵雀寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 3100,
+    "altitude_risk": "中",
+    "scenic_score": 5,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_daofu",
+    "lat": 30.99,
+    "lng": 101.12
+  },
+  {
+    "id": "spot_shouling",
+    "name": "寿灵寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 3250,
+    "altitude_risk": "中",
+    "scenic_score": 5,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_luhuo",
+    "lat": 31.63,
+    "lng": 100.67
+  },
+  {
+    "id": "spot_ganzitemple",
+    "name": "甘孜寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 3400,
+    "altitude_risk": "中",
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_ganzi",
+    "lat": 31.62,
+    "lng": 99.99
+  },
+  {
+    "id": "spot_babang",
+    "name": "八邦寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 3800,
+    "altitude_risk": "中",
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 20,
+    "best_season": "5-10月",
+    "access_difficulty": "较难",
+    "near_place": "place_dege",
+    "lat": 31.85,
+    "lng": 98.65
+  },
+  {
+    "id": "spot_gengqing",
+    "name": "更庆寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 3240,
+    "altitude_risk": "中",
+    "scenic_score": 6,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_dege",
+    "lat": 31.81,
+    "lng": 98.57
+  },
+  {
+    "id": "spot_getuo",
+    "name": "噶陀寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 4800,
+    "altitude_risk": "高",
+    "scenic_score": 7,
+    "visit_hours": 3.0,
+    "ticket_price": 0,
+    "best_season": "6-9月",
+    "access_difficulty": "较难",
+    "near_place": "place_ganzi",
+    "lat": 31.8,
+    "lng": 99.5
+  },
+  {
+    "id": "spot_zhuqing",
+    "name": "竹庆寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 3900,
+    "altitude_risk": "中",
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "5-10月",
+    "access_difficulty": "较难",
+    "near_place": "place_dege",
+    "lat": 32.0,
+    "lng": 99.0
+  },
+  {
+    "id": "spot_guanyinqiao",
+    "name": "金川观音桥寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 3200,
+    "altitude_risk": "中",
+    "scenic_score": 6,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "5-10月",
+    "access_difficulty": "一般",
+    "near_place": "place_jinchuan",
+    "lat": 31.73,
+    "lng": 101.65
+  },
+  {
+    "id": "spot_zhuokeji",
+    "name": "卓克基土司官寨",
+    "category": [
+      "古镇",
+      "碉楼"
+    ],
+    "altitude": 2700,
+    "altitude_risk": "低",
+    "scenic_score": 8,
+    "visit_hours": 2.0,
+    "ticket_price": 60,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_maerkang",
+    "lat": 31.88,
+    "lng": 102.25
+  },
+  {
+    "id": "spot_yalatemple",
+    "name": "亚拉寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 4000,
+    "altitude_risk": "高",
+    "scenic_score": 6,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "6-10月",
+    "access_difficulty": "较难",
+    "near_place": "place_bamei",
+    "lat": 30.57,
+    "lng": 101.5
+  },
+  {
+    "id": "spot_darong",
+    "name": "达绒寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 3800,
+    "altitude_risk": "中",
+    "scenic_score": 5,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "5-10月",
+    "access_difficulty": "较难",
+    "near_place": "place_ganzi",
+    "lat": 31.7,
+    "lng": 100.2
+  },
+  {
+    "id": "spot_zhangrong",
+    "name": "章绒寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 3500,
+    "altitude_risk": "中",
+    "scenic_score": 4,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "5-10月",
+    "access_difficulty": "一般",
+    "near_place": "place_ganzi",
+    "lat": 31.65,
+    "lng": 100.05
+  },
+  {
+    "id": "spot_rewu",
+    "name": "热乌寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 3600,
+    "altitude_risk": "中",
+    "scenic_score": 4,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "5-10月",
+    "access_difficulty": "一般",
+    "near_place": "place_daofu",
+    "lat": 30.95,
+    "lng": 101.15
+  },
+  {
+    "id": "spot_xionglong",
+    "name": "雄龙扎嘎寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 3500,
+    "altitude_risk": "中",
+    "scenic_score": 4,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "5-10月",
+    "access_difficulty": "一般",
+    "near_place": "place_yajiang",
+    "lat": 30.1,
+    "lng": 101.05
+  },
+  {
+    "id": "spot_zhaxiquelin",
+    "name": "中扎西曲林寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 3800,
+    "altitude_risk": "中",
+    "scenic_score": 4,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "5-10月",
+    "access_difficulty": "较难",
+    "near_place": "place_dege",
+    "lat": 31.9,
+    "lng": 98.6
+  },
+  {
+    "id": "spot_juewu",
+    "name": "觉吾寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 3600,
+    "altitude_risk": "中",
+    "scenic_score": 3,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "5-10月",
+    "access_difficulty": "一般",
+    "near_place": "place_daofu",
+    "lat": 30.85,
+    "lng": 101.05
+  },
+  {
+    "id": "spot_zimei",
+    "name": "子梅垭口",
+    "category": [
+      "观景台",
+      "雪山"
+    ],
+    "altitude": 4500,
+    "altitude_risk": "高",
+    "scenic_score": 9,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "10-次年3月",
+    "access_difficulty": "一般",
+    "near_place": "place_kangding",
+    "lat": 29.6,
+    "lng": 101.85
+  },
+  {
+    "id": "spot_yaha",
+    "name": "雅哈垭口",
+    "category": [
+      "观景台",
+      "雪山"
+    ],
+    "altitude": 4568,
+    "altitude_risk": "高",
+    "scenic_score": 8,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "10-次年3月",
+    "access_difficulty": "一般",
+    "near_place": "place_kangding",
+    "lat": 29.58,
+    "lng": 101.9
+  },
+  {
+    "id": "spot_guangtou",
+    "name": "光头山",
+    "category": [
+      "观景台"
+    ],
+    "altitude": 4400,
+    "altitude_risk": "高",
+    "scenic_score": 7,
+    "visit_hours": 2.5,
+    "ticket_price": 0,
+    "best_season": "10-次年3月",
+    "access_difficulty": "较难",
+    "near_place": "place_kangding",
+    "lat": 30.02,
+    "lng": 101.7
+  },
+  {
+    "id": "spot_tagong_view",
+    "name": "塔公草原观景台",
+    "category": [
+      "观景台",
+      "草原"
+    ],
+    "altitude": 3730,
+    "altitude_risk": "中",
+    "scenic_score": 7,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "6-10月",
+    "access_difficulty": "轻松",
+    "near_place": "place_bamei",
+    "lat": 30.28,
+    "lng": 101.52
+  },
+  {
+    "id": "spot_heishicheng",
+    "name": "黑石城",
+    "category": [
+      "观景台",
+      "雪山"
+    ],
+    "altitude": 4200,
+    "altitude_risk": "高",
+    "scenic_score": 9,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "10-次年3月",
+    "access_difficulty": "较难",
+    "near_place": "place_bamei",
+    "lat": 30.1,
+    "lng": 101.65
+  },
+  {
+    "id": "spot_suopo",
+    "name": "丹巴梭坡碉楼观景台",
+    "category": [
+      "观景台",
+      "碉楼"
+    ],
+    "altitude": 2000,
+    "altitude_risk": "低",
+    "scenic_score": 7,
+    "visit_hours": 1.5,
+    "ticket_price": 30,
+    "best_season": "3-5月,9-11月",
+    "access_difficulty": "轻松",
+    "near_place": "place_danba",
+    "lat": 30.85,
+    "lng": 101.88
+  },
+  {
+    "id": "spot_tianlu",
+    "name": "天路十八弯",
+    "category": [
+      "观景台"
+    ],
+    "altitude": 4100,
+    "altitude_risk": "高",
+    "scenic_score": 8,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "一般",
+    "near_place": "place_yajiang",
+    "lat": 30.03,
+    "lng": 101.08
+  },
+  {
+    "id": "spot_kazila_view",
+    "name": "卡子拉山观景台",
+    "category": [
+      "观景台"
+    ],
+    "altitude": 4718,
+    "altitude_risk": "高",
+    "scenic_score": 7,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "6-10月",
+    "access_difficulty": "一般",
+    "near_place": "place_yajiang",
+    "lat": 29.88,
+    "lng": 100.82
+  },
+  {
+    "id": "spot_jianziwan_view",
+    "name": "剪子弯山观景台",
+    "category": [
+      "观景台"
+    ],
+    "altitude": 4659,
+    "altitude_risk": "高",
+    "scenic_score": 6,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "6-10月",
+    "access_difficulty": "一般",
+    "near_place": "place_yajiang",
+    "lat": 29.93,
+    "lng": 100.9
+  },
+  {
+    "id": "spot_maji",
+    "name": "玛吉垭口",
+    "category": [
+      "观景台",
+      "雪山"
+    ],
+    "altitude": 4500,
+    "altitude_risk": "高",
+    "scenic_score": 7,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "10-次年3月",
+    "access_difficulty": "较难",
+    "near_place": "place_litang",
+    "lat": 29.6,
+    "lng": 100.25
+  },
+  {
+    "id": "spot_tuer",
+    "name": "兔儿山观景台",
+    "category": [
+      "观景台",
+      "石林"
+    ],
+    "altitude": 4696,
+    "altitude_risk": "高",
+    "scenic_score": 7,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "一般",
+    "near_place": "place_daocheng",
+    "lat": 29.3,
+    "lng": 100.1
+  },
+  {
+    "id": "spot_baita",
+    "name": "稻城白塔",
+    "category": [
+      "观景台",
+      "寺庙"
+    ],
+    "altitude": 3750,
+    "altitude_risk": "中",
+    "scenic_score": 6,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_daocheng",
+    "lat": 29.03,
+    "lng": 100.3
+  },
+  {
+    "id": "spot_geneye",
+    "name": "格聂之眼",
+    "category": [
+      "观景台",
+      "湖泊"
+    ],
+    "altitude": 4200,
+    "altitude_risk": "高",
+    "scenic_score": 9,
+    "visit_hours": 3.0,
+    "ticket_price": 0,
+    "best_season": "6-10月",
+    "access_difficulty": "较难",
+    "near_place": "place_litang",
+    "lat": 29.1,
+    "lng": 99.8
+  },
+  {
+    "id": "spot_maobiling",
+    "name": "猫鼻梁观景台",
+    "category": [
+      "观景台",
+      "雪山"
+    ],
+    "altitude": 3200,
+    "altitude_risk": "中",
+    "scenic_score": 8,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_rilong",
+    "lat": 31.08,
+    "lng": 102.88
+  },
+  {
+    "id": "spot_dagu",
+    "name": "达古冰川",
+    "category": [
+      "冰川",
+      "观景台"
+    ],
+    "altitude": 4860,
+    "altitude_risk": "高",
+    "scenic_score": 8,
+    "visit_hours": 5.0,
+    "ticket_price": 120,
+    "best_season": "全年",
+    "access_difficulty": "一般",
+    "near_place": "place_heishui",
+    "lat": 32.75,
+    "lng": 102.65
+  },
+  {
+    "id": "spot_niubeishan",
+    "name": "牛背山",
+    "category": [
+      "观景台"
+    ],
+    "altitude": 3666,
+    "altitude_risk": "中",
+    "scenic_score": 10,
+    "visit_hours": 3.0,
+    "ticket_price": 0,
+    "best_season": "10-次年4月",
+    "access_difficulty": "一般",
+    "near_place": "place_yaan",
+    "lat": 29.85,
+    "lng": 102.95
+  },
+  {
+    "id": "spot_lianbao_yeze",
+    "name": "莲宝叶则",
+    "category": [
+      "雪山",
+      "湖泊",
+      "石林"
+    ],
+    "altitude": 4200,
+    "altitude_risk": "高",
+    "scenic_score": 9,
+    "visit_hours": 8.0,
+    "ticket_price": 120,
+    "best_season": "6-10月",
+    "access_difficulty": "较难",
+    "near_place": "place_abaxian",
+    "lat": 32.85,
+    "lng": 101.15
+  },
+  {
+    "id": "spot_gemosi",
+    "name": "各莫寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 3300,
+    "altitude_risk": "中",
+    "scenic_score": 7,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_abaxian",
+    "lat": 32.93,
+    "lng": 101.72
+  },
+  {
+    "id": "spot_gedengsi",
+    "name": "格尔登寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 3300,
+    "altitude_risk": "中",
+    "scenic_score": 7,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_abaxian",
+    "lat": 32.9,
+    "lng": 101.71
+  },
+  {
+    "id": "spot_jiuquhuanghe",
+    "name": "九曲黄河第一湾",
+    "category": [
+      "河流",
+      "观景台"
+    ],
+    "altitude": 3400,
+    "altitude_risk": "中",
+    "scenic_score": 9,
+    "visit_hours": 2.5,
+    "ticket_price": 65,
+    "best_season": "6-10月",
+    "access_difficulty": "轻松",
+    "near_place": "place_zoige",
+    "lat": 33.45,
+    "lng": 102.45
+  },
+  {
+    "id": "spot_hongyuan_yueliangwan",
+    "name": "红原月亮湾",
+    "category": [
+      "湿地",
+      "草原"
+    ],
+    "altitude": 3500,
+    "altitude_risk": "中",
+    "scenic_score": 7,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "6-9月",
+    "access_difficulty": "轻松",
+    "near_place": "place_hongyuan",
+    "lat": 32.82,
+    "lng": 102.55
+  },
+  {
+    "id": "spot_taopingqiangzhai",
+    "name": "桃坪羌寨",
+    "category": [
+      "古镇",
+      "碉楼"
+    ],
+    "altitude": 1500,
+    "altitude_risk": "低",
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 60,
+    "best_season": "3-11月",
+    "access_difficulty": "轻松",
+    "near_place": "place_lixian",
+    "lat": 31.48,
+    "lng": 103.28
+  },
+  {
+    "id": "spot_songpan_gucheng",
+    "name": "松潘古城",
+    "category": [
+      "古镇"
+    ],
+    "altitude": 2850,
+    "altitude_risk": "低",
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_songpan",
+    "lat": 32.64,
+    "lng": 103.59
+  },
+  {
+    "id": "spot_sequsi",
+    "name": "色须寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 4200,
+    "altitude_risk": "高",
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_shiqu",
+    "lat": 32.98,
+    "lng": 98.12
+  },
+  {
+    "id": "spot_bagemani",
+    "name": "巴格玛尼石经墙",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 4200,
+    "altitude_risk": "高",
+    "scenic_score": 8,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_shiqu",
+    "lat": 32.95,
+    "lng": 98.08
+  },
+  {
+    "id": "spot_zhaxika",
+    "name": "扎溪卡草原",
+    "category": [
+      "草原"
+    ],
+    "altitude": 4200,
+    "altitude_risk": "高",
+    "scenic_score": 8,
+    "visit_hours": 3.0,
+    "ticket_price": 0,
+    "best_season": "6-8月",
+    "access_difficulty": "轻松",
+    "near_place": "place_shiqu",
+    "lat": 32.92,
+    "lng": 98.15
+  },
+  {
+    "id": "spot_yaqingsi",
+    "name": "亚青寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 3900,
+    "altitude_risk": "中",
+    "scenic_score": 9,
+    "visit_hours": 3.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_baiyu",
+    "lat": 31.15,
+    "lng": 99.12
+  },
+  {
+    "id": "spot_lalongcuo",
+    "name": "拉龙措",
+    "category": [
+      "湖泊"
+    ],
+    "altitude": 4000,
+    "altitude_risk": "高",
+    "scenic_score": 8,
+    "visit_hours": 2.5,
+    "ticket_price": 0,
+    "best_season": "6-10月",
+    "access_difficulty": "一般",
+    "near_place": "place_baiyu",
+    "lat": 31.28,
+    "lng": 98.75
+  },
+  {
+    "id": "spot_baiyusi",
+    "name": "白玉寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 3260,
+    "altitude_risk": "中",
+    "scenic_score": 7,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_baiyu",
+    "lat": 31.22,
+    "lng": 98.83
+  },
+  {
+    "id": "spot_jinshajiangwan",
+    "name": "金沙江第一湾",
+    "category": [
+      "河流",
+      "观景台"
+    ],
+    "altitude": 2800,
+    "altitude_risk": "低",
+    "scenic_score": 8,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_baiyu",
+    "lat": 31.05,
+    "lng": 98.65
+  },
+  {
+    "id": "spot_taiyanggu",
+    "name": "太阳谷",
+    "category": [
+      "峡谷"
+    ],
+    "altitude": 2400,
+    "altitude_risk": "低",
+    "scenic_score": 7,
+    "visit_hours": 3.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_derong",
+    "lat": 28.69,
+    "lng": 99.28
+  },
+  {
+    "id": "spot_wengjiasi",
+    "name": "翁甲寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 2500,
+    "altitude_risk": "低",
+    "scenic_score": 7,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_derong",
+    "lat": 28.72,
+    "lng": 99.25
+  },
+  {
+    "id": "spot_baicangfang",
+    "name": "白藏房",
+    "category": [
+      "古镇"
+    ],
+    "altitude": 2840,
+    "altitude_risk": "低",
+    "scenic_score": 8,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_xiangcheng",
+    "lat": 28.93,
+    "lng": 99.8
+  },
+  {
+    "id": "spot_fozhuxia",
+    "name": "佛珠峡",
+    "category": [
+      "峡谷"
+    ],
+    "altitude": 2900,
+    "altitude_risk": "低",
+    "scenic_score": 7,
+    "visit_hours": 2.5,
+    "ticket_price": 0,
+    "best_season": "5-10月",
+    "access_difficulty": "一般",
+    "near_place": "place_xiangcheng",
+    "lat": 28.88,
+    "lng": 99.75
+  },
+  {
+    "id": "spot_sangpilingsi",
+    "name": "桑披岭寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 2840,
+    "altitude_risk": "低",
+    "scenic_score": 7,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_xiangcheng",
+    "lat": 28.95,
+    "lng": 99.82
+  },
+  {
+    "id": "spot_rekengwenquan",
+    "name": "热坑温泉",
+    "category": [
+      "温泉"
+    ],
+    "altitude": 2600,
+    "altitude_risk": "低",
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 30,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_batang",
+    "lat": 29.85,
+    "lng": 99.55
+  },
+  {
+    "id": "spot_zhubalong",
+    "name": "竹巴龙自然保护区",
+    "category": [
+      "森林",
+      "野生动物"
+    ],
+    "altitude": 3000,
+    "altitude_risk": "中",
+    "scenic_score": 7,
+    "visit_hours": 3.0,
+    "ticket_price": 50,
+    "best_season": "5-10月",
+    "access_difficulty": "一般",
+    "near_place": "place_batang",
+    "lat": 29.75,
+    "lng": 99.45
+  },
+  {
+    "id": "spot_muyadasi",
+    "name": "木雅大寺",
+    "category": [
+      "寺庙"
+    ],
+    "altitude": 3700,
+    "altitude_risk": "中",
+    "scenic_score": 7,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "5-10月",
+    "access_difficulty": "轻松",
+    "near_place": "place_bamei",
+    "lat": 30.595,
+    "lng": 101.495
+  }
+]

@@ -1,0 +1,78 @@
+{
+  "description": "成都 → 康定 → 新都桥 → 稻城亚丁 精华路线",
+  "stops": [
+    {
+      "node": "place_chengdu",
+      "icon": "fa-solid fa-city",
+      "color": "#1a73e8",
+      "size": 26,
+      "popup": "<b>起点: 成都</b><br>四川省会，出发点"
+    },
+    {
+      "node": "place_luding",
+      "icon": "fa-solid fa-hotel",
+      "color": "#e67e22",
+      "size": 18,
+      "road": {
+        "color": "#e74c3c",
+        "weight": 6,
+        "popup": "<b>成都 → 泸定</b><br>G4218 雅康高速<br>约 280km / 3.5h"
+      }
+    },
+    {
+      "node": "place_kangding",
+      "icon": "fa-solid fa-mountain-sun",
+      "color": "#8e44ad",
+      "size": 20,
+      "road": {
+        "color": "#e74c3c",
+        "weight": 6,
+        "popup": "<b>泸定 → 康定</b><br>G318 国道<br>约 50km / 1h"
+      }
+    },
+    {
+      "node": "waypoint_zheduoshan",
+      "icon": "fa-solid fa-road",
+      "color": "#795548",
+      "size": 16,
+      "road": {
+        "color": "#f39c12",
+        "weight": 4,
+        "popup": "<b>康定 → 折多山垭口</b><br>海拔 4298m，注意高反"
+      }
+    },
+    {
+      "node": "place_xinduqiao",
+      "icon": "fa-solid fa-camera",
+      "color": "#27ae60",
+      "size": 20,
+      "road": {
+        "color": "#f39c12",
+        "weight": 4,
+        "popup": "<b>折多山 → 新都桥</b><br>摄影天堂，光影绝佳"
+      }
+    },
+    {
+      "node": "place_daocheng",
+      "icon": "fa-solid fa-bed",
+      "color": "#3498db",
+      "size": 18,
+      "road": {
+        "color": "#27ae60",
+        "weight": 3,
+        "popup": "<b>新都桥 → 稻城</b><br>S217 省道<br>约 340km / 7h"
+      }
+    },
+    {
+      "node": "spot_yading",
+      "icon": "fa-solid fa-star",
+      "color": "#f1c40f",
+      "size": 28,
+      "road": {
+        "color": "#8e44ad",
+        "weight": 3,
+        "popup": "<b>稻城 → 亚丁</b><br>最后的香格里拉"
+      }
+    }
+  ]
+}

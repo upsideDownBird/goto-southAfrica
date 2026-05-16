@@ -1,0 +1,1159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>南非旅游图谱 - 地图</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif; background: #0a1520; color: #e0e6ed; overflow: hidden; height: 100vh; }
+    .app { display: flex; height: 100vh; }
+
+    /* ---- 左侧面板 ---- */
+    .sidebar {
+      width: 320px; min-width: 320px; background: #12202e;
+      border-right: 1px solid #1e3040; display: flex; flex-direction: column;
+      overflow: hidden; z-index: 10;
+    }
+    .sidebar-header {
+      padding: 20px; background: linear-gradient(135deg, #1a3a50 0%, #0d2137 100%);
+      border-bottom: 1px solid #1e3040;
+    }
+    .sidebar-header h1 { font-size: 18px; font-weight: 600; color: #6db8d4; }
+    .sidebar-header p { font-size: 12px; color: #4a7088; margin-top: 4px; }
+    .sidebar-section { padding: 16px 20px; border-bottom: 1px solid #1e3040; }
+    .sidebar-section h3 { font-size: 13px; color: #6db8d4; margin-bottom: 12px; font-weight: 500; }
+
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+    .stat-item { text-align: center; padding: 8px 4px; background: #0a1520; border-radius: 8px; }
+    .stat-item .num { font-size: 20px; font-weight: 700; }
+    .stat-item .lbl { font-size: 10px; color: #4a7088; margin-top: 2px; }
+    .stat-item.places .num { color: #409eff; }
+    .stat-item.spots .num { color: #67c23a; }
+    .stat-item.waypoints .num { color: #e6a23c; }
+    .stat-item.roads .num { color: #f56c6c; }
+
+    .filter-group { margin-bottom: 12px; }
+    .filter-group label { font-size: 12px; color: #6a8ea0; display: block; margin-bottom: 6px; }
+    .filter-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .chip {
+      padding: 4px 10px; border-radius: 12px; font-size: 11px; cursor: pointer;
+      border: 1px solid #2a4050; background: transparent; color: #6a8ea0;
+      transition: all 0.2s;
+    }
+    .chip:hover { border-color: #6db8d4; color: #6db8d4; }
+    .chip.active { background: #6db8d4; color: #0a1520; border-color: #6db8d4; font-weight: 600; }
+
+    .search-box { padding: 12px 20px; border-bottom: 1px solid #1e3040; }
+    .search-box input {
+      width: 100%; padding: 8px 12px; background: #0a1520; border: 1px solid #2a4050;
+      border-radius: 8px; color: #b0c8d8; font-size: 13px; outline: none;
+    }
+    .search-box input:focus { border-color: #6db8d4; }
+    .search-box input::placeholder { color: #3a5565; }
+    .search-results { max-height: 200px; overflow-y: auto; }
+    .search-result-item {
+      padding: 8px 12px; cursor: pointer; font-size: 12px; color: #6a8ea0;
+      border-bottom: 1px solid #162838; transition: background 0.2s;
+    }
+    .search-result-item:hover { background: #162838; color: #b0c8d8; }
+
+    .route-list { flex: 1; overflow-y: auto; padding: 12px 20px; }
+    .route-list::-webkit-scrollbar { width: 4px; }
+    .route-list::-webkit-scrollbar-thumb { background: #2a4050; border-radius: 2px; }
+    .route-card {
+      background: #0a1520; border: 1px solid #1e3040; border-radius: 10px;
+      padding: 14px; margin-bottom: 10px; cursor: pointer; transition: all 0.2s;
+    }
+    .route-card:hover { border-color: #3a5a70; transform: translateY(-1px); }
+    .route-card.active { border-color: #6db8d4; box-shadow: 0 0 12px rgba(109,184,212,0.12); }
+    .route-card .route-name { font-size: 14px; font-weight: 600; color: #b0c8d8; }
+    .route-card .route-info { font-size: 11px; color: #4a7088; margin-top: 6px; line-height: 1.6; }
+    .route-card .route-nodes { font-size: 11px; color: #3a5a6a; margin-top: 8px; line-height: 1.5; }
+
+    /* ---- 地图区域 ---- */
+    .map-container { flex: 1; position: relative; overflow: hidden; background: #0a1520; }
+    #terrain-canvas {
+      position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+      image-rendering: auto; pointer-events: none;
+    }
+    #map-svg {
+      position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+      transition: transform 0.8s ease; transform-origin: center center;
+    }
+
+    /* 3D 模式 */
+    .map-container.mode-3d { perspective: 1200px; }
+    .map-container.mode-3d #map-svg {
+      transform: rotateX(48deg) scale(1.15);
+      transform-origin: 55% 30%;
+    }
+    .map-container.mode-3d #terrain-canvas {
+      transform: rotateX(48deg) scale(1.15);
+      transform-origin: 55% 30%;
+    }
+    .map-container.mode-3d .node-elevated { transform: translateY(-5px); }
+    .map-container.mode-3d .node-elevated-high { transform: translateY(-10px); }
+    .map-container.mode-3d .node-elevated-extreme { transform: translateY(-16px); }
+    .map-container.mode-3d .node-elevated circle,
+    .map-container.mode-3d .node-elevated polygon { filter: drop-shadow(0 3px 2px rgba(0,0,0,0.4)); }
+    .map-container.mode-3d .node-elevated-high circle,
+    .map-container.mode-3d .node-elevated-high polygon { filter: drop-shadow(0 5px 3px rgba(0,0,0,0.5)); }
+    .map-container.mode-3d .node-elevated-extreme circle,
+    .map-container.mode-3d .node-elevated-extreme polygon { filter: drop-shadow(0 7px 4px rgba(0,0,0,0.6)); }
+
+    .atmosphere {
+      position: absolute; left: 0; right: 0; bottom: 0; height: 25%;
+      background: linear-gradient(to top, rgba(10,21,32,0.6) 0%, transparent 100%);
+      pointer-events: none; opacity: 0; transition: opacity 0.8s; z-index: 5;
+    }
+    .map-container.mode-3d .atmosphere { opacity: 1; }
+
+    /* SVG 元素 */
+    .road { fill: none; stroke-linecap: round; transition: opacity 0.3s; }
+    .road.branch { stroke-dasharray: 5 3; }
+    .road.highway { stroke-width: 2.5; }
+    .road.national { stroke-width: 1.8; }
+    .road.county { stroke-width: 1.2; }
+    .road.small { stroke-width: 0.8; }
+    .node-place, .node-spot, .node-waypoint { cursor: pointer; transition: all 0.2s; }
+    .node-place:hover, .node-spot:hover, .node-waypoint:hover { filter: brightness(1.3); }
+    .label { font-size: 10px; pointer-events: none; transition: opacity 0.3s; }
+    .label.place-label { font-size: 11px; font-weight: 500; }
+    .label.zoom-hidden { opacity: 0; pointer-events: none; }
+    .label.collision-hidden { opacity: 0; pointer-events: none; }
+    .label.label-hovered { opacity: 1 !important; font-weight: 600; }
+    .dimmed { opacity: 0.12; }
+
+    /* 信息卡片 */
+    .info-card {
+      position: absolute; top: 20px; right: 20px; width: 280px;
+      background: rgba(18,32,46,0.95); border: 1px solid #2a4050; border-radius: 12px;
+      padding: 20px; display: none; box-shadow: 0 8px 32px rgba(0,0,0,0.4); z-index: 10;
+    }
+    .info-card.visible { display: block; }
+    .info-card .close-btn {
+      position: absolute; top: 12px; right: 14px; background: none;
+      border: none; color: #4a7088; cursor: pointer; font-size: 18px;
+    }
+    .info-card h3 { font-size: 16px; color: #b0c8d8; margin-bottom: 4px; }
+    .info-card .type-badge { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 11px; margin-bottom: 12px; }
+    .info-card .type-badge.place { background: rgba(64,158,255,0.15); color: #409eff; }
+    .info-card .type-badge.spot { background: rgba(103,194,58,0.15); color: #67c23a; }
+    .info-card .type-badge.waypoint { background: rgba(230,162,60,0.15); color: #e6a23c; }
+    .info-card .detail-row { font-size: 12px; color: #6a8ea0; margin-bottom: 6px; }
+    .info-card .detail-row span { color: #b0c8d8; }
+
+    /* 图例 */
+    .legend {
+      position: absolute; bottom: 20px; left: 20px;
+      background: rgba(18,32,46,0.9); border: 1px solid #2a4050;
+      border-radius: 10px; padding: 14px 18px; z-index: 10;
+    }
+    .legend h4 { font-size: 12px; color: #6db8d4; margin-bottom: 10px; }
+    .legend-item { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; font-size: 11px; color: #6a8ea0; }
+    .legend-icon { width: 16px; height: 16px; display: flex; align-items: center; justify-content: center; }
+
+    .zoom-controls { position: absolute; bottom: 20px; right: 20px; display: flex; flex-direction: column; gap: 4px; z-index: 10; }
+    .zoom-btn {
+      width: 36px; height: 36px; background: rgba(18,32,46,0.9); border: 1px solid #2a4050;
+      border-radius: 8px; color: #6db8d4; font-size: 18px; cursor: pointer;
+      display: flex; align-items: center; justify-content: center; transition: all 0.2s;
+    }
+    .zoom-btn:hover { background: #1e3040; }
+
+    .tooltip {
+      position: absolute; pointer-events: none; background: rgba(18,32,46,0.95);
+      border: 1px solid #2a4050; border-radius: 8px; padding: 8px 12px;
+      font-size: 12px; color: #b0c8d8; white-space: nowrap; z-index: 100;
+      display: none; box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    }
+    .tooltip.visible { display: block; }
+  </style>
+</head>
+<body>
+<div class="app">
+  <!-- 左侧面板 -->
+  <div class="sidebar">
+    <div class="sidebar-header">
+      <h1>南非旅游图谱</h1>
+      <p>South Africa Tourism Graph</p>
+    </div>
+    <div class="sidebar-section">
+      <div class="stats">
+        <div class="stat-item places"><div class="num" id="stat-places">-</div><div class="lbl">城镇</div></div>
+        <div class="stat-item spots"><div class="num" id="stat-spots">-</div><div class="lbl">景点</div></div>
+        <div class="stat-item waypoints"><div class="num" id="stat-waypoints">-</div><div class="lbl">路标</div></div>
+        <div class="stat-item roads"><div class="num" id="stat-roads">-</div><div class="lbl">道路</div></div>
+      </div>
+    </div>
+    <div class="search-box">
+      <input type="text" id="search-input" placeholder="搜索城镇、景点、路标...">
+      <div class="search-results" id="search-results"></div>
+    </div>
+    <div class="sidebar-section">
+      <div class="filter-group">
+        <label>节点类型</label>
+        <div class="filter-chips" id="filter-types">
+          <span class="chip active" data-type="place">城镇</span>
+          <span class="chip active" data-type="spot">景点</span>
+          <span class="chip active" data-type="waypoint">路标</span>
+        </div>
+      </div>
+      <div class="filter-group">
+        <label>道路等级</label>
+        <div class="filter-chips" id="filter-grades">
+          <span class="chip active" data-grade="高速">高速</span>
+          <span class="chip active" data-grade="国省道">国省道</span>
+          <span class="chip active" data-grade="县乡道">县乡道</span>
+          <span class="chip active" data-grade="小路">小路</span>
+        </div>
+      </div>
+      <div class="filter-group">
+        <label>道路类型</label>
+        <div class="filter-chips" id="filter-branch">
+          <span class="chip active" data-branch="main">主干路</span>
+          <span class="chip active" data-branch="branch">支路</span>
+        </div>
+      </div>
+    </div>
+    <div class="sidebar-section" style="padding-bottom:8px"><h3>路线方案</h3></div>
+    <div class="route-list" id="route-list">
+      <div style="padding:20px;text-align:center;color:#3a5565;font-size:12px">加载中...</div>
+    </div>
+  </div>
+
+  <!-- 地图 -->
+  <div class="map-container" id="map-container">
+    <canvas id="terrain-canvas"></canvas>
+    <svg id="map-svg" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <filter id="glow">
+          <feGaussianBlur stdDeviation="3" result="blur"/>
+          <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+      </defs>
+      <g id="layer-roads"></g>
+      <g id="layer-route-highlight"></g>
+      <g id="layer-waypoints"></g>
+      <g id="layer-spots"></g>
+      <g id="layer-places"></g>
+      <g id="layer-labels"></g>
+    </svg>
+    <div class="atmosphere"></div>
+
+    <div class="info-card" id="info-card">
+      <button class="close-btn" id="info-close">&times;</button>
+      <h3 id="info-name"></h3>
+      <div id="info-badge"></div>
+      <div id="info-details"></div>
+    </div>
+    <div class="legend">
+      <h4>图例</h4>
+      <div class="legend-item"><div class="legend-icon"><svg width="14" height="14"><circle cx="7" cy="7" r="5" fill="#409eff"/></svg></div><span>城镇</span></div>
+      <div class="legend-item"><div class="legend-icon"><svg width="14" height="14"><polygon points="7,1 13,7 7,13 1,7" fill="#67c23a"/></svg></div><span>景点</span></div>
+      <div class="legend-item"><div class="legend-icon"><svg width="14" height="14"><polygon points="7,2 13,12 1,12" fill="#e6a23c"/></svg></div><span>路标</span></div>
+      <div class="legend-item"><div class="legend-icon"><svg width="16" height="4"><line x1="0" y1="2" x2="16" y2="2" stroke="#6a9ab8" stroke-width="2"/></svg></div><span>主干路</span></div>
+      <div class="legend-item"><div class="legend-icon"><svg width="16" height="4"><line x1="0" y1="2" x2="16" y2="2" stroke="#4a7088" stroke-width="1.5" stroke-dasharray="3 2"/></svg></div><span>支路</span></div>
+    </div>
+    <div class="zoom-controls">
+      <button class="zoom-btn" id="zoom-in">+</button>
+      <button class="zoom-btn" id="zoom-out">&minus;</button>
+      <button class="zoom-btn" id="zoom-fit" style="font-size:12px">&#8862;</button>
+      <div style="height:8px"></div>
+      <button class="zoom-btn" id="toggle-3d" title="切换3D视角" style="font-size:14px">3D</button>
+    </div>
+    <div class="tooltip" id="tooltip"></div>
+  </div>
+</div>
+
+<script>
+(async function() {
+  // ============ 数据加载 ============
+  let places = [], spots = [], waypoints = [], roads = [];
+  let apiLoaded = false;
+  try {
+    [places, spots, waypoints, roads] = await Promise.all([
+      fetch(`${window.location.origin}/api/places`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }),
+      fetch(`${window.location.origin}/api/spots`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }),
+      fetch(`${window.location.origin}/api/waypoints`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }),
+      fetch(`${window.location.origin}/api/roads`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }),
+    ]);
+    apiLoaded = true;
+  } catch (e) {
+    console.error('[map] API加载失败:', e);
+    document.getElementById('map-container').innerHTML = '<div style="display:flex;align-items:center;justify-content:center;height:100%;color:#4a7088;font-size:16px;flex-direction:column;gap:12px"><div>无法加载数据，请确保后端API已启动</div><div style="font-size:13px">运行: python3 -m uvicorn api.main:app --port 8000</div></div>';
+  }
+
+  const nodeMap = {};
+  places.forEach(p => nodeMap[p.id] = { ...p, type: 'place' });
+  spots.forEach(s => nodeMap[s.id] = { ...s, type: 'spot' });
+  waypoints.forEach(w => nodeMap[w.id] = { ...w, type: 'waypoint' });
+
+  document.getElementById('stat-places').textContent = places.length;
+  document.getElementById('stat-spots').textContent = spots.length;
+  document.getElementById('stat-waypoints').textContent = waypoints.length;
+  document.getElementById('stat-roads').textContent = roads.length;
+
+  // ============ Mercator 投影 ============
+  const allNodes = [...places, ...spots, ...waypoints];
+  const PAD = 0.2;
+  const latMin = Math.min(...allNodes.map(n => n.lat)) - PAD;
+  const latMax = Math.max(...allNodes.map(n => n.lat)) + PAD;
+  const lngMin = Math.min(...allNodes.map(n => n.lng)) - PAD;
+  const lngMax = Math.max(...allNodes.map(n => n.lng)) + PAD;
+
+  function mercatorY(lat) {
+    const r = Math.PI / 180;
+    return Math.log(Math.tan(Math.PI / 4 + lat * r / 2)) / r;
+  }
+
+  const projYMin = mercatorY(latMin);
+  const projYMax = mercatorY(latMax);
+  const projXRange = lngMax - lngMin;
+  const projYRange = projYMax - projYMin;
+
+  const MAP_W = 1400;
+  const MAP_H = Math.round(MAP_W * (projYRange / projXRange) * Math.cos((latMin + latMax) / 2 * Math.PI / 180));
+
+  function project(lng, lat) {
+    const x = ((lng - lngMin) / projXRange) * MAP_W;
+    const y = ((projYMax - mercatorY(lat)) / projYRange) * MAP_H;
+    return [x, y];
+  }
+
+  // ============ Canvas 地形渲染 ============
+  const canvas = document.getElementById('terrain-canvas');
+  const ctx = canvas.getContext('2d');
+  const DPR = Math.min(window.devicePixelRatio || 1, 2);
+
+  function resizeCanvas() {
+    const rect = canvas.parentElement.getBoundingClientRect();
+    canvas.width = rect.width * DPR;
+    canvas.height = rect.height * DPR;
+    canvas.style.width = rect.width + 'px';
+    canvas.style.height = rect.height + 'px';
+  }
+  resizeCanvas();
+
+  // ---- 海拔估计 (IDW) ----
+  // 预计算节点投影坐标
+  const nodeProjections = allNodes.map(n => {
+    const [px, py] = project(n.lng, n.lat);
+    return { px, py, alt: n.altitude || n.avg_altitude || 3000 };
+  });
+
+  function estimateAltitude(sx, sy) {
+    let wSum = 0, vSum = 0;
+    for (const np of nodeProjections) {
+      const dx = sx - np.px, dy = sy - np.py;
+      const d2 = dx * dx + dy * dy;
+      if (d2 < 0.5) return np.alt;
+      const w = 1 / Math.pow(d2, 1.8);
+      wSum += w;
+      vSum += w * np.alt;
+    }
+    // 基底海拔（盆地）
+    const base = 2500;
+    const estimated = wSum > 0 ? vSum / wSum : base;
+    // 平滑混合基底
+    return estimated * 0.85 + base * 0.15;
+  }
+
+  // ---- 简易 Perlin 噪声 ----
+  const perm = new Uint8Array(512);
+  for (let i = 0; i < 256; i++) perm[i] = i;
+  for (let i = 255; i > 0; i--) {
+    const j = (Math.sin(i * 9301 + 49297) * 0.5 + 0.5) * (i + 1) | 0;
+    [perm[i], perm[j]] = [perm[j], perm[i]];
+  }
+  for (let i = 0; i < 256; i++) perm[i + 256] = perm[i];
+
+  function fade(t) { return t * t * t * (t * (t * 6 - 15) + 10); }
+  function lerp(a, b, t) { return a + t * (b - a); }
+  function grad(hash, x, y) {
+    const h = hash & 3;
+    return (h === 0 ? x + y : h === 1 ? -x + y : h === 2 ? x - y : -x - y);
+  }
+
+  function noise2D(x, y) {
+    const X = Math.floor(x) & 255, Y = Math.floor(y) & 255;
+    x -= Math.floor(x); y -= Math.floor(y);
+    const u = fade(x), v = fade(y);
+    const A = perm[X] + Y, B = perm[X + 1] + Y;
+    return lerp(
+      lerp(grad(perm[A], x, y), grad(perm[B], x - 1, y), u),
+      lerp(grad(perm[A + 1], x, y - 1), grad(perm[B + 1], x - 1, y - 1), u),
+      v
+    );
+  }
+
+  function fbm(x, y, octaves) {
+    let val = 0, amp = 0.5, freq = 1;
+    for (let i = 0; i < octaves; i++) {
+      val += amp * noise2D(x * freq, y * freq);
+      amp *= 0.5;
+      freq *= 2;
+    }
+    return val;
+  }
+
+  // ---- 颜色映射 (仿 Google Earth 卫星色调) ----
+  function terrainColor(alt, slope, noise) {
+    // 基础色带
+    let r, g, b;
+    if (alt < 1200) {
+      // 盆地平原 - 深绿
+      r = 38 + noise * 15; g = 68 + noise * 20; b = 32 + noise * 10;
+    } else if (alt < 2000) {
+      // 丘陵 - 绿/黄绿
+      const t = (alt - 1200) / 800;
+      r = lerp(42, 65, t) + noise * 15;
+      g = lerp(72, 78, t) + noise * 18;
+      b = lerp(35, 38, t) + noise * 8;
+    } else if (alt < 3000) {
+      // 低山 - 黄褐
+      const t = (alt - 2000) / 1000;
+      r = lerp(65, 85, t) + noise * 18;
+      g = lerp(78, 72, t) + noise * 14;
+      b = lerp(38, 42, t) + noise * 10;
+    } else if (alt < 4000) {
+      // 中山 - 褐/灰褐
+      const t = (alt - 3000) / 1000;
+      r = lerp(85, 90, t) + noise * 15;
+      g = lerp(72, 68, t) + noise * 12;
+      b = lerp(42, 55, t) + noise * 10;
+    } else if (alt < 5000) {
+      // 高山 - 灰/暗褐
+      const t = (alt - 4000) / 1000;
+      r = lerp(90, 105, t) + noise * 12;
+      g = lerp(68, 80, t) + noise * 10;
+      b = lerp(55, 75, t) + noise * 10;
+    } else if (alt < 6000) {
+      // 流石滩 - 浅灰
+      const t = (alt - 5000) / 1000;
+      r = lerp(105, 140, t) + noise * 10;
+      g = lerp(80, 115, t) + noise * 8;
+      b = lerp(75, 110, t) + noise * 8;
+    } else {
+      // 雪线以上 - 白/蓝白
+      const t = Math.min((alt - 6000) / 1500, 1);
+      r = lerp(140, 210, t) + noise * 8;
+      g = lerp(115, 195, t) + noise * 8;
+      b = lerp(110, 200, t) + noise * 8;
+    }
+
+    // 坡度影响：陡峭处更暗（阴影感）
+    const slopeDarken = 1 - slope * 0.35;
+    r *= slopeDarken;
+    g *= slopeDarken;
+    b *= slopeDarken;
+
+    return [
+      Math.max(0, Math.min(255, r | 0)),
+      Math.max(0, Math.min(255, g | 0)),
+      Math.max(0, Math.min(255, b | 0))
+    ];
+  }
+
+  // ---- 地形渲染 ----
+  function renderTerrain() {
+    const cw = canvas.width, ch = canvas.height;
+    const scaleX = MAP_W / cw;
+    const scaleY = MAP_H / ch;
+    const imgData = ctx.createImageData(cw, ch);
+    const data = imgData.data;
+
+    // 太阳光方向 (NW 315°, 仰角 45°)
+    const sunX = -0.5, sunY = -0.5, sunZ = 0.707;
+
+    // 预计算高度图 (降采样用于坡度计算)
+    const hmW = Math.ceil(cw / 2), hmH = Math.ceil(ch / 2);
+    const hMap = new Float32Array(hmW * hmH);
+    for (let y = 0; y < hmH; y++) {
+      for (let x = 0; x < hmW; x++) {
+        const sx = x * 2 * scaleX;
+        const sy = y * 2 * scaleY;
+        const alt = estimateAltitude(sx, sy);
+        // 加入噪声细节
+        const nx = sx * 0.008, ny = sy * 0.008;
+        const n1 = fbm(nx, ny, 4) * 350;
+        const n2 = fbm(nx * 3, ny * 3, 3) * 100;
+        hMap[y * hmW + x] = alt + n1 + n2;
+      }
+    }
+
+    for (let y = 0; y < ch; y++) {
+      for (let x = 0; x < cw; x++) {
+        const sx = x * scaleX;
+        const sy = y * scaleY;
+
+        // 从高度图采样
+        const hx = x / 2 | 0, hy = y / 2 | 0;
+        const h = hMap[Math.min(hy, hmH - 1) * hmW + Math.min(hx, hmW - 1)];
+
+        // 坡度计算 (中心差分)
+        const hL = hx > 0 ? hMap[hy * hmW + (hx - 1)] : h;
+        const hR = hx < hmW - 1 ? hMap[hy * hmW + (hx + 1)] : h;
+        const hU = hy > 0 ? hMap[(hy - 1) * hmW + hx] : h;
+        const hD = hy < hmH - 1 ? hMap[(hy + 1) * hmW + hx] : h;
+        const dzdx = (hR - hL) / 2;
+        const dzdy = (hD - hU) / 2;
+        const slope = Math.sqrt(dzdx * dzdx + dzdy * dzdy) / 800;
+
+        // 山体阴影 (Hillshading)
+        const len = Math.sqrt(dzdx * dzdx + dzdy * dzdy + 640000);
+        const nx = -dzdx / len, ny = -dzdy / len, nz = 800 / len;
+        let shade = nx * sunX + ny * sunY + nz * sunZ;
+        shade = Math.max(0, Math.min(1, shade));
+        // 增强阴影对比度
+        shade = shade * 0.6 + 0.4;
+
+        // 噪声纹理
+        const texN = fbm(sx * 0.012, sy * 0.012, 3) * 40;
+
+        const [cr, cg, cb] = terrainColor(h, Math.min(slope, 1), texN / 40);
+
+        // 应用山体阴影
+        const r = cr * shade;
+        const g = cg * shade;
+        const b = cb * shade;
+
+        const idx = (y * cw + x) * 4;
+        data[idx]     = Math.max(0, Math.min(255, r | 0));
+        data[idx + 1] = Math.max(0, Math.min(255, g | 0));
+        data[idx + 2] = Math.max(0, Math.min(255, b | 0));
+        data[idx + 3] = 255;
+      }
+    }
+
+    ctx.putImageData(imgData, 0, 0);
+
+    // ---- 河流绘制 ----
+    const rivers = [
+      { name: '大渡河', width: 3.5, pts: [[101.95,31.95],[101.90,31.75],[101.85,31.55],[101.95,31.35],[102.05,31.15],[102.15,30.95],[102.10,30.75],[102.15,30.55],[102.20,30.35],[102.23,30.15],[102.20,29.95],[102.25,29.75],[102.30,29.55],[102.35,29.35],[102.40,29.15]] },
+      { name: '雅砻江', width: 3, pts: [[100.00,32.20],[100.15,32.00],[100.30,31.80],[100.50,31.60],[100.60,31.40],[100.70,31.20],[100.85,31.00],[100.95,30.80],[101.05,30.60],[101.10,30.40],[101.00,30.20],[100.90,30.00],[100.80,29.80],[100.70,29.60],[100.60,29.40]] },
+      { name: '岷江', width: 3, pts: [[103.55,32.80],[103.50,32.50],[103.45,32.20],[103.40,31.90],[103.45,31.65],[103.50,31.45],[103.55,31.25],[103.50,31.05],[103.60,30.85],[103.65,30.65],[103.75,30.50],[103.85,30.35],[103.95,30.20],[104.00,30.10],[104.05,30.00]] },
+      { name: '金沙江', width: 2.5, pts: [[98.80,32.50],[98.90,32.20],[99.00,31.90],[99.10,31.60],[99.15,31.30],[99.20,31.00],[99.25,30.70],[99.30,30.40],[99.40,30.10],[99.50,29.80],[99.60,29.50],[99.50,29.20],[99.40,28.90]] },
+    ];
+
+    ctx.lineCap = 'round';
+    ctx.lineJoin = 'round';
+    rivers.forEach(river => {
+      const pts = river.pts.map(([lng, lat]) => {
+        const [px, py] = project(lng, lat);
+        return [px / MAP_W * cw, py / MAP_H * ch];
+      });
+
+      // 河岸阴影
+      ctx.beginPath();
+      ctx.moveTo(pts[0][0], pts[0][1]);
+      for (let i = 1; i < pts.length; i++) {
+        const p = pts[i - 1], c = pts[i];
+        ctx.quadraticCurveTo(p[0] + (c[0] - p[0]) * 0.5, p[1], c[0], c[1]);
+      }
+      ctx.strokeStyle = 'rgba(0,0,0,0.2)';
+      ctx.lineWidth = river.width * DPR + 4;
+      ctx.stroke();
+
+      // 河流主体 (深蓝)
+      ctx.strokeStyle = 'rgba(20,60,90,0.7)';
+      ctx.lineWidth = river.width * DPR;
+      ctx.stroke();
+
+      // 河流高光
+      ctx.strokeStyle = 'rgba(50,130,180,0.45)';
+      ctx.lineWidth = river.width * DPR * 0.45;
+      ctx.stroke();
+
+      // 河流中心高亮
+      ctx.strokeStyle = 'rgba(100,180,220,0.25)';
+      ctx.lineWidth = river.width * DPR * 0.15;
+      ctx.stroke();
+
+      // 河流名称
+      const mi = Math.floor(pts.length / 2);
+      ctx.font = `${9 * DPR}px "PingFang SC", sans-serif`;
+      ctx.fillStyle = 'rgba(80,160,200,0.45)';
+      ctx.fillText(river.name, pts[mi][0] + 6 * DPR, pts[mi][1] - 5 * DPR);
+    });
+
+    // ---- 暗角 ----
+    const vGrad = ctx.createRadialGradient(cw / 2, ch / 2, cw * 0.25, cw / 2, ch / 2, cw * 0.7);
+    vGrad.addColorStop(0, 'rgba(0,0,0,0)');
+    vGrad.addColorStop(1, 'rgba(0,0,0,0.35)');
+    ctx.fillStyle = vGrad;
+    ctx.fillRect(0, 0, cw, ch);
+  }
+
+  // 异步渲染地形（避免阻塞UI）
+  await new Promise(resolve => {
+    requestAnimationFrame(() => { renderTerrain(); resolve(); });
+  });
+
+  // ============ SVG 地图层 ============
+  const svg = document.getElementById('map-svg');
+  svg.setAttribute('viewBox', `0 0 ${MAP_W} ${MAP_H}`);
+
+  // ---- 缩放/平移 ----
+  let viewBox = { x: 0, y: 0, w: MAP_W, h: MAP_H };
+  let isPanning = false, panStart = null, panViewBoxStart = null;
+
+  function updateViewBox() {
+    svg.setAttribute('viewBox', `${viewBox.x} ${viewBox.y} ${viewBox.w} ${viewBox.h}`);
+    // Canvas 跟随缩放：通过 CSS transform 同步
+    const sx = MAP_W / viewBox.w, sy = MAP_H / viewBox.h;
+    const ox = -viewBox.x / viewBox.w * 100;
+    const oy = -viewBox.y / viewBox.h * 100;
+    canvas.style.transformOrigin = '0 0';
+    canvas.style.transform = `scale(${sx},${sy}) translate(${ox / sx}%, ${oy / sy}%)`;
+    // 标签可见性更新（防抖）
+    clearTimeout(updateViewBox._labelTimer);
+    updateViewBox._labelTimer = setTimeout(updateLabelVisibility, 80);
+  }
+
+  function zoomBy(factor, cx, cy) {
+    cx = cx ?? viewBox.x + viewBox.w / 2;
+    cy = cy ?? viewBox.y + viewBox.h / 2;
+    viewBox.x = cx - (cx - viewBox.x) / factor;
+    viewBox.y = cy - (cy - viewBox.y) / factor;
+    viewBox.w /= factor;
+    viewBox.h /= factor;
+    updateViewBox();
+  }
+
+  document.getElementById('zoom-in').onclick = () => zoomBy(1.5);
+  document.getElementById('zoom-out').onclick = () => zoomBy(1 / 1.5);
+  document.getElementById('zoom-fit').onclick = () => {
+    viewBox = { x: 0, y: 0, w: MAP_W, h: MAP_H };
+    updateViewBox();
+  };
+
+  // 3D 切换
+  const mapContainer = document.getElementById('map-container');
+  const btn3d = document.getElementById('toggle-3d');
+  let is3D = false;
+  btn3d.onclick = () => {
+    is3D = !is3D;
+    mapContainer.classList.toggle('mode-3d', is3D);
+    btn3d.style.background = is3D ? '#6db8d4' : '';
+    btn3d.style.color = is3D ? '#0a1520' : '';
+  };
+
+  svg.addEventListener('wheel', e => {
+    e.preventDefault();
+    const rect = svg.getBoundingClientRect();
+    const mx = (e.clientX - rect.left) / rect.width * viewBox.w + viewBox.x;
+    const my = (e.clientY - rect.top) / rect.height * viewBox.h + viewBox.y;
+    zoomBy(e.deltaY < 0 ? 1.2 : 1 / 1.2, mx, my);
+  });
+
+  svg.addEventListener('mousedown', e => {
+    if (e.button !== 0) return;
+    isPanning = true;
+    panStart = { x: e.clientX, y: e.clientY };
+    panViewBoxStart = { ...viewBox };
+    svg.style.cursor = 'grabbing';
+  });
+  window.addEventListener('mousemove', e => {
+    if (!isPanning) return;
+    const rect = svg.getBoundingClientRect();
+    const dx = (e.clientX - panStart.x) / rect.width * panViewBoxStart.w;
+    const dy = (e.clientY - panStart.y) / rect.height * panViewBoxStart.h;
+    viewBox.x = panViewBoxStart.x - dx;
+    viewBox.y = panViewBoxStart.y - dy;
+    updateViewBox();
+  });
+  window.addEventListener('mouseup', () => { isPanning = false; svg.style.cursor = 'default'; });
+
+  // ---- SVG 辅助 ----
+  const NS = 'http://www.w3.org/2000/svg';
+  const layerRoads = document.getElementById('layer-roads');
+  const layerHighlight = document.getElementById('layer-route-highlight');
+  const layerWaypoints = document.getElementById('layer-waypoints');
+  const layerSpots = document.getElementById('layer-spots');
+  const layerPlaces = document.getElementById('layer-places');
+  const layerLabels = document.getElementById('layer-labels');
+  const tooltip = document.getElementById('tooltip');
+
+  function el(tag, attrs, parent) {
+    const e = document.createElementNS(NS, tag);
+    for (const [k, v] of Object.entries(attrs || {})) e.setAttribute(k, v);
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+
+  // ---- 道路 ----
+  const roadElements = {};
+  const roadColors = {
+    '高速': { stroke: '#5a90b0', branch: '#3a6880' },
+    '国省道': { stroke: '#4a7a98', branch: '#356070' },
+    '县乡道': { stroke: '#3a6578', branch: '#2a4a58' },
+    '小路': { stroke: '#2a5060', branch: '#1e3a48' },
+  };
+  roads.forEach(r => {
+    const from = nodeMap[r.from_id], to = nodeMap[r.to_id];
+    if (!from || !to) return;
+    const [x1, y1] = project(from.lng, from.lat);
+    const [x2, y2] = project(to.lng, to.lat);
+    const cls = ['road'];
+    if (r.is_branch) cls.push('branch');
+    cls.push(r.grade === '高速' ? 'highway' : r.grade === '国省道' ? 'national' : r.grade === '县乡道' ? 'county' : 'small');
+    const colors = roadColors[r.grade] || roadColors['小路'];
+    const line = el('line', {
+      x1, y1, x2, y2, class: cls.join(' '),
+      stroke: r.is_branch ? colors.branch : colors.stroke,
+      'stroke-opacity': r.is_branch ? 0.5 : 0.7,
+      'data-id': r.id, 'data-grade': r.grade, 'data-branch': r.is_branch ? '1' : '0'
+    }, layerRoads);
+    roadElements[r.id] = line;
+  });
+
+  // ---- 标签管理 ----
+  const allLabels = [];
+  const hoveredNodeIds = new Set();
+
+  function showLabelOnHover(nodeId) {
+    hoveredNodeIds.add(nodeId);
+    updateLabelVisibility();
+  }
+  function hideLabelOnHover(nodeId) {
+    hoveredNodeIds.delete(nodeId);
+    updateLabelVisibility();
+  }
+
+  function getZoomRatio() {
+    return MAP_W / viewBox.w;
+  }
+
+  function updateLabelVisibility() {
+    const ratio = getZoomRatio();
+    console.log('[labels] updateLabelVisibility, zoom ratio:', ratio.toFixed(2), 'labels:', allLabels.length);
+    // 缩放级别阈值
+    const ZOOM_SHOW_SPOTS = 1.8;
+    const ZOOM_SHOW_WAYPOINTS = 3.0;
+
+    // 1. 基于缩放级别的可见性
+    allLabels.forEach(item => {
+      item.el.classList.remove('zoom-hidden');
+      if (item.priority === 0 && ratio < ZOOM_SHOW_WAYPOINTS) {
+        item.el.classList.add('zoom-hidden');
+      } else if (item.priority === 1 && ratio < ZOOM_SHOW_SPOTS) {
+        item.el.classList.add('zoom-hidden');
+      }
+    });
+
+    // 2. 碰撞检测（放大到一定程度后不再隐藏，用户想看细节）
+    if (ratio < 3) {
+      resolveCollisions();
+    } else {
+      allLabels.forEach(item => item.el.classList.remove('collision-hidden'));
+    }
+
+    // 3. 悬停标签始终显示
+    allLabels.forEach(item => {
+      item.el.classList.toggle('label-hovered', hoveredNodeIds.has(item.nodeId));
+    });
+  }
+
+  function resolveCollisions() {
+    // 先清除碰撞隐藏，让所有非zoom-hidden的标签都能被测量
+    allLabels.forEach(item => {
+      if (!item.el.classList.contains('label-hovered')) {
+        item.el.classList.remove('collision-hidden');
+      }
+    });
+
+    // 使用 viewBox 坐标系的 getBBox（不受 CSS transform / viewBox 缩放影响）
+    const visible = [];
+    allLabels.forEach(item => {
+      if (item.el.classList.contains('zoom-hidden') || item.el.classList.contains('label-hovered')) return;
+      try {
+        const bb = item.el.getBBox();
+        if (bb.width > 0 && bb.height > 0) {
+          visible.push({ item, bb, area: bb.width * bb.height });
+        }
+      } catch (e) {}
+    });
+
+    // 按优先级降序、再按面积降序排序（高优先级 + 大标签优先保留）
+    visible.sort((a, b) => (b.item.priority - a.item.priority) || (b.area - a.area));
+
+    // 贪心碰撞检测
+    // PAD 使用 viewBox 坐标单位，放大时单位更小，间距应更小
+    const ratio = getZoomRatio();
+    const PAD = Math.max(2, Math.round(8 / ratio));
+    const occupied = [];
+    let hiddenCount = 0;
+    visible.forEach(entry => {
+      const bb = entry.bb;
+      const padded = { x: bb.x - PAD, y: bb.y - PAD, w: bb.width + PAD * 2, h: bb.height + PAD * 2 };
+      const overlaps = occupied.some(o =>
+        padded.x < o.x + o.w && padded.x + padded.w > o.x &&
+        padded.y < o.y + o.h && padded.y + padded.h > o.y
+      );
+      if (overlaps) {
+        entry.item.el.classList.add('collision-hidden');
+        hiddenCount++;
+      } else {
+        occupied.push(padded);
+      }
+    });
+  }
+
+  // ---- 路标 ----
+  const waypointElements = {};
+  waypoints.forEach(w => {
+    const [x, y] = project(w.lng, w.lat);
+    const elevCls = w.altitude > 5000 ? ' node-elevated-extreme' : w.altitude > 4000 ? ' node-elevated-high' : w.altitude > 3000 ? ' node-elevated' : '';
+    const g = el('g', { class: 'node-waypoint' + elevCls, 'data-id': w.id }, layerWaypoints);
+    el('polygon', { points: `${x},${y-6} ${x+5.5},${y+4} ${x-5.5},${y+4}`, fill: '#e6a23c', stroke: '#b88520', 'stroke-width': 0.8 }, g);
+    waypointElements[w.id] = g;
+    const lbl = el('text', { x: x + 8, y: y + 3, class: 'label', fill: '#a09060', 'data-type': 'waypoint', 'data-priority': '0' }, layerLabels);
+    lbl.textContent = w.name;
+    allLabels.push({ el: lbl, priority: 0, nodeId: w.id });
+    g.addEventListener('mouseenter', e => { showTooltip(e, w.name, `${w.type} | ${w.altitude}m`); showLabelOnHover(w.id); });
+    g.addEventListener('mouseleave', () => { hideTooltip(); hideLabelOnHover(w.id); });
+    g.addEventListener('click', () => showInfoCard(w, 'waypoint'));
+  });
+
+  // ---- 景点 ----
+  const spotElements = {};
+  spots.forEach(s => {
+    const [x, y] = project(s.lng, s.lat);
+    const sz = 4 + s.scenic_score * 0.4;
+    const elevCls = s.altitude > 5000 ? ' node-elevated-extreme' : s.altitude > 4000 ? ' node-elevated-high' : s.altitude > 3000 ? ' node-elevated' : '';
+    const g = el('g', { class: 'node-spot' + elevCls, 'data-id': s.id }, layerSpots);
+    el('polygon', { points: `${x},${y-sz} ${x+sz},${y} ${x},${y+sz} ${x-sz},${y}`, fill: '#67c23a', stroke: '#4a9a2a', 'stroke-width': 0.8 }, g);
+    spotElements[s.id] = g;
+    const lbl = el('text', { x: x + sz + 3, y: y + 3, class: 'label', fill: '#6a9a50', 'data-type': 'spot', 'data-priority': '1' }, layerLabels);
+    lbl.textContent = s.name;
+    allLabels.push({ el: lbl, priority: 1, nodeId: s.id });
+    g.addEventListener('mouseenter', e => { showTooltip(e, s.name, `${s.category.join('/')} | ${s.altitude}m | ${s.scenic_score}分`); showLabelOnHover(s.id); });
+    g.addEventListener('mouseleave', () => { hideTooltip(); hideLabelOnHover(s.id); });
+    g.addEventListener('click', () => showInfoCard(s, 'spot'));
+  });
+
+  // ---- 城镇 ----
+  const placeElements = {};
+  const placeRadius = { '省会': 8, '地级市': 6.5, '县级市': 5.5, '县城': 5, '乡镇': 4, '村落': 3.5 };
+  places.forEach(p => {
+    const [x, y] = project(p.lng, p.lat);
+    const r = placeRadius[p.level] || 5;
+    const elevCls = p.avg_altitude > 4000 ? ' node-elevated-extreme' : p.avg_altitude > 3000 ? ' node-elevated-high' : p.avg_altitude > 2000 ? ' node-elevated' : '';
+    const g = el('g', { class: 'node-place' + elevCls, 'data-id': p.id }, layerPlaces);
+    el('circle', { cx: x, cy: y, r, fill: '#409eff', stroke: '#2070c0', 'stroke-width': 1.2 }, g);
+    placeElements[p.id] = g;
+    const lbl = el('text', { x: x + r + 3, y: y + 4, class: 'label place-label', fill: '#80b8e0', 'data-type': 'place', 'data-priority': '2' }, layerLabels);
+    lbl.textContent = p.name;
+    allLabels.push({ el: lbl, priority: 2, nodeId: p.id });
+    g.addEventListener('mouseenter', e => { showTooltip(e, p.name, `${p.level} | ${p.avg_altitude}m`); showLabelOnHover(p.id); });
+    g.addEventListener('mouseleave', () => { hideTooltip(); hideLabelOnHover(p.id); });
+    g.addEventListener('click', () => showInfoCard(p, 'place'));
+  });
+
+  // 初始标签可见性
+  updateLabelVisibility();
+
+  // ---- Tooltip ----
+  function showTooltip(e, title, desc) {
+    tooltip.innerHTML = `<strong>${title}</strong><br><span style="color:#6a8ea0">${desc}</span>`;
+    tooltip.classList.add('visible');
+    positionTooltip(e);
+  }
+  function positionTooltip(e) {
+    const rect = mapContainer.getBoundingClientRect();
+    tooltip.style.left = (e.clientX - rect.left + 8) + 'px';
+    tooltip.style.top = (e.clientY - rect.top + 8) + 'px';
+  }
+  function hideTooltip() { tooltip.classList.remove('visible'); }
+  svg.addEventListener('mousemove', e => { if (tooltip.classList.contains('visible')) positionTooltip(e); });
+
+  // ---- Info Card ----
+  const infoCard = document.getElementById('info-card');
+  document.getElementById('info-close').onclick = () => infoCard.classList.remove('visible');
+
+  function showInfoCard(node, type) {
+    document.getElementById('info-name').textContent = node.name;
+    const typeLabels = { place: '城镇', spot: '景点', waypoint: '路标' };
+    document.getElementById('info-badge').innerHTML = `<span class="type-badge ${type}">${typeLabels[type]}</span>`;
+    let d = '';
+    if (type === 'place') {
+      d = `<div class="detail-row">等级: <span>${node.level}</span></div><div class="detail-row">海拔: <span>${node.avg_altitude}m</span></div><div class="detail-row">海拔风险: <span>${node.altitude_risk}</span></div><div class="detail-row">住宿: <span>${node.has_accommodation ? '有' : '无'}</span></div><div class="detail-row">加油站: <span>${node.has_fuel ? '有' : '无'}</span></div><div class="detail-row">医疗: <span>${node.has_hospital ? '有' : '无'}</span></div><div class="detail-row">坐标: <span>${node.lat.toFixed(4)}, ${node.lng.toFixed(4)}</span></div>`;
+    } else if (type === 'spot') {
+      d = `<div class="detail-row">分类: <span>${node.category.join(', ')}</span></div><div class="detail-row">海拔: <span>${node.altitude}m</span></div><div class="detail-row">风景评分: <span>${node.scenic_score}/10</span></div><div class="detail-row">游玩时长: <span>${node.visit_hours}h</span></div><div class="detail-row">门票: <span>${node.ticket_price === 0 ? '免费' : node.ticket_price + '元'}</span></div><div class="detail-row">最佳季节: <span>${node.best_season}</span></div><div class="detail-row">难度: <span>${node.access_difficulty}</span></div>`;
+    } else {
+      d = `<div class="detail-row">类型: <span>${node.type}</span></div><div class="detail-row">海拔: <span>${node.altitude}m</span></div><div class="detail-row">路况: <span>${node.road_condition}</span></div><div class="detail-row">禁行月份: <span>${node.season_restriction.length ? node.season_restriction.join(',') + '月' : '无'}</span></div>`;
+    }
+    document.getElementById('info-details').innerHTML = d;
+    infoCard.classList.add('visible');
+  }
+
+  // ---- 筛选 ----
+  let activeTypes = new Set(['place', 'spot', 'waypoint']);
+  let activeGrades = new Set(['高速', '国省道', '县乡道', '小路']);
+  let activeBranch = new Set(['main', 'branch']);
+
+  function applyFilters() {
+    roads.forEach(r => {
+      const e = roadElements[r.id];
+      if (!e) return;
+      const typeOk = activeGrades.has(r.grade);
+      const branchOk = (r.is_branch && activeBranch.has('branch')) || (!r.is_branch && activeBranch.has('main'));
+      e.style.display = (typeOk && branchOk) ? '' : 'none';
+    });
+    layerPlaces.style.display = activeTypes.has('place') ? '' : 'none';
+    layerSpots.style.display = activeTypes.has('spot') ? '' : 'none';
+    layerWaypoints.style.display = activeTypes.has('waypoint') ? '' : 'none';
+    layerLabels.querySelectorAll('[data-type]').forEach(l => {
+      l.style.display = activeTypes.has(l.dataset.type) ? '' : 'none';
+    });
+  }
+
+  document.getElementById('filter-types').addEventListener('click', e => {
+    const c = e.target.closest('.chip'); if (!c) return;
+    c.classList.toggle('active');
+    c.classList.contains('active') ? activeTypes.add(c.dataset.type) : activeTypes.delete(c.dataset.type);
+    applyFilters();
+  });
+  document.getElementById('filter-grades').addEventListener('click', e => {
+    const c = e.target.closest('.chip'); if (!c) return;
+    c.classList.toggle('active');
+    c.classList.contains('active') ? activeGrades.add(c.dataset.grade) : activeGrades.delete(c.dataset.grade);
+    applyFilters();
+  });
+  document.getElementById('filter-branch').addEventListener('click', e => {
+    const c = e.target.closest('.chip'); if (!c) return;
+    c.classList.toggle('active');
+    c.classList.contains('active') ? activeBranch.add(c.dataset.branch) : activeBranch.delete(c.dataset.branch);
+    applyFilters();
+  });
+
+  // ---- 搜索 ----
+  const searchInput = document.getElementById('search-input');
+  const searchResults = document.getElementById('search-results');
+  searchInput.addEventListener('input', () => {
+    const q = searchInput.value.trim().toLowerCase();
+    searchResults.innerHTML = '';
+    if (!q) return;
+    allNodes.filter(n => n.name.toLowerCase().includes(q)).slice(0, 10).forEach(n => {
+      const div = document.createElement('div');
+      div.className = 'search-result-item';
+      const typeLabels = { place: '城镇', spot: '景点', waypoint: '路标' };
+      div.textContent = `${n.name} (${typeLabels[n.type]})`;
+      div.addEventListener('click', () => {
+        const [x, y] = project(n.lng, n.lat);
+        viewBox = { x: x - MAP_W * 0.1, y: y - MAP_H * 0.1, w: MAP_W * 0.2, h: MAP_H * 0.2 };
+        updateViewBox();
+        searchResults.innerHTML = '';
+        searchInput.value = '';
+        showInfoCard(n, n.type);
+      });
+      searchResults.appendChild(div);
+    });
+  });
+
+  // ---- 路线高亮 ----
+  let activeRouteId = null;
+
+  function highlightRoute(route) {
+    clearHighlight();
+    if (!route || !route.nodes || route.nodes.length < 2) return;
+    activeRouteId = route.route_id;
+    // 同步高亮侧边栏对应卡片
+    document.querySelectorAll('.route-card').forEach(c => {
+      if (c.dataset.routeId === route.route_id) c.classList.add('active');
+    });
+    layerRoads.classList.add('dimmed');
+    layerPlaces.classList.add('dimmed');
+    layerSpots.classList.add('dimmed');
+    layerWaypoints.classList.add('dimmed');
+
+    const routeNodeSet = new Set(route.nodes);
+    route.nodes.forEach(nid => {
+      const g = placeElements[nid] || spotElements[nid] || waypointElements[nid];
+      if (g) { g.classList.remove('dimmed'); g.style.filter = 'url(#glow)'; }
+    });
+
+    for (let i = 0; i < route.nodes.length - 1; i++) {
+      const from = nodeMap[route.nodes[i]], to = nodeMap[route.nodes[i + 1]];
+      if (!from || !to) continue;
+      const [x1, y1] = project(from.lng, from.lat);
+      const [x2, y2] = project(to.lng, to.lat);
+      el('line', { x1, y1, x2, y2, stroke: '#6db8d4', 'stroke-width': 5, 'stroke-opacity': 0.25, 'stroke-linecap': 'round' }, layerHighlight);
+      const line = el('line', { x1, y1, x2, y2, stroke: '#6db8d4', 'stroke-width': 2.5, 'stroke-linecap': 'round' }, layerHighlight);
+      const len = Math.hypot(x2 - x1, y2 - y1);
+      line.style.strokeDasharray = len;
+      line.style.strokeDashoffset = len;
+      requestAnimationFrame(() => {
+        line.style.transition = 'stroke-dashoffset 0.8s ease';
+        line.style.strokeDashoffset = '0';
+      });
+
+      // 方向箭头（在中点处）
+      const mx = (x1 + x2) / 2, my = (y1 + y2) / 2;
+      const angle = Math.atan2(y2 - y1, x2 - x1);
+      const aLen = 6, aW = 3.5;
+      const ax = mx - Math.cos(angle) * aLen;
+      const ay = my - Math.sin(angle) * aLen;
+      const lx = mx + Math.cos(angle) * aLen;
+      const ly = my + Math.sin(angle) * aLen;
+      const px1 = mx + Math.cos(angle + Math.PI / 2) * aW;
+      const py1 = my + Math.sin(angle + Math.PI / 2) * aW;
+      const px2 = mx + Math.cos(angle - Math.PI / 2) * aW;
+      const py2 = my + Math.sin(angle - Math.PI / 2) * aW;
+      // 箭头：三角形指向终点方向
+      el('polygon', {
+        points: `${lx},${ly} ${px1},${py1} ${px2},${py2}`,
+        fill: '#6db8d4', opacity: 0.9
+      }, layerHighlight);
+    }
+
+    roads.forEach(r => {
+      const e = roadElements[r.id];
+      if (!e) return;
+      if (routeNodeSet.has(r.from_id) && routeNodeSet.has(r.to_id)) {
+        const i1 = route.nodes.indexOf(r.from_id), i2 = route.nodes.indexOf(r.to_id);
+        if (i1 >= 0 && i2 >= 0 && Math.abs(i1 - i2) === 1) e.classList.remove('dimmed');
+      }
+    });
+  }
+
+  function clearHighlight() {
+    activeRouteId = null;
+    layerHighlight.innerHTML = '';
+    [layerRoads, layerPlaces, layerSpots, layerWaypoints].forEach(l => l.classList.remove('dimmed'));
+    Object.values(placeElements).forEach(g => { g.classList.remove('dimmed'); g.style.filter = ''; });
+    Object.values(spotElements).forEach(g => { g.classList.remove('dimmed'); g.style.filter = ''; });
+    Object.values(waypointElements).forEach(g => { g.classList.remove('dimmed'); g.style.filter = ''; });
+    document.querySelectorAll('.route-card').forEach(c => c.classList.remove('active'));
+  }
+
+  // ---- 路线列表 ----
+  const presetRoutes = [
+    { route_id: 'p1', name: '川西小环线 (3天)', nodes: ['place_chengdu','place_yaan','place_luding','place_kangding','waypoint_zheduoshan','place_xinduqiao','place_danba','place_chengdu'], info: '3天 | 约600km', desc: '成都→雅安→泸定→康定→折多山→新都桥→丹巴→成都' },
+    { route_id: 'p2', name: 'G318 经典线', nodes: ['place_chengdu','place_yaan','place_luding','place_kangding','waypoint_zheduoshan','place_xinduqiao','place_litang','place_daofu','place_luhuo','place_ganzi','place_seda'], info: '5天 | 约800km', desc: '成都→雅安→泸定→康定→折多山→新都桥→理塘→道孚→炉霍→甘孜→色达' },
+    { route_id: 'p3', name: '贡嘎环线', nodes: ['place_chengdu','place_yaan','place_luding','place_kangding','place_xinduqiao','place_litang','place_yajiang','place_kangding','place_luding','place_chengdu'], info: '4天 | 约700km', desc: '成都→雅安→泸定→康定→新都桥→理塘→雅江→康定→泸定→成都' },
+    { route_id: 'p4', name: '色达朝圣线', nodes: ['place_chengdu','place_danba','place_jinchuan','place_xiaojin','place_seda','place_ganzi','place_luhuo','place_daofu','place_xinduqiao','place_kangding','place_luding','place_yaan','place_chengdu'], info: '5天 | 约900km', desc: '成都→丹巴→金川→小金→色达→甘孜→炉霍→道孚→新都桥→康定→泸定→雅安→成都' },
+    { route_id: 'p5', name: '海螺沟冰川线', nodes: ['place_chengdu','place_yaan','place_luding','place_moxizhen','place_kangding','place_chengdu'], info: '2天 | 约400km', desc: '成都→雅安→泸定→磨西镇(海螺沟)→康定→成都' },
+  ];
+
+  const allRoutes = presetRoutes;
+
+  const routeList = document.getElementById('route-list');
+  routeList.innerHTML = '';
+  allRoutes.forEach(route => {
+    const card = document.createElement('div');
+    card.className = 'route-card';
+    card.dataset.routeId = route.route_id;
+    card.innerHTML = `<div class="route-name">${route.name}</div><div class="route-info">${route.info}</div><div class="route-nodes">${route.desc || route.nodes.map(id => nodeMap[id]?.name || id).join(' → ')}</div>`;
+    card.addEventListener('click', () => {
+      if (activeRouteId === route.route_id) { clearHighlight(); } else { highlightRoute(route); }
+    });
+    routeList.appendChild(card);
+  });
+
+  // ---- 从 chat 页面跳转过来的路线 ----
+  loadPendingRoutes();
+
+  function loadPendingRoutes() {
+    const pendingRouteJson = localStorage.getItem('pending_route');
+    console.log('[map] 检查 pending_route:', pendingRouteJson ? `有数据 (${pendingRouteJson.length}字节)` : '无数据');
+    if (!pendingRouteJson) return;
+
+    // 先解析，再删除（避免删除后解析失败丢失数据）
+    let routes;
+    try {
+      const pendingRoutes = JSON.parse(pendingRouteJson);
+      routes = Array.isArray(pendingRoutes) ? pendingRoutes : [pendingRoutes];
+    } catch (e) {
+      console.error('[map] pending_route JSON解析失败:', e);
+      return;
+    }
+    // 解析成功后才删除
+    localStorage.removeItem('pending_route');
+
+    console.log('[map] 解析到', routes.length, '条AI路线, nodeMap节点数:', Object.keys(nodeMap).length);
+    let addedCount = 0;
+
+    routes.forEach((route, idx) => {
+      console.log(`[map] 路线 ${idx}: id=${route.route_id}, nodes数量=${route.nodes?.length}, nodes=`, route.nodes?.slice(0, 5));
+
+      if (!route.nodes || route.nodes.length < 2) {
+        console.warn(`[map] 路线 ${idx} 节点不足(${route.nodes?.length || 0})，跳过`);
+        return;
+      }
+
+      // 验证 node ID 是否存在于 nodeMap
+      const validNodes = route.nodes.filter(nid => nodeMap[nid]);
+      const missingNodes = route.nodes.filter(nid => !nodeMap[nid]);
+      if (missingNodes.length) {
+        console.warn(`[map] 路线 ${idx} 缺失节点(${missingNodes.length}个):`, missingNodes.slice(0, 5));
+      }
+      console.log(`[map] 路线 ${idx} 有效节点: ${validNodes.length}/${route.nodes.length}`);
+
+      if (validNodes.length < 2) {
+        // 如果 nodeMap 为空（API加载失败）或节点全部不匹配，仍然显示路线卡片
+        if (Object.keys(nodeMap).length === 0 || missingNodes.length === route.nodes.length) {
+          console.log('[map] 使用原始节点ID显示路线（nodeMap为空或全部不匹配）');
+          const descFallback = route.nodes.map(id => nodeMap[id]?.name || id);
+          addRouteCard(route, route.nodes, descFallback, idx);
+          addedCount++;
+        } else {
+          console.warn(`[map] 路线 ${idx} 有效节点不足，跳过`);
+        }
+        return;
+      }
+
+      const displayRoute = { ...route, nodes: validNodes };
+      const desc = validNodes.map(id => nodeMap[id]?.name || id).join(' → ');
+      addRouteCard(displayRoute, validNodes, desc, idx);
+      addedCount++;
+    });
+
+    if (addedCount === 0) {
+      console.warn('[map] 所有AI路线均无效，未添加到列表');
+      // 在路线列表顶部显示提示
+      const hint = document.createElement('div');
+      hint.style.cssText = 'padding:12px;text-align:center;color:#e6a23c;font-size:12px;background:rgba(230,162,60,0.08);border-radius:8px;margin-bottom:10px';
+      hint.textContent = '收到AI路线数据，但节点ID无法匹配地图数据';
+      routeList.insertBefore(hint, routeList.firstChild);
+    }
+  }
+
+  function addRouteCard(route, validNodes, desc, idx) {
+    const name = route.route_id || `AI推荐路线 ${idx + 1}`;
+    const info = [
+      route.total_days ? `${route.total_days}天` : '',
+      route.total_km ? `约${Math.round(route.total_km)}km` : '',
+      route.total_hours ? `${route.total_hours.toFixed(1)}h` : '',
+    ].filter(Boolean).join(' | ') || 'AI规划路线';
+    const descText = Array.isArray(desc) ? desc.join(' → ') : desc;
+    const card = document.createElement('div');
+    card.className = 'route-card';
+    card.dataset.routeId = route.route_id;
+    card.innerHTML = `<div class="route-name"><span style="color:#67c23a;font-size:11px;margin-right:4px">AI</span>${name}</div><div class="route-info">${info}</div><div class="route-nodes">${descText}</div>`;
+    card.addEventListener('click', () => {
+      if (typeof highlightRoute === 'function') {
+        if (activeRouteId === route.route_id) { clearHighlight(); } else { highlightRoute(route); }
+      }
+    });
+    routeList.insertBefore(card, routeList.firstChild);
+    // 自动高亮第一条
+    if (idx === 0) {
+      console.log('[map] 自动高亮路线:', name);
+      if (typeof highlightRoute === 'function') {
+        highlightRoute(route);
+      }
+    }
+  }
+
+  // ---- 快捷键 ----
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { clearHighlight(); infoCard.classList.remove('visible'); }
+  });
+})();
+</script>
+</body>
+</html>

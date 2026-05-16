@@ -1,0 +1,156 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <title>Histo Atlas</title>
+    <link rel="icon" type="image/png" href="img/icon.png" />
+  </head>
+  <body>
+
+    <link rel="stylesheet" href="node_modules/leaflet/dist/leaflet.css"/>
+    <!-- <link href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/css/toastr.min.css" rel="stylesheet" />-->
+    <!-- <script src="http://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/js/toastr.min.js"></script>-->
+
+    <script type="text/javascript" src="node_modules/leaflet/dist/leaflet.js"></script> 
+
+    <script type="text/javascript" src="node_modules/@turf/turf/turf.min.js"></script>
+
+    <script type="text/javascript" src="node_modules/leaflet-polylinedecorator/dist/leaflet.polylineDecorator.js"></script>
+
+    <script type="text/javascript" src="node_modules/jquery/dist/jquery.min.js"></script>
+
+    <link href="libs/fontawesome-free-6.2.0-web/css/fontawesome.css" rel="stylesheet">
+    <link href="libs/fontawesome-free-6.2.0-web/css/brands.css" rel="stylesheet">
+    <link href="libs/fontawesome-free-6.2.0-web/css/solid.css" rel="stylesheet">
+
+    <link href="node_modules/toastr/build/toastr.min.css" rel="stylesheet" />
+    <script src="node_modules/toastr/build/toastr.min.js"></script>
+
+    <link rel="stylesheet" href="libs/jquery-ui/jquery-ui.min.css">
+    <script src="libs/jquery-ui/jquery-ui.min.js"></script>
+
+    <link rel="stylesheet" href="histoAtlas.css?v=10" />
+    <link rel="stylesheet" href="timeSlider.css?v=10" />
+
+    <link rel="stylesheet" href="libs/fullscreen/Control.FullScreen.css" />
+    <script src="libs/fullscreen/Control.FullScreen.js"></script>
+    
+    
+    <div id="loading"></div>
+    <!--  -->
+    <div id="map"></div>
+
+    <!-- <div id="images"></div>-->
+
+    <div id="dialog-modify-popUp" title="Contenu de la PopUp"><textarea id="textAreaModifyPopUp" name="textAreaModifyPopUp"></textarea></div>
+
+    <div id="dialog-marker"></div>
+
+    <div id="dialog-import-geojson"></div>
+
+    <div id="dialog-time-area"></div>
+
+    <div id="dialog-properties"></div>
+    <div id="dialog-properties-layer"></div>
+
+    <div id="dialog-description"></div>
+
+    
+    <script type="text/javascript" src="libs/colorIcon/L.colorIcon.js"></script>
+
+    <script type="text/javascript" src="config/config.js?v=10"></script>
+    <script type="text/javascript" src="histoAtlas.js?v=10.1"></script>
+    <script type="text/javascript" src="config/params.js?v=10"></script>
+
+    <script type="text/javascript" src="dictionary/dictionary.js?v=10"></script>
+
+    <script type="text/javascript" src="controls/actionsControl.js?v=10"></script>
+    <script type="text/javascript" src="controls/backgroundControl.js?v=10"></script>
+    <script type="text/javascript" src="controls/layersControl.js?v=10"></script>
+    <script type="text/javascript" src="controls/settingsControl.js?v=10"></script>
+    <script type="text/javascript" src="controls/timeControl.js?v=10"></script>
+    <script type="text/javascript" src="controls/paintZoneDiv.js?v=10"></script>
+    <script type="text/javascript" src="controls/parentLayerDiv.js?v=10"></script>
+    <script type="text/javascript" src="controls/backMenuControl.js?v=10"></script>
+    <script type="text/javascript" src="controls/dateConverter.js?v=10"></script>
+    <script type="text/javascript" src="controls/markersControl.js?v=10"></script>
+    <script type="text/javascript" src="controls/propertiesControl.js?v=10"></script>
+    <script type="text/javascript" src="controls/saveFrameControl.js?v=10"></script>
+    
+    <script type="text/javascript" src="map/parentLayer.js?v=10"></script>
+    <script type="text/javascript" src="map/paintZone.js?v=10"></script>
+    <script type="text/javascript" src="map/paintParams.js?v=10"></script>
+    <script type="text/javascript" src="map/loadSaveManager.js?v=10"></script>
+    <script type="text/javascript" src="map/layersManager.js?v=10"></script>
+    <script type="text/javascript" src="map/cursorManager.js?v=10"></script>
+    <script type="text/javascript" src="map/label.js?v=10"></script>
+    <script type="text/javascript" src="map/marker.js?v=10"></script>
+    <script type="text/javascript" src="map/copyManager.js?v=10"></script>
+    <script type="text/javascript" src="map/geojsonManager.js?v=10"></script>
+    <script type="text/javascript" src="map/labelDate.js?v=10"></script>
+
+    <script type="text/javascript" src="buttons/actionButton.js?v=10"></script>
+    <script type="text/javascript" src="buttons/actionButtonSlider.js?v=10"></script>
+    <script type="text/javascript" src="buttons/actionButtonSimple.js?v=10"></script>
+    <script type="text/javascript" src="buttons/actionButtonColor.js?v=10"></script>
+    <script type="text/javascript" src="buttons/actionButtonFile.js?v=10"></script>
+    <script type="text/javascript" src="buttons/actionButtonSave.js?v=10"></script>
+    <script type="text/javascript" src="buttons/actionButtonConnexionState.js?v=10"></script>
+    <script type="text/javascript" src="buttons/actionButtonSliderWithButton.js?v=10"></script>
+    <script type="text/javascript" src="buttons/actionButtonBorderUI.js?v=10"></script>
+
+    <script type="text/javascript" src="actions/action.js?v=10.1"></script>
+    <script type="text/javascript" src="actions/actionPaint.js?v=10.1"></script>
+    <script type="text/javascript" src="actions/actionsList.js?v=10.1"></script>
+    <script type="text/javascript" src="actions/actionDeleteZone.js?v=10.1"></script>
+    <script type="text/javascript" src="actions/actionAddZone.js?v=10.1"></script>
+    <script type="text/javascript" src="actions/actionDeleteLayer.js?v=10.1"></script>
+    <script type="text/javascript" src="actions/actionAddLayer.js?v=10.1"></script>
+    <script type="text/javascript" src="actions/actionChangeDateZone.js?v=10.1"></script>
+    <script type="text/javascript" src="actions/actionRenameLayer.js?v=10.1"></script>
+    <script type="text/javascript" src="actions/actionPopUpContent.js?v=10.1"></script>
+    <script type="text/javascript" src="actions/actionMoveLabel.js?v=10.1"></script>
+    <script type="text/javascript" src="actions/actionMaker.js?v=10.1"></script>
+    <script type="text/javascript" src="actions/actionLoadJson.js?v=10.1"></script>
+    <script type="text/javascript" src="actions/actionCopy.js?v=10.1"></script>
+    <script type="text/javascript" src="actions/actionPaste.js?v=10.1"></script>
+    <script type="text/javascript" src="actions/actionAutoBorder.js?v=10.1"></script>
+    <script type="text/javascript" src="actions/actionLoadGeojson.js?v=10.1"></script>
+
+    <script type="text/javascript" src="utils/utils.js?v=10"></script>
+    <script type="text/javascript" src="utils/keyboardEventsManager.js?v=10"></script>
+
+    <script type="text/javascript" src="properties/propertiesForm.js?v=10"></script>
+    <script type="text/javascript" src="properties/propertiesFormLine.js?v=10"></script>
+    <script type="text/javascript" src="properties/property.js?v=10"></script>
+    <script type="text/javascript" src="properties/propertiesLayerForm.js?v=10"></script>
+    <script type="text/javascript" src="properties/propertyLayerFormLine.js?v=10"></script>
+    <script type="text/javascript" src="properties/propertyLayer.js?v=10"></script>
+
+    <script type="text/javascript" src="shared/descriptionManager.js?v=10.1"></script>
+
+	<script>
+        // If HTTPS -> reload to http
+        if(window.location.protocol == "https:")
+        {
+            location.href = "http://" + window.location.host + window.location.pathname + window.location.search
+        }
+
+        let lang = "en";
+        if(Config.getCookie("lang"))
+        {
+          lang = Config.getCookie("lang");
+        }
+        let params = Config.getUrlParams();
+        if(params["lang"])
+        {
+          lang = params["lang"];
+        }
+
+        Dictionary.load(lang, "", function()
+        {
+          let main = new Main();
+    	    setTimeout(main.init(), 1000);
+        });
+    </script>
+  </body>
+</html>

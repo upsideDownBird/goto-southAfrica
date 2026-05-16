@@ -1,0 +1,2822 @@
+{
+  "约翰内斯堡": {
+    "id": "place_johannesburg",
+    "type": "Place"
+  },
+  "约堡": {
+    "id": "place_johannesburg",
+    "type": "Place"
+  },
+  "Joburg": {
+    "id": "place_johannesburg",
+    "type": "Place"
+  },
+  "Johannesburg": {
+    "id": "place_johannesburg",
+    "type": "Place"
+  },
+  "JNB": {
+    "id": "place_johannesburg",
+    "type": "Place"
+  },
+  "内尔斯普雷特": {
+    "id": "place_nelspruit",
+    "type": "Place"
+  },
+  "Nelspruit": {
+    "id": "place_nelspruit",
+    "type": "Place"
+  },
+  "Mbombela": {
+    "id": "place_nelspruit",
+    "type": "Place"
+  },
+  "黑泽维尤": {
+    "id": "place_hazyview",
+    "type": "Place"
+  },
+  "HazyView": {
+    "id": "place_hazyview",
+    "type": "Place"
+  },
+  "Hazy View": {
+    "id": "place_hazyview",
+    "type": "Place"
+  },
+  "帕拉博鲁瓦": {
+    "id": "place_phalaborwa",
+    "type": "Place"
+  },
+  "Phalaborwa": {
+    "id": "place_phalaborwa",
+    "type": "Place"
+  },
+  "伊丽莎白港": {
+    "id": "place_port_elizabeth",
+    "type": "Place"
+  },
+  "伊港": {
+    "id": "place_port_elizabeth",
+    "type": "Place"
+  },
+  "Port Elizabeth": {
+    "id": "place_port_elizabeth",
+    "type": "Place"
+  },
+  "Gqeberha": {
+    "id": "place_port_elizabeth",
+    "type": "Place"
+  },
+  "PE": {
+    "id": "place_port_elizabeth",
+    "type": "Place"
+  },
+  "杰弗里斯湾": {
+    "id": "place_jeffreys_bay",
+    "type": "Place"
+  },
+  "Jeffrey's Bay": {
+    "id": "place_jeffreys_bay",
+    "type": "Place"
+  },
+  "J-Bay": {
+    "id": "place_jeffreys_bay",
+    "type": "Place"
+  },
+  "莫塞尔湾": {
+    "id": "place_mossel_bay",
+    "type": "Place"
+  },
+  "Mossel Bay": {
+    "id": "place_mossel_bay",
+    "type": "Place"
+  },
+  "荒野镇": {
+    "id": "place_wilderness",
+    "type": "Place"
+  },
+  "Wilderness": {
+    "id": "place_wilderness",
+    "type": "Place"
+  },
+  "克尼斯纳": {
+    "id": "place_knysna",
+    "type": "Place"
+  },
+  "Knysna": {
+    "id": "place_knysna",
+    "type": "Place"
+  },
+  "普利登堡湾": {
+    "id": "place_plettenberg_bay",
+    "type": "Place"
+  },
+  "Plettenberg Bay": {
+    "id": "place_plettenberg_bay",
+    "type": "Place"
+  },
+  "Plett": {
+    "id": "place_plettenberg_bay",
+    "type": "Place"
+  },
+  "齐齐卡马": {
+    "id": "place_storms_river",
+    "type": "Place"
+  },
+  "Tsitsikamma": {
+    "id": "place_storms_river",
+    "type": "Place"
+  },
+  "Storms River": {
+    "id": "place_storms_river",
+    "type": "Place"
+  },
+  "风暴河": {
+    "id": "place_storms_river",
+    "type": "Place"
+  },
+  "奥茨胡恩": {
+    "id": "place_outdshoorn",
+    "type": "Place"
+  },
+  "Oudtshoorn": {
+    "id": "place_outdshoorn",
+    "type": "Place"
+  },
+  "赫曼努斯": {
+    "id": "place_hermanus",
+    "type": "Place"
+  },
+  "Hermanus": {
+    "id": "place_hermanus",
+    "type": "Place"
+  },
+  "开普敦": {
+    "id": "place_capetown",
+    "type": "Place"
+  },
+  "Cape Town": {
+    "id": "place_capetown",
+    "type": "Place"
+  },
+  "CPT": {
+    "id": "place_capetown",
+    "type": "Place"
+  },
+  "斯泰伦博斯": {
+    "id": "place_stellenbosch",
+    "type": "Place"
+  },
+  "Stellenbosch": {
+    "id": "place_stellenbosch",
+    "type": "Place"
+  },
+  "法国小镇": {
+    "id": "place_franschhoek",
+    "type": "Place"
+  },
+  "Franschhoek": {
+    "id": "place_franschhoek",
+    "type": "Place"
+  },
+  "科尔斯伯格": {
+    "id": "place_colesberg",
+    "type": "Place"
+  },
+  "Colesberg": {
+    "id": "place_colesberg",
+    "type": "Place"
+  },
+  "博福特西": {
+    "id": "place_beaufort_west",
+    "type": "Place"
+  },
+  "Beaufort West": {
+    "id": "place_beaufort_west",
+    "type": "Place"
+  },
+  "克鲁格国家公园": {
+    "id": "spot_kruger_national_park",
+    "type": "Spot"
+  },
+  "克鲁格": {
+    "id": "spot_kruger_national_park",
+    "type": "Spot"
+  },
+  "Kruger": {
+    "id": "spot_kruger_national_park",
+    "type": "Spot"
+  },
+  "Kruger National Park": {
+    "id": "spot_kruger_national_park",
+    "type": "Spot"
+  },
+  "Kruger Park": {
+    "id": "spot_kruger_national_park",
+    "type": "Spot"
+  },
+  "桌山": {
+    "id": "spot_table_mountain",
+    "type": "Spot"
+  },
+  "Table Mountain": {
+    "id": "spot_table_mountain",
+    "type": "Spot"
+  },
+  "好望角": {
+    "id": "spot_cape_of_good_hope",
+    "type": "Spot"
+  },
+  "Cape of Good Hope": {
+    "id": "spot_cape_of_good_hope",
+    "type": "Spot"
+  },
+  "企鹅滩": {
+    "id": "spot_boulders_beach",
+    "type": "Spot"
+  },
+  "Boulders Beach": {
+    "id": "spot_boulders_beach",
+    "type": "Spot"
+  },
+  "博尔德斯海滩": {
+    "id": "spot_boulders_beach",
+    "type": "Spot"
+  },
+  "查普曼峰": {
+    "id": "spot_chapmans_peak",
+    "type": "Spot"
+  },
+  "Chapman's Peak": {
+    "id": "spot_chapmans_peak",
+    "type": "Spot"
+  },
+  "查普曼峰公路": {
+    "id": "waypoint_chapmans_peak_drive",
+    "type": "Waypoint"
+  },
+  "狮头山": {
+    "id": "spot_lions_head",
+    "type": "Spot"
+  },
+  "Lion's Head": {
+    "id": "spot_lions_head",
+    "type": "Spot"
+  },
+  "信号山": {
+    "id": "spot_signal_hill",
+    "type": "Spot"
+  },
+  "Signal Hill": {
+    "id": "spot_signal_hill",
+    "type": "Spot"
+  },
+  "V&A海滨": {
+    "id": "spot_v_and_a_waterfront",
+    "type": "Spot"
+  },
+  "V&A Waterfront": {
+    "id": "spot_v_and_a_waterfront",
+    "type": "Spot"
+  },
+  "Waterfront": {
+    "id": "spot_v_and_a_waterfront",
+    "type": "Spot"
+  },
+  "坎普斯湾": {
+    "id": "spot_camps_bay",
+    "type": "Spot"
+  },
+  "Camps Bay": {
+    "id": "spot_camps_bay",
+    "type": "Spot"
+  },
+  "罗本岛": {
+    "id": "spot_robben_island",
+    "type": "Spot"
+  },
+  "Robben Island": {
+    "id": "spot_robben_island",
+    "type": "Spot"
+  },
+  "花园大道": {
+    "id": "spot_garden_route",
+    "type": "Spot"
+  },
+  "Garden Route": {
+    "id": "spot_garden_route",
+    "type": "Spot"
+  },
+  "St. Blaize步道": {
+    "id": "spot_st_blaize_trail",
+    "type": "Spot"
+  },
+  "St. Blaize Trail": {
+    "id": "spot_st_blaize_trail",
+    "type": "Spot"
+  },
+  "克尼斯纳岬角": {
+    "id": "spot_knysna_heads",
+    "type": "Spot"
+  },
+  "Knysna Heads": {
+    "id": "spot_knysna_heads",
+    "type": "Spot"
+  },
+  "Knysna 岬角": {
+    "id": "spot_knysna_heads",
+    "type": "Spot"
+  },
+  "Robberg": {
+    "id": "spot_robberg_nature_reserve",
+    "type": "Spot"
+  },
+  "Robberg Nature Reserve": {
+    "id": "spot_robberg_nature_reserve",
+    "type": "Spot"
+  },
+  "Robberg 自然保护区": {
+    "id": "spot_robberg_nature_reserve",
+    "type": "Spot"
+  },
+  "风暴河悬索桥": {
+    "id": "spot_storms_river_bridge",
+    "type": "Spot"
+  },
+  "Storms River Mouth": {
+    "id": "spot_storms_river_bridge",
+    "type": "Spot"
+  },
+  "Storms River Bridge": {
+    "id": "waypoint_storms_river_bridge",
+    "type": "Waypoint"
+  },
+  "甘果洞": {
+    "id": "spot_cango_caves",
+    "type": "Spot"
+  },
+  "Cango Caves": {
+    "id": "spot_cango_caves",
+    "type": "Spot"
+  },
+  "赫曼努斯观鲸": {
+    "id": "spot_hermanus_whale",
+    "type": "Spot"
+  },
+  "Hermanus Whale Watching": {
+    "id": "spot_hermanus_whale",
+    "type": "Spot"
+  },
+  "斯泰伦博斯酒庄": {
+    "id": "spot_stellenbosch_wine",
+    "type": "Spot"
+  },
+  "Stellenbosch Wine": {
+    "id": "spot_stellenbosch_wine",
+    "type": "Spot"
+  },
+  "法国小镇酒庄": {
+    "id": "spot_franschhoek_wine",
+    "type": "Spot"
+  },
+  "Franschhoek Wine": {
+    "id": "spot_franschhoek_wine",
+    "type": "Spot"
+  },
+  "R62": {
+    "id": "spot_r62_scenic",
+    "type": "Spot"
+  },
+  "R62风景公路": {
+    "id": "spot_r62_scenic",
+    "type": "Spot"
+  },
+  "Route 62": {
+    "id": "spot_r62_scenic",
+    "type": "Spot"
+  },
+  "Skukuza": {
+    "id": "waypoint_skukuza_camp",
+    "type": "Waypoint"
+  },
+  "Skukuza营地": {
+    "id": "accom_skukuza",
+    "type": "Accommodation"
+  },
+  "Lower Sabie": {
+    "id": "waypoint_lower_sabie_camp",
+    "type": "Waypoint"
+  },
+  "Lower Sabie营地": {
+    "id": "accom_lower_sabie",
+    "type": "Accommodation"
+  },
+  "Letaba": {
+    "id": "waypoint_letaba_camp",
+    "type": "Waypoint"
+  },
+  "Letaba营地": {
+    "id": "accom_letaba",
+    "type": "Accommodation"
+  },
+  "Satara": {
+    "id": "waypoint_satara_camp",
+    "type": "Waypoint"
+  },
+  "Satara营地": {
+    "id": "spot_satara_camp",
+    "type": "Spot"
+  },
+  "Kapama": {
+    "id": "accom_kapama",
+    "type": "Accommodation"
+  },
+  "Kapama保护区": {
+    "id": "accom_kapama",
+    "type": "Accommodation"
+  },
+  "Radisson": {
+    "id": "accom_radisson_kruger",
+    "type": "Accommodation"
+  },
+  "Radisson酒店": {
+    "id": "accom_radisson_kruger",
+    "type": "Accommodation"
+  },
+  "Paul Kruger Gate": {
+    "id": "waypoint_paul_kruger_gate",
+    "type": "Waypoint"
+  },
+  "保罗克鲁格大门": {
+    "id": "waypoint_paul_kruger_gate",
+    "type": "Waypoint"
+  },
+  "Bloukrans Bridge": {
+    "id": "waypoint_bloukrans_bridge",
+    "type": "Waypoint"
+  },
+  "布劳克朗斯大桥": {
+    "id": "waypoint_bloukrans_bridge",
+    "type": "Waypoint"
+  },
+  "Outeniqua Pass": {
+    "id": "waypoint_outeniqua_pass",
+    "type": "Waypoint"
+  },
+  "奥特尼夸山口": {
+    "id": "waypoint_outeniqua_pass",
+    "type": "Waypoint"
+  },
+  "Chapman's Peak Drive": {
+    "id": "waypoint_chapmans_peak_drive",
+    "type": "Waypoint"
+  },
+  "Half-Collared Kingfisher": {
+    "id": "spot_half_collared_kingfisher",
+    "type": "Spot"
+  },
+  "Half-Collared Kingfisher步道": {
+    "id": "spot_half_collared_kingfisher",
+    "type": "Spot"
+  },
+  "萨比河": {
+    "id": "spot_sabie_river",
+    "type": "Spot"
+  },
+  "Sabie River": {
+    "id": "spot_sabie_river",
+    "type": "Spot"
+  },
+  "Panic湖": {
+    "id": "spot_lake_panic",
+    "type": "Spot"
+  },
+  "Lake Panic": {
+    "id": "spot_lake_panic",
+    "type": "Spot"
+  },
+  "奥利凡茨河": {
+    "id": "spot_olifants_river",
+    "type": "Spot"
+  },
+  "Olifants River": {
+    "id": "spot_olifants_river",
+    "type": "Spot"
+  },
+  "大象博物馆": {
+    "id": "spot_elephant_museum",
+    "type": "Spot"
+  },
+  "Elephant Museum": {
+    "id": "spot_elephant_museum",
+    "type": "Spot"
+  },
+  "布劳贝格海滩": {
+    "id": "spot_bloubergstrand",
+    "type": "Spot"
+  },
+  "Bloubergstrand": {
+    "id": "spot_bloubergstrand",
+    "type": "Spot"
+  },
+  "胡胡克山口": {
+    "id": "waypoint_houwhoek_pass",
+    "type": "Waypoint"
+  },
+  "Houwhoek Pass": {
+    "id": "waypoint_houwhoek_pass",
+    "type": "Waypoint"
+  },
+  "赫克斯河山口": {
+    "id": "waypoint_hex_river_pass",
+    "type": "Waypoint"
+  },
+  "Hex River Pass": {
+    "id": "spot_hex_river_pass",
+    "type": "Spot"
+  },
+  "克尼斯纳泻湖": {
+    "id": "spot_knysna_lagoon",
+    "type": "Spot"
+  },
+  "Knysna Lagoon": {
+    "id": "spot_knysna_lagoon",
+    "type": "Spot"
+  },
+  "Ivanhoe": {
+    "id": "spot_ivanhoe_seafood",
+    "type": "Spot"
+  },
+  "Ivanhoe海鲜": {
+    "id": "spot_ivanhoe_seafood",
+    "type": "Spot"
+  },
+  "努姆比大门": {
+    "id": "waypoint_numbi_gate",
+    "type": "Waypoint"
+  },
+  "Numbi Gate": {
+    "id": "waypoint_numbi_gate",
+    "type": "Waypoint"
+  },
+  "奥尔彭大门": {
+    "id": "waypoint_orpen_gate",
+    "type": "Waypoint"
+  },
+  "Orpen Gate": {
+    "id": "spot_orpen_gate",
+    "type": "Spot"
+  },
+  "帕拉博鲁瓦大门": {
+    "id": "waypoint_phalaborwa_gate",
+    "type": "Waypoint"
+  },
+  "Phalaborwa Gate": {
+    "id": "waypoint_phalaborwa_gate",
+    "type": "Waypoint"
+  },
+  "Panic湖观鸟台": {
+    "id": "spot_lake_panic_birdhide",
+    "type": "Spot"
+  },
+  "Lake Panic Bird Hide": {
+    "id": "spot_lake_panic_birdhide",
+    "type": "Spot"
+  },
+  "观鸟台": {
+    "id": "spot_lake_panic_birdhide",
+    "type": "Spot"
+  },
+  "日落水坝": {
+    "id": "spot_sunset_dam",
+    "type": "Spot"
+  },
+  "Sunset Dam": {
+    "id": "spot_sunset_dam",
+    "type": "Spot"
+  },
+  "Transport水坝": {
+    "id": "spot_transport_dam",
+    "type": "Spot"
+  },
+  "Transport Dam": {
+    "id": "spot_transport_dam",
+    "type": "Spot"
+  },
+  "Mathekenyane观景台": {
+    "id": "spot_mathekenyane_viewpoint",
+    "type": "Spot"
+  },
+  "Mathekenyane Viewpoint": {
+    "id": "spot_mathekenyane_viewpoint",
+    "type": "Spot"
+  },
+  "Tshokwane": {
+    "id": "spot_tshokwane_picnic",
+    "type": "Spot"
+  },
+  "Tshokwane野餐点": {
+    "id": "spot_tshokwane_picnic",
+    "type": "Spot"
+  },
+  "Tshokwane Picnic Site": {
+    "id": "spot_tshokwane_picnic",
+    "type": "Spot"
+  },
+  "Nkumbe观景台": {
+    "id": "spot_nkumbe_viewpoint",
+    "type": "Spot"
+  },
+  "Nkumbe Viewpoint": {
+    "id": "spot_nkumbe_viewpoint",
+    "type": "Spot"
+  },
+  "Satara Rest Camp": {
+    "id": "spot_satara_camp",
+    "type": "Spot"
+  },
+  "Nsemani水坝": {
+    "id": "spot_nsemani_dam",
+    "type": "Spot"
+  },
+  "Nsemani Dam": {
+    "id": "spot_nsemani_dam",
+    "type": "Spot"
+  },
+  "H7公路": {
+    "id": "spot_h7_road",
+    "type": "Spot"
+  },
+  "H7 Road": {
+    "id": "spot_h7_road",
+    "type": "Spot"
+  },
+  "Orpen大门": {
+    "id": "spot_orpen_gate",
+    "type": "Spot"
+  },
+  "布莱德河峡谷": {
+    "id": "spot_blyde_river_canyon",
+    "type": "Spot"
+  },
+  "Blyde River Canyon": {
+    "id": "spot_blyde_river_canyon",
+    "type": "Spot"
+  },
+  "布莱德河": {
+    "id": "spot_blyde_river_canyon",
+    "type": "Spot"
+  },
+  "Blyde Canyon": {
+    "id": "spot_blyde_river_canyon",
+    "type": "Spot"
+  },
+  "上帝之窗": {
+    "id": "waypoint_gods_window",
+    "type": "Waypoint"
+  },
+  "God's Window": {
+    "id": "waypoint_gods_window",
+    "type": "Waypoint"
+  },
+  "Gods Window": {
+    "id": "spot_gods_window",
+    "type": "Spot"
+  },
+  "伯克幸运壶穴": {
+    "id": "waypoint_bourkes_luck_potholes",
+    "type": "Waypoint"
+  },
+  "Bourke's Luck Potholes": {
+    "id": "waypoint_bourkes_luck_potholes",
+    "type": "Waypoint"
+  },
+  "Bourkes Luck Potholes": {
+    "id": "spot_bourkes_luck_potholes",
+    "type": "Spot"
+  },
+  "壶穴": {
+    "id": "spot_bourkes_luck_potholes",
+    "type": "Spot"
+  },
+  "三圆顶山": {
+    "id": "spot_three_rondavels",
+    "type": "Spot"
+  },
+  "Three Rondavels": {
+    "id": "waypoint_three_rondavels",
+    "type": "Waypoint"
+  },
+  "三姐妹": {
+    "id": "spot_three_rondavels",
+    "type": "Spot"
+  },
+  "尖塔岩": {
+    "id": "waypoint_pinnacle_rock",
+    "type": "Waypoint"
+  },
+  "The Pinnacle": {
+    "id": "spot_pinnacle_rock",
+    "type": "Spot"
+  },
+  "Pinnacle Rock": {
+    "id": "waypoint_pinnacle_rock",
+    "type": "Waypoint"
+  },
+  "里斯本瀑布": {
+    "id": "waypoint_lisbon_falls",
+    "type": "Waypoint"
+  },
+  "Lisbon Falls": {
+    "id": "waypoint_lisbon_falls",
+    "type": "Waypoint"
+  },
+  "柏林瀑布": {
+    "id": "waypoint_berlin_falls",
+    "type": "Waypoint"
+  },
+  "Berlin Falls": {
+    "id": "waypoint_berlin_falls",
+    "type": "Waypoint"
+  },
+  "胡德斯普雷特濒危物种中心": {
+    "id": "spot_hoedspruit_endangered",
+    "type": "Spot"
+  },
+  "Hoedspruit Endangered Species Centre": {
+    "id": "spot_hoedspruit_endangered",
+    "type": "Spot"
+  },
+  "濒危物种中心": {
+    "id": "spot_hoedspruit_endangered",
+    "type": "Spot"
+  },
+  "Moholoholo": {
+    "id": "spot_moholoholo_rehab",
+    "type": "Spot"
+  },
+  "Moholoholo康复中心": {
+    "id": "spot_moholoholo_rehab",
+    "type": "Spot"
+  },
+  "Moholoholo Wildlife Rehabilitation Centre": {
+    "id": "spot_moholoholo_rehab",
+    "type": "Spot"
+  },
+  "N'waswitshaka水坑": {
+    "id": "spot_nwaswitshaka_waterhole",
+    "type": "Spot"
+  },
+  "N'waswitshaka Waterhole": {
+    "id": "spot_nwaswitshaka_waterhole",
+    "type": "Spot"
+  },
+  "Panorama Route": {
+    "id": "spot_gods_window",
+    "type": "Spot"
+  },
+  "全景路线": {
+    "id": "spot_gods_window",
+    "type": "Spot"
+  },
+  "Panoramic Route": {
+    "id": "spot_gods_window",
+    "type": "Spot"
+  },
+  "超级管道": {
+    "id": "spot_supertubes",
+    "type": "Spot"
+  },
+  "Supertubes": {
+    "id": "spot_supertubes",
+    "type": "Spot"
+  },
+  "J-Bay冲浪": {
+    "id": "spot_supertubes",
+    "type": "Spot"
+  },
+  "贝壳博物馆": {
+    "id": "spot_shell_museum_jbay",
+    "type": "Spot"
+  },
+  "Shell Museum": {
+    "id": "spot_shell_museum_jbay",
+    "type": "Spot"
+  },
+  "自然谷": {
+    "id": "spot_natures_valley",
+    "type": "Spot"
+  },
+  "Nature's Valley": {
+    "id": "spot_natures_valley",
+    "type": "Spot"
+  },
+  "水獭步道": {
+    "id": "spot_otter_trail",
+    "type": "Spot"
+  },
+  "Otter Trail": {
+    "id": "spot_otter_trail",
+    "type": "Spot"
+  },
+  "齐齐卡马树冠滑索": {
+    "id": "spot_tsitsikamma_canopy",
+    "type": "Spot"
+  },
+  "Tsitsikamma Canopy Tour": {
+    "id": "spot_tsitsikamma_canopy",
+    "type": "Spot"
+  },
+  "树冠滑索": {
+    "id": "spot_tsitsikamma_canopy",
+    "type": "Spot"
+  },
+  "风暴河皮划艇": {
+    "id": "spot_storms_river_kayak",
+    "type": "Spot"
+  },
+  "Storms River Kayak": {
+    "id": "spot_storms_river_kayak",
+    "type": "Spot"
+  },
+  "伊甸鸟园": {
+    "id": "spot_birds_of_eden",
+    "type": "Spot"
+  },
+  "Birds of Eden": {
+    "id": "spot_birds_of_eden",
+    "type": "Spot"
+  },
+  "猴园": {
+    "id": "spot_monkeyland",
+    "type": "Spot"
+  },
+  "Monkeyland": {
+    "id": "spot_monkeyland",
+    "type": "Spot"
+  },
+  "克尼斯纳大象公园": {
+    "id": "spot_knysna_elephant_park",
+    "type": "Spot"
+  },
+  "Knysna Elephant Park": {
+    "id": "spot_knysna_elephant_park",
+    "type": "Spot"
+  },
+  "羽毛床自然保护区": {
+    "id": "spot_featherbed_nature_reserve",
+    "type": "Spot"
+  },
+  "Featherbed Nature Reserve": {
+    "id": "spot_featherbed_nature_reserve",
+    "type": "Spot"
+  },
+  "Featherbed": {
+    "id": "spot_featherbed_nature_reserve",
+    "type": "Spot"
+  },
+  "瞭望海滩": {
+    "id": "spot_lookout_beach",
+    "type": "Spot"
+  },
+  "Lookout Beach": {
+    "id": "spot_lookout_beach",
+    "type": "Spot"
+  },
+  "非洲地图观景点": {
+    "id": "spot_map_of_africa",
+    "type": "Spot"
+  },
+  "Map of Africa": {
+    "id": "spot_map_of_africa",
+    "type": "Spot"
+  },
+  "Kaaimans河桥": {
+    "id": "spot_kaaimans_river_bridge",
+    "type": "Spot"
+  },
+  "Kaaimans River Bridge": {
+    "id": "spot_kaaimans_river_bridge",
+    "type": "Spot"
+  },
+  "荒野国家公园": {
+    "id": "spot_wilderness_national_park",
+    "type": "Spot"
+  },
+  "Wilderness National Park": {
+    "id": "spot_wilderness_national_park",
+    "type": "Spot"
+  },
+  "Wild Oats市集": {
+    "id": "spot_wild_oats_market",
+    "type": "Spot"
+  },
+  "Wild Oats Farmers Market": {
+    "id": "spot_wild_oats_market",
+    "type": "Spot"
+  },
+  "农夫市集": {
+    "id": "spot_wild_oats_market",
+    "type": "Spot"
+  },
+  "Goukamma自然保护区": {
+    "id": "spot_goukamma_nature_reserve",
+    "type": "Spot"
+  },
+  "Goukamma Nature Reserve": {
+    "id": "spot_goukamma_nature_reserve",
+    "type": "Spot"
+  },
+  "奥特尼夸交通博物馆": {
+    "id": "spot_outeniqua_transport_museum",
+    "type": "Spot"
+  },
+  "Outeniqua Transport Museum": {
+    "id": "spot_outeniqua_transport_museum",
+    "type": "Spot"
+  },
+  "花园大道植物园": {
+    "id": "spot_garden_route_botanical",
+    "type": "Spot"
+  },
+  "Garden Route Botanical Garden": {
+    "id": "spot_garden_route_botanical",
+    "type": "Spot"
+  },
+  "迪亚士博物馆": {
+    "id": "spot_dias_museum",
+    "type": "Spot"
+  },
+  "Dias Museum": {
+    "id": "spot_dias_museum",
+    "type": "Spot"
+  },
+  "Dias Museum Complex": {
+    "id": "spot_dias_museum",
+    "type": "Spot"
+  },
+  "邮局树": {
+    "id": "spot_dias_museum",
+    "type": "Spot"
+  },
+  "Post Office Tree": {
+    "id": "spot_dias_museum",
+    "type": "Spot"
+  },
+  "鲨鱼笼潜": {
+    "id": "spot_mossel_bay_shark_cage",
+    "type": "Spot"
+  },
+  "Shark Cage Diving": {
+    "id": "spot_mossel_bay_shark_cage",
+    "type": "Spot"
+  },
+  "莫塞尔湾鲨鱼笼潜": {
+    "id": "spot_mossel_bay_shark_cage",
+    "type": "Spot"
+  },
+  "桑托斯海滩": {
+    "id": "spot_santos_beach",
+    "type": "Spot"
+  },
+  "Santos Beach": {
+    "id": "spot_santos_beach",
+    "type": "Spot"
+  },
+  "迪亚士快车": {
+    "id": "spot_diaz_express",
+    "type": "Spot"
+  },
+  "Diaz Express": {
+    "id": "spot_diaz_express",
+    "type": "Spot"
+  },
+  "George": {
+    "id": "place_george",
+    "type": "Place"
+  },
+  "乔治": {
+    "id": "place_george",
+    "type": "Place"
+  },
+  "Sedgefield": {
+    "id": "place_sedgefield",
+    "type": "Place"
+  },
+  "赛奇菲尔德": {
+    "id": "place_sedgefield",
+    "type": "Place"
+  },
+  "大布拉克河": {
+    "id": "spot_groot_brak_river",
+    "type": "Spot"
+  },
+  "Groot Brak River": {
+    "id": "spot_groot_brak_river",
+    "type": "Spot"
+  },
+  "维多利亚湾": {
+    "id": "spot_victoria_bay",
+    "type": "Spot"
+  },
+  "Victoria Bay": {
+    "id": "spot_victoria_bay",
+    "type": "Spot"
+  },
+  "海豚观景点": {
+    "id": "spot_dolphin_point",
+    "type": "Spot"
+  },
+  "Dolphin Point": {
+    "id": "spot_dolphin_point",
+    "type": "Spot"
+  },
+  "Gerickes Point": {
+    "id": "spot_dolphin_point",
+    "type": "Spot"
+  },
+  "赛奇菲尔德海滩": {
+    "id": "spot_sedgefield_beach",
+    "type": "Spot"
+  },
+  "Sedgefield Beach": {
+    "id": "spot_sedgefield_beach",
+    "type": "Spot"
+  },
+  "伊甸园森林步道": {
+    "id": "spot_garden_of_eden",
+    "type": "Spot"
+  },
+  "Garden of Eden": {
+    "id": "spot_garden_of_eden",
+    "type": "Spot"
+  },
+  "克尼斯纳森林": {
+    "id": "spot_knysna_forest",
+    "type": "Spot"
+  },
+  "Knysna Forest": {
+    "id": "spot_knysna_forest",
+    "type": "Spot"
+  },
+  "特森岛": {
+    "id": "spot_thesen_islands",
+    "type": "Spot"
+  },
+  "Thesen Islands": {
+    "id": "spot_thesen_islands",
+    "type": "Spot"
+  },
+  "Knysna Waterfront": {
+    "id": "spot_thesen_islands",
+    "type": "Spot"
+  },
+  "克尼斯纳滨水区": {
+    "id": "spot_thesen_islands",
+    "type": "Spot"
+  },
+  "诺齐海滩": {
+    "id": "spot_noetzie_beach",
+    "type": "Spot"
+  },
+  "Noetzie Beach": {
+    "id": "spot_noetzie_beach",
+    "type": "Spot"
+  },
+  "普利登堡湾野生动物保护区": {
+    "id": "spot_plett_game_reserve",
+    "type": "Spot"
+  },
+  "Plettenberg Bay Game Reserve": {
+    "id": "spot_plett_game_reserve",
+    "type": "Spot"
+  },
+  "Plett Game Reserve": {
+    "id": "spot_plett_game_reserve",
+    "type": "Spot"
+  },
+  "普利登堡野生动物园": {
+    "id": "spot_plett_game_reserve",
+    "type": "Spot"
+  },
+  "布伦顿海滩": {
+    "id": "spot_brenton_on_sea",
+    "type": "Spot"
+  },
+  "Brenton-on-Sea": {
+    "id": "spot_brenton_on_sea",
+    "type": "Spot"
+  },
+  "Brenton Beach": {
+    "id": "spot_brenton_on_sea",
+    "type": "Spot"
+  },
+  "布劳克朗斯大桥蹦极": {
+    "id": "spot_bloukrans_bungee",
+    "type": "Spot"
+  },
+  "Bloukrans Bungee": {
+    "id": "spot_bloukrans_bungee",
+    "type": "Spot"
+  },
+  "Bloukrans Bridge Bungee": {
+    "id": "spot_bloukrans_bungee",
+    "type": "Spot"
+  },
+  "蹦极": {
+    "id": "spot_bloukrans_bungee",
+    "type": "Spot"
+  },
+  "齐齐卡马大树": {
+    "id": "spot_tsitsikamma_big_tree",
+    "type": "Spot"
+  },
+  "Tsitsikamma Big Tree": {
+    "id": "spot_tsitsikamma_big_tree",
+    "type": "Spot"
+  },
+  "大树": {
+    "id": "spot_tsitsikamma_big_tree",
+    "type": "Spot"
+  },
+  "Big Tree": {
+    "id": "spot_tsitsikamma_big_tree",
+    "type": "Spot"
+  },
+  "齐齐卡马瀑布步道": {
+    "id": "spot_waterfall_trail",
+    "type": "Spot"
+  },
+  "Tsitsikamma Waterfall Trail": {
+    "id": "spot_waterfall_trail",
+    "type": "Spot"
+  },
+  "瀑布步道": {
+    "id": "spot_waterfall_trail",
+    "type": "Spot"
+  },
+  "Waterfall Trail": {
+    "id": "spot_waterfall_trail",
+    "type": "Spot"
+  },
+  "卡贝尤自然保护区": {
+    "id": "spot_kabeljous_nature_reserve",
+    "type": "Spot"
+  },
+  "Kabeljous Nature Reserve": {
+    "id": "spot_kabeljous_nature_reserve",
+    "type": "Spot"
+  },
+  "Kabeljous": {
+    "id": "spot_kabeljous_nature_reserve",
+    "type": "Spot"
+  },
+  "卡贝尤河口": {
+    "id": "spot_kabeljous_river_mouth",
+    "type": "Spot"
+  },
+  "Kabeljous River Mouth": {
+    "id": "spot_kabeljous_river_mouth",
+    "type": "Spot"
+  },
+  "杰弗里斯湾冲浪村": {
+    "id": "spot_jbay_surf_village",
+    "type": "Spot"
+  },
+  "Jeffreys Bay Surf Village": {
+    "id": "spot_jbay_surf_village",
+    "type": "Spot"
+  },
+  "J-Bay Surf Village": {
+    "id": "spot_jbay_surf_village",
+    "type": "Spot"
+  },
+  "海豚海滩": {
+    "id": "spot_dolphin_beach_jbay",
+    "type": "Spot"
+  },
+  "Dolphin Beach": {
+    "id": "spot_dolphin_beach_jbay",
+    "type": "Spot"
+  },
+  "齐齐卡马森林大树": {
+    "id": "spot_tsitsikamma_woodlands_big_tree",
+    "type": "Spot"
+  },
+  "Woodlands Big Tree": {
+    "id": "spot_tsitsikamma_woodlands_big_tree",
+    "type": "Spot"
+  },
+  "森林大树": {
+    "id": "spot_tsitsikamma_woodlands_big_tree",
+    "type": "Spot"
+  },
+  "风暴河山口": {
+    "id": "spot_storms_river_pass",
+    "type": "Spot"
+  },
+  "Storms River Pass": {
+    "id": "spot_storms_river_pass",
+    "type": "Spot"
+  },
+  "赫罗尔德酒庄": {
+    "id": "spot_herold_wine_estate",
+    "type": "Spot"
+  },
+  "Herold Wines": {
+    "id": "spot_herold_wine_estate",
+    "type": "Spot"
+  },
+  "Herold": {
+    "id": "spot_herold_wine_estate",
+    "type": "Spot"
+  },
+  "奥特尼夸山口观景台群": {
+    "id": "spot_outeniqua_pass_viewpoints",
+    "type": "Spot"
+  },
+  "Outeniqua Pass Viewpoints": {
+    "id": "spot_outeniqua_pass_viewpoints",
+    "type": "Spot"
+  },
+  "山口观景台": {
+    "id": "spot_outeniqua_pass_viewpoints",
+    "type": "Spot"
+  },
+  "甘果野生动物牧场": {
+    "id": "spot_cango_wildlife_ranch",
+    "type": "Spot"
+  },
+  "Cango Wildlife Ranch": {
+    "id": "spot_cango_wildlife_ranch",
+    "type": "Spot"
+  },
+  "野生动物牧场": {
+    "id": "spot_cango_wildlife_ranch",
+    "type": "Spot"
+  },
+  "CP内尔博物馆": {
+    "id": "spot_cpk_nel_museum",
+    "type": "Spot"
+  },
+  "CP Nel Museum": {
+    "id": "spot_cpk_nel_museum",
+    "type": "Spot"
+  },
+  "猫鼬日出之旅": {
+    "id": "spot_meerkat_manor",
+    "type": "Spot"
+  },
+  "Meerkat Manor": {
+    "id": "spot_meerkat_manor",
+    "type": "Spot"
+  },
+  "猫鼬": {
+    "id": "spot_meerkat_manor",
+    "type": "Spot"
+  },
+  "奥茨胡恩鸵鸟农场": {
+    "id": "spot_ostrich_farm_oudtshoorn",
+    "type": "Spot"
+  },
+  "Ostrich Farm": {
+    "id": "spot_ostrich_farm_oudtshoorn",
+    "type": "Spot"
+  },
+  "鸵鸟农场": {
+    "id": "spot_ostrich_farm_oudtshoorn",
+    "type": "Spot"
+  },
+  "斯瓦特山口": {
+    "id": "spot_swartberg_pass",
+    "type": "Spot"
+  },
+  "Swartberg Pass": {
+    "id": "spot_swartberg_pass",
+    "type": "Spot"
+  },
+  "鸵鸟首都路标": {
+    "id": "spot_r62_ostrich_capital",
+    "type": "Spot"
+  },
+  "Ostrich Capital Sign": {
+    "id": "spot_r62_ostrich_capital",
+    "type": "Spot"
+  },
+  "拉迪史密斯": {
+    "id": "place_ladismith",
+    "type": "Place"
+  },
+  "Ladismith": {
+    "id": "place_ladismith",
+    "type": "Place"
+  },
+  "巴里代尔": {
+    "id": "place_barrydale",
+    "type": "Place"
+  },
+  "Barrydale": {
+    "id": "place_barrydale",
+    "type": "Place"
+  },
+  "蒙塔古": {
+    "id": "place_montagu",
+    "type": "Place"
+  },
+  "Montagu": {
+    "id": "place_montagu",
+    "type": "Place"
+  },
+  "罗伯逊": {
+    "id": "place_robertson",
+    "type": "Place"
+  },
+  "Robertson": {
+    "id": "place_robertson",
+    "type": "Place"
+  },
+  "伍斯特": {
+    "id": "place_worcester",
+    "type": "Place"
+  },
+  "Worcester": {
+    "id": "place_worcester",
+    "type": "Place"
+  },
+  "卡利登": {
+    "id": "place_caledon",
+    "type": "Place"
+  },
+  "Caledon": {
+    "id": "place_caledon",
+    "type": "Place"
+  },
+  "Towerkop": {
+    "id": "spot_towerkop",
+    "type": "Spot"
+  },
+  "Towerkop山": {
+    "id": "spot_towerkop",
+    "type": "Spot"
+  },
+  "拉迪史密斯奶酪": {
+    "id": "spot_ladismith_cheese",
+    "type": "Spot"
+  },
+  "Ladismith Cheese": {
+    "id": "spot_ladismith_cheese",
+    "type": "Spot"
+  },
+  "特拉杜山口": {
+    "id": "spot_tradouw_pass",
+    "type": "Spot"
+  },
+  "Tradouw Pass": {
+    "id": "spot_tradouw_pass",
+    "type": "Spot"
+  },
+  "Diesel & Creme": {
+    "id": "spot_diesel_and_creme",
+    "type": "Spot"
+  },
+  "复古餐厅": {
+    "id": "spot_diesel_and_creme",
+    "type": "Spot"
+  },
+  "温水山温泉": {
+    "id": "spot_warmwaterberg_hot_springs",
+    "type": "Spot"
+  },
+  "Warmwaterberg": {
+    "id": "spot_warmwaterberg_hot_springs",
+    "type": "Spot"
+  },
+  "Warmwaterberg Hot Springs": {
+    "id": "spot_warmwaterberg_hot_springs",
+    "type": "Spot"
+  },
+  "蒙塔古温泉": {
+    "id": "spot_montagu_hot_springs",
+    "type": "Spot"
+  },
+  "Montagu Hot Springs": {
+    "id": "spot_montagu_hot_springs",
+    "type": "Spot"
+  },
+  "科格曼峡谷": {
+    "id": "spot_cogmanskloof_hiking",
+    "type": "Spot"
+  },
+  "Cogmanskloof": {
+    "id": "spot_cogmanskloof_hiking",
+    "type": "Spot"
+  },
+  "蒙塔古博物馆": {
+    "id": "spot_montagu_museum",
+    "type": "Spot"
+  },
+  "Montagu Museum": {
+    "id": "spot_montagu_museum",
+    "type": "Spot"
+  },
+  "蓝顶山步道": {
+    "id": "spot_bloupunt_trail",
+    "type": "Spot"
+  },
+  "Bloupunt Trail": {
+    "id": "spot_bloupunt_trail",
+    "type": "Spot"
+  },
+  "罗伯逊葡萄酒谷": {
+    "id": "spot_robertson_wine_valley",
+    "type": "Spot"
+  },
+  "Robertson Wine Valley": {
+    "id": "spot_robertson_wine_valley",
+    "type": "Spot"
+  },
+  "Viljoensdrift": {
+    "id": "spot_viljoensdrift_wine",
+    "type": "Spot"
+  },
+  "Viljoensdrift酒庄": {
+    "id": "spot_viljoensdrift_wine",
+    "type": "Spot"
+  },
+  "卡鲁沙漠植物园": {
+    "id": "spot_karoo_desert_botanical",
+    "type": "Spot"
+  },
+  "Karoo Desert Botanical Garden": {
+    "id": "spot_karoo_desert_botanical",
+    "type": "Spot"
+  },
+  "Kleinplasie": {
+    "id": "spot_kleinplasie_museum",
+    "type": "Spot"
+  },
+  "Kleinplasie露天博物馆": {
+    "id": "spot_kleinplasie_museum",
+    "type": "Spot"
+  },
+  "伍斯特白兰地之路": {
+    "id": "spot_worcester_brandy_route",
+    "type": "Spot"
+  },
+  "Worcester Brandy Route": {
+    "id": "spot_worcester_brandy_route",
+    "type": "Spot"
+  },
+  "白兰地之路": {
+    "id": "spot_worcester_brandy_route",
+    "type": "Spot"
+  },
+  "赫克斯河谷酒庄": {
+    "id": "spot_hexpaswines",
+    "type": "Spot"
+  },
+  "Hex River Valley Wine": {
+    "id": "spot_hexpaswines",
+    "type": "Spot"
+  },
+  "Theewaterskloof大坝": {
+    "id": "spot_villiersdorp_dam",
+    "type": "Spot"
+  },
+  "Theewaterskloof Dam": {
+    "id": "spot_villiersdorp_dam",
+    "type": "Spot"
+  },
+  "卡利登温泉": {
+    "id": "spot_caledon_hot_springs",
+    "type": "Spot"
+  },
+  "Caledon Hot Springs": {
+    "id": "spot_caledon_hot_springs",
+    "type": "Spot"
+  },
+  "卡利登野花花园": {
+    "id": "spot_caledon_wild_flower_garden",
+    "type": "Spot"
+  },
+  "Caledon Wild Flower Garden": {
+    "id": "spot_caledon_wild_flower_garden",
+    "type": "Spot"
+  },
+  "Botrivier酒庄区": {
+    "id": "spot_botrivier_wine",
+    "type": "Spot"
+  },
+  "Botrivier Wine Route": {
+    "id": "spot_botrivier_wine",
+    "type": "Spot"
+  },
+  "贝蒂湾": {
+    "id": "place_bettys_bay",
+    "type": "Place"
+  },
+  "Betty's Bay": {
+    "id": "place_bettys_bay",
+    "type": "Place"
+  },
+  "Bettys Bay": {
+    "id": "place_bettys_bay",
+    "type": "Place"
+  },
+  "戈登湾": {
+    "id": "place_gordons_bay",
+    "type": "Place"
+  },
+  "Gordon's Bay": {
+    "id": "place_gordons_bay",
+    "type": "Place"
+  },
+  "Gordons Bay": {
+    "id": "place_gordons_bay",
+    "type": "Place"
+  },
+  "格拉博": {
+    "id": "place_grabouw",
+    "type": "Place"
+  },
+  "Grabouw": {
+    "id": "place_grabouw",
+    "type": "Place"
+  },
+  "埃尔金": {
+    "id": "place_grabouw",
+    "type": "Place"
+  },
+  "Elgin": {
+    "id": "place_grabouw",
+    "type": "Place"
+  },
+  "Elgin Valley": {
+    "id": "spot_elgin_valley",
+    "type": "Spot"
+  },
+  "普林格尔湾": {
+    "id": "place_pringle_bay",
+    "type": "Place"
+  },
+  "Pringle Bay": {
+    "id": "place_pringle_bay",
+    "type": "Place"
+  },
+  "石角企鹅殖民地": {
+    "id": "spot_stony_point_penguins",
+    "type": "Spot"
+  },
+  "Stony Point": {
+    "id": "spot_stony_point_penguins",
+    "type": "Spot"
+  },
+  "Stony Point Penguin Colony": {
+    "id": "spot_stony_point_penguins",
+    "type": "Spot"
+  },
+  "贝蒂湾企鹅": {
+    "id": "spot_stony_point_penguins",
+    "type": "Spot"
+  },
+  "科格尔山生物圈保护区": {
+    "id": "spot_kogelberg_reserve",
+    "type": "Spot"
+  },
+  "Kogelberg": {
+    "id": "spot_kogelberg_reserve",
+    "type": "Spot"
+  },
+  "Kogelberg Biosphere Reserve": {
+    "id": "spot_kogelberg_reserve",
+    "type": "Spot"
+  },
+  "哈罗德波特植物园": {
+    "id": "spot_harold_porter_garden",
+    "type": "Spot"
+  },
+  "Harold Porter": {
+    "id": "spot_harold_porter_garden",
+    "type": "Spot"
+  },
+  "Harold Porter Botanical Garden": {
+    "id": "spot_harold_porter_garden",
+    "type": "Spot"
+  },
+  "鲁伊尔斯海滩": {
+    "id": "spot_rooiels_beach",
+    "type": "Spot"
+  },
+  "Rooiels": {
+    "id": "spot_rooiels_beach",
+    "type": "Spot"
+  },
+  "Rooiels Beach": {
+    "id": "spot_rooiels_beach",
+    "type": "Spot"
+  },
+  "克拉伦斯车道": {
+    "id": "spot_clarence_drive",
+    "type": "Spot"
+  },
+  "Clarence Drive": {
+    "id": "spot_clarence_drive",
+    "type": "Spot"
+  },
+  "比基尼海滩": {
+    "id": "spot_bikini_beach",
+    "type": "Spot"
+  },
+  "Bikini Beach": {
+    "id": "spot_bikini_beach",
+    "type": "Spot"
+  },
+  "戈登湾港口": {
+    "id": "spot_gordons_bay_harbour",
+    "type": "Spot"
+  },
+  "Gordon's Bay Harbour": {
+    "id": "spot_gordons_bay_harbour",
+    "type": "Spot"
+  },
+  "劳里山口": {
+    "id": "spot_sir_lowrys_pass",
+    "type": "Spot"
+  },
+  "Sir Lowry's Pass": {
+    "id": "waypoint_sir_lowrys_pass",
+    "type": "Waypoint"
+  },
+  "Sir Lowrys Pass": {
+    "id": "spot_sir_lowrys_pass",
+    "type": "Spot"
+  },
+  "埃尔金谷": {
+    "id": "spot_elgin_valley",
+    "type": "Spot"
+  },
+  "Grabouw Apple": {
+    "id": "spot_elgin_valley",
+    "type": "Spot"
+  },
+  "帕尔米特海滩": {
+    "id": "spot_palmiet_beach",
+    "type": "Spot"
+  },
+  "Palmiet Beach": {
+    "id": "spot_palmiet_beach",
+    "type": "Spot"
+  },
+  "普林格尔湾海滩": {
+    "id": "spot_pringle_bay_beach",
+    "type": "Spot"
+  },
+  "Pringle Bay Beach": {
+    "id": "spot_pringle_bay_beach",
+    "type": "Spot"
+  },
+  "汉克利普角": {
+    "id": "spot_hangklip_point",
+    "type": "Spot"
+  },
+  "Hangklip": {
+    "id": "spot_hangklip_point",
+    "type": "Spot"
+  },
+  "Hangklip Point": {
+    "id": "spot_hangklip_point",
+    "type": "Spot"
+  },
+  "西蒙斯镇": {
+    "id": "place_simons_town",
+    "type": "Place"
+  },
+  "Simon's Town": {
+    "id": "place_simons_town",
+    "type": "Place"
+  },
+  "Simons Town": {
+    "id": "place_simons_town",
+    "type": "Place"
+  },
+  "卡尔克湾": {
+    "id": "place_kalk_bay",
+    "type": "Place"
+  },
+  "Kalk Bay": {
+    "id": "place_kalk_bay",
+    "type": "Place"
+  },
+  "康斯坦蒂亚": {
+    "id": "place_constantia",
+    "type": "Place"
+  },
+  "Constantia": {
+    "id": "place_constantia",
+    "type": "Place"
+  },
+  "帕尔": {
+    "id": "place_paarl",
+    "type": "Place"
+  },
+  "Paarl": {
+    "id": "place_paarl",
+    "type": "Place"
+  },
+  "克斯滕伯格植物园": {
+    "id": "spot_kirstenbosch",
+    "type": "Spot"
+  },
+  "Kirstenbosch": {
+    "id": "spot_kirstenbosch",
+    "type": "Spot"
+  },
+  "Kirstenbosch Botanical Garden": {
+    "id": "spot_kirstenbosch",
+    "type": "Spot"
+  },
+  "豪特湾": {
+    "id": "spot_hout_bay",
+    "type": "Spot"
+  },
+  "Hout Bay": {
+    "id": "spot_hout_bay",
+    "type": "Spot"
+  },
+  "海豹岛": {
+    "id": "spot_duiker_island",
+    "type": "Spot"
+  },
+  "Duiker Island": {
+    "id": "spot_duiker_island",
+    "type": "Spot"
+  },
+  "Seal Island": {
+    "id": "spot_duiker_island",
+    "type": "Spot"
+  },
+  "诺德霍克海滩": {
+    "id": "spot_noordhoek_beach",
+    "type": "Spot"
+  },
+  "Noordhoek": {
+    "id": "spot_noordhoek_beach",
+    "type": "Spot"
+  },
+  "Noordhoek Beach": {
+    "id": "spot_noordhoek_beach",
+    "type": "Spot"
+  },
+  "穆伊岑贝赫海滩": {
+    "id": "spot_muizenberg_beach",
+    "type": "Spot"
+  },
+  "Muizenberg": {
+    "id": "spot_muizenberg_beach",
+    "type": "Spot"
+  },
+  "Muizenberg Beach": {
+    "id": "spot_muizenberg_beach",
+    "type": "Spot"
+  },
+  "彩色小屋": {
+    "id": "spot_muizenberg_beach",
+    "type": "Spot"
+  },
+  "卡尔克湾渔村": {
+    "id": "spot_kalk_bay",
+    "type": "Spot"
+  },
+  "Kalk Bay Village": {
+    "id": "spot_kalk_bay",
+    "type": "Spot"
+  },
+  "西蒙斯镇景点": {
+    "id": "spot_simons_town",
+    "type": "Spot"
+  },
+  "Simon's Town Village": {
+    "id": "spot_simons_town",
+    "type": "Spot"
+  },
+  "鱼湾海滩": {
+    "id": "spot_fish_hoek_beach",
+    "type": "Spot"
+  },
+  "Fish Hoek": {
+    "id": "spot_fish_hoek_beach",
+    "type": "Spot"
+  },
+  "Fish Hoek Beach": {
+    "id": "spot_fish_hoek_beach",
+    "type": "Spot"
+  },
+  "斯卡伯勒海滩": {
+    "id": "spot_scarborough_beach",
+    "type": "Spot"
+  },
+  "Scarborough": {
+    "id": "spot_scarborough_beach",
+    "type": "Spot"
+  },
+  "Scarborough Beach": {
+    "id": "spot_scarborough_beach",
+    "type": "Spot"
+  },
+  "开普角灯塔": {
+    "id": "spot_cape_point_lighthouse",
+    "type": "Spot"
+  },
+  "Cape Point": {
+    "id": "spot_cape_point_lighthouse",
+    "type": "Spot"
+  },
+  "Cape Point Lighthouse": {
+    "id": "spot_cape_point_lighthouse",
+    "type": "Spot"
+  },
+  "开普角": {
+    "id": "spot_cape_point_lighthouse",
+    "type": "Spot"
+  },
+  "第六区博物馆": {
+    "id": "spot_district_six_museum",
+    "type": "Spot"
+  },
+  "District Six Museum": {
+    "id": "spot_district_six_museum",
+    "type": "Spot"
+  },
+  "District Six": {
+    "id": "spot_district_six_museum",
+    "type": "Spot"
+  },
+  "波卡普区": {
+    "id": "spot_bo_kaap",
+    "type": "Spot"
+  },
+  "Bo-Kaap": {
+    "id": "spot_bo_kaap",
+    "type": "Spot"
+  },
+  "马来区": {
+    "id": "spot_bo_kaap",
+    "type": "Spot"
+  },
+  "Malay Quarter": {
+    "id": "spot_bo_kaap",
+    "type": "Spot"
+  },
+  "彩色房子": {
+    "id": "spot_bo_kaap",
+    "type": "Spot"
+  },
+  "公司花园": {
+    "id": "spot_company_garden",
+    "type": "Spot"
+  },
+  "Company's Garden": {
+    "id": "spot_company_garden",
+    "type": "Spot"
+  },
+  "Company Garden": {
+    "id": "spot_company_garden",
+    "type": "Spot"
+  },
+  "Zeitz MOCAA": {
+    "id": "spot_zeitz_mocaa",
+    "type": "Spot"
+  },
+  "Zeitz非洲当代艺术博物馆": {
+    "id": "spot_zeitz_mocaa",
+    "type": "Spot"
+  },
+  "当代艺术博物馆": {
+    "id": "spot_zeitz_mocaa",
+    "type": "Spot"
+  },
+  "海角滨海步道": {
+    "id": "spot_sea_point_promenade",
+    "type": "Spot"
+  },
+  "Sea Point Promenade": {
+    "id": "spot_sea_point_promenade",
+    "type": "Spot"
+  },
+  "Sea Point": {
+    "id": "spot_sea_point_promenade",
+    "type": "Spot"
+  },
+  "克利夫顿海滩": {
+    "id": "spot_clifton_beaches",
+    "type": "Spot"
+  },
+  "Clifton": {
+    "id": "spot_clifton_beaches",
+    "type": "Spot"
+  },
+  "Clifton Beach": {
+    "id": "spot_clifton_beaches",
+    "type": "Spot"
+  },
+  "Clifton Beaches": {
+    "id": "spot_clifton_beaches",
+    "type": "Spot"
+  },
+  "绿地广场": {
+    "id": "spot_greenmarket_square",
+    "type": "Spot"
+  },
+  "Greenmarket Square": {
+    "id": "spot_greenmarket_square",
+    "type": "Spot"
+  },
+  "伍德黑德水坝": {
+    "id": "spot_woodhead_dam",
+    "type": "Spot"
+  },
+  "Woodhead Dam": {
+    "id": "spot_woodhead_dam",
+    "type": "Spot"
+  },
+  "康斯坦蒂亚酒庄区": {
+    "id": "spot_constantia_wine",
+    "type": "Spot"
+  },
+  "Constantia Wine": {
+    "id": "spot_constantia_wine",
+    "type": "Spot"
+  },
+  "Constantia Wine Route": {
+    "id": "spot_constantia_wine",
+    "type": "Spot"
+  },
+  "大康斯坦蒂亚酒庄": {
+    "id": "spot_groot_constantia",
+    "type": "Spot"
+  },
+  "Groot Constantia": {
+    "id": "spot_groot_constantia",
+    "type": "Spot"
+  },
+  "比滕瓦赫廷酒庄": {
+    "id": "spot_buitenverwachting",
+    "type": "Spot"
+  },
+  "Buitenverwachting": {
+    "id": "spot_buitenverwachting",
+    "type": "Spot"
+  },
+  "小康斯坦蒂亚酒庄": {
+    "id": "spot_klein_constantia",
+    "type": "Spot"
+  },
+  "Klein Constantia": {
+    "id": "spot_klein_constantia",
+    "type": "Spot"
+  },
+  "巴比伦斯托伦": {
+    "id": "spot_babylonstoren",
+    "type": "Spot"
+  },
+  "Babylonstoren": {
+    "id": "spot_babylonstoren",
+    "type": "Spot"
+  },
+  "费赫勒赫伦庄园": {
+    "id": "spot_vergelegen",
+    "type": "Spot"
+  },
+  "Vergelegen": {
+    "id": "spot_vergelegen",
+    "type": "Spot"
+  },
+  "法国小镇品酒电车": {
+    "id": "spot_franschhoek_wine_tram",
+    "type": "Spot"
+  },
+  "Franschhoek Wine Tram": {
+    "id": "spot_franschhoek_wine_tram",
+    "type": "Spot"
+  },
+  "Wine Tram": {
+    "id": "spot_franschhoek_wine_tram",
+    "type": "Spot"
+  },
+  "帕尔岩": {
+    "id": "spot_paarl_rock",
+    "type": "Spot"
+  },
+  "Paarl Rock": {
+    "id": "spot_paarl_rock",
+    "type": "Spot"
+  },
+  "斯皮尔酒庄": {
+    "id": "spot_spier_estate",
+    "type": "Spot"
+  },
+  "Spier": {
+    "id": "spot_spier_estate",
+    "type": "Spot"
+  },
+  "Spier Estate": {
+    "id": "spot_spier_estate",
+    "type": "Spot"
+  },
+  "马奇斯方丹": {
+    "id": "place_matjiesfontein",
+    "type": "Place"
+  },
+  "Matjiesfontein": {
+    "id": "place_matjiesfontein",
+    "type": "Place"
+  },
+  "图斯河": {
+    "id": "place_touws_river",
+    "type": "Place"
+  },
+  "Touws River": {
+    "id": "place_touws_river",
+    "type": "Place"
+  },
+  "赫克斯河谷山口": {
+    "id": "spot_hex_river_pass",
+    "type": "Spot"
+  },
+  "马奇斯方丹历史村": {
+    "id": "spot_matjiesfontein_village",
+    "type": "Spot"
+  },
+  "Matjiesfontein Village": {
+    "id": "spot_matjiesfontein_village",
+    "type": "Spot"
+  },
+  "Matjiesfontein Historic Village": {
+    "id": "spot_matjiesfontein_village",
+    "type": "Spot"
+  },
+  "马奇斯方丹交通博物馆": {
+    "id": "spot_matjiesfontein_transport_museum",
+    "type": "Spot"
+  },
+  "Matjiesfontein Transport Museum": {
+    "id": "spot_matjiesfontein_transport_museum",
+    "type": "Spot"
+  },
+  "图斯河小镇": {
+    "id": "spot_touws_river",
+    "type": "Spot"
+  },
+  "卡鲁国家公园": {
+    "id": "spot_karoo_national_park",
+    "type": "Spot"
+  },
+  "Karoo National Park": {
+    "id": "spot_karoo_national_park",
+    "type": "Spot"
+  },
+  "克里斯·巴纳德博物馆": {
+    "id": "spot_chris_barnard_museum",
+    "type": "Spot"
+  },
+  "Chris Barnard Museum": {
+    "id": "spot_chris_barnard_museum",
+    "type": "Spot"
+  },
+  "博福特西教堂": {
+    "id": "spot_beaufort_west_church",
+    "type": "Spot"
+  },
+  "Dutch Reformed Church Beaufort West": {
+    "id": "spot_beaufort_west_church",
+    "type": "Spot"
+  },
+  "三姐妹岩": {
+    "id": "spot_three_sisters",
+    "type": "Spot"
+  },
+  "Three Sisters": {
+    "id": "spot_three_sisters",
+    "type": "Spot"
+  },
+  "科尔斯科普山": {
+    "id": "spot_coleskop_viewpoint",
+    "type": "Spot"
+  },
+  "Coleskop": {
+    "id": "spot_coleskop_viewpoint",
+    "type": "Spot"
+  },
+  "Coleskop Viewpoint": {
+    "id": "spot_coleskop_viewpoint",
+    "type": "Spot"
+  },
+  "科尔斯伯格博物馆": {
+    "id": "spot_colesberg_museum",
+    "type": "Spot"
+  },
+  "Colesberg Museum": {
+    "id": "spot_colesberg_museum",
+    "type": "Spot"
+  },
+  "加里普大坝": {
+    "id": "spot_gariep_dam",
+    "type": "Spot"
+  },
+  "Gariep Dam": {
+    "id": "spot_gariep_dam",
+    "type": "Spot"
+  },
+  "布隆方丹": {
+    "id": "place_bloemfontein",
+    "type": "Place"
+  },
+  "Bloemfontein": {
+    "id": "place_bloemfontein",
+    "type": "Place"
+  },
+  "Bloem": {
+    "id": "place_bloemfontein",
+    "type": "Place"
+  },
+  "哈诺弗": {
+    "id": "place_hanover",
+    "type": "Place"
+  },
+  "Hanover": {
+    "id": "place_hanover",
+    "type": "Place"
+  },
+  "里士满": {
+    "id": "place_richmond",
+    "type": "Place"
+  },
+  "Richmond": {
+    "id": "place_richmond",
+    "type": "Place"
+  },
+  "克龙斯塔德": {
+    "id": "place_kroonstad",
+    "type": "Place"
+  },
+  "Kroonstad": {
+    "id": "place_kroonstad",
+    "type": "Place"
+  },
+  "英布战争博物馆": {
+    "id": "spot_anglo_boer_war_museum",
+    "type": "Spot"
+  },
+  "Anglo-Boer War Museum": {
+    "id": "spot_anglo_boer_war_museum",
+    "type": "Spot"
+  },
+  "Boer War Museum": {
+    "id": "spot_anglo_boer_war_museum",
+    "type": "Spot"
+  },
+  "英布战争": {
+    "id": "spot_anglo_boer_war_museum",
+    "type": "Spot"
+  },
+  "海军山": {
+    "id": "spot_naval_hill",
+    "type": "Spot"
+  },
+  "Naval Hill": {
+    "id": "spot_naval_hill",
+    "type": "Spot"
+  },
+  "橄榄屋": {
+    "id": "spot_oliewenhuis_art_museum",
+    "type": "Spot"
+  },
+  "Oliewenhuis": {
+    "id": "spot_oliewenhuis_art_museum",
+    "type": "Spot"
+  },
+  "Oliewenhuis Art Museum": {
+    "id": "spot_oliewenhuis_art_museum",
+    "type": "Spot"
+  },
+  "国王公园": {
+    "id": "spot_kings_park",
+    "type": "Spot"
+  },
+  "Kings Park": {
+    "id": "spot_kings_park",
+    "type": "Spot"
+  },
+  "施赖纳博物馆": {
+    "id": "spot_hanover_olive_schreiner_museum",
+    "type": "Spot"
+  },
+  "Olive Schreiner Museum": {
+    "id": "spot_hanover_olive_schreiner_museum",
+    "type": "Spot"
+  },
+  "Olive Schreiner": {
+    "id": "spot_hanover_olive_schreiner_museum",
+    "type": "Spot"
+  },
+  "书镇": {
+    "id": "spot_richmond_book_town",
+    "type": "Spot"
+  },
+  "Richmond Book Town": {
+    "id": "spot_richmond_book_town",
+    "type": "Spot"
+  },
+  "Book Town": {
+    "id": "spot_richmond_book_town",
+    "type": "Spot"
+  },
+  "克龙公园": {
+    "id": "spot_kroonstad_kroonpark",
+    "type": "Spot"
+  },
+  "Kroonpark": {
+    "id": "spot_kroonstad_kroonpark",
+    "type": "Spot"
+  },
+  "杜托伊特山口": {
+    "id": "waypoint_du_toitskloof_pass",
+    "type": "Waypoint"
+  },
+  "Du Toitskloof Pass": {
+    "id": "waypoint_du_toitskloof_pass",
+    "type": "Waypoint"
+  },
+  "法国小镇山口": {
+    "id": "waypoint_franschhoek_pass",
+    "type": "Waypoint"
+  },
+  "Franschhoek Pass": {
+    "id": "waypoint_franschhoek_pass",
+    "type": "Waypoint"
+  },
+  "洛里山口": {
+    "id": "waypoint_sir_lowrys_pass",
+    "type": "Waypoint"
+  },
+  "老好望角路": {
+    "id": "waypoint_ou_kaapse_weg",
+    "type": "Waypoint"
+  },
+  "Ou Kaapse Weg": {
+    "id": "waypoint_ou_kaapse_weg",
+    "type": "Waypoint"
+  },
+  "风暴河大桥": {
+    "id": "waypoint_storms_river_bridge",
+    "type": "Waypoint"
+  },
+  "罗伯格半岛岔路": {
+    "id": "waypoint_robberg_peninsula_turnoff",
+    "type": "Waypoint"
+  },
+  "Robberg Peninsula Turnoff": {
+    "id": "waypoint_robberg_peninsula_turnoff",
+    "type": "Waypoint"
+  },
+  "鳄鱼桥大门": {
+    "id": "waypoint_crocodile_bridge_gate",
+    "type": "Waypoint"
+  },
+  "Crocodile Bridge Gate": {
+    "id": "waypoint_crocodile_bridge_gate",
+    "type": "Waypoint"
+  },
+  "斯库库扎营地": {
+    "id": "waypoint_skukuza_camp",
+    "type": "Waypoint"
+  },
+  "Skukuza Camp": {
+    "id": "waypoint_skukuza_camp",
+    "type": "Waypoint"
+  },
+  "萨塔拉营地": {
+    "id": "waypoint_satara_camp",
+    "type": "Waypoint"
+  },
+  "Satara Camp": {
+    "id": "waypoint_satara_camp",
+    "type": "Waypoint"
+  },
+  "下萨比营地": {
+    "id": "waypoint_lower_sabie_camp",
+    "type": "Waypoint"
+  },
+  "Lower Sabie Camp": {
+    "id": "waypoint_lower_sabie_camp",
+    "type": "Waypoint"
+  },
+  "莱塔巴营地": {
+    "id": "waypoint_letaba_camp",
+    "type": "Waypoint"
+  },
+  "Letaba Camp": {
+    "id": "waypoint_letaba_camp",
+    "type": "Waypoint"
+  },
+  "贝格恩达尔营地": {
+    "id": "waypoint_berg_en_dal_camp",
+    "type": "Waypoint"
+  },
+  "Berg-en-Dal Camp": {
+    "id": "waypoint_berg_en_dal_camp",
+    "type": "Waypoint"
+  },
+  "Berg-en-Dal": {
+    "id": "waypoint_berg_en_dal_camp",
+    "type": "Waypoint"
+  },
+  "三个圆茅屋": {
+    "id": "waypoint_three_rondavels",
+    "type": "Waypoint"
+  },
+  "萨尼山口": {
+    "id": "waypoint_sani_pass",
+    "type": "Waypoint"
+  },
+  "Sani Pass": {
+    "id": "waypoint_sani_pass",
+    "type": "Waypoint"
+  },
+  "花园大道N2": {
+    "id": "waypoint_garden_route_n2",
+    "type": "Waypoint"
+  },
+  "Garden Route N2": {
+    "id": "waypoint_garden_route_n2",
+    "type": "Waypoint"
+  },
+  "威特班克": {
+    "id": "place_witbank",
+    "type": "Place"
+  },
+  "Witbank": {
+    "id": "place_witbank",
+    "type": "Place"
+  },
+  "eMalahleni": {
+    "id": "place_witbank",
+    "type": "Place"
+  },
+  "米德尔堡": {
+    "id": "place_middelburg_mp",
+    "type": "Place"
+  },
+  "Middelburg": {
+    "id": "place_middelburg_mp",
+    "type": "Place"
+  },
+  "白河镇": {
+    "id": "place_white_river",
+    "type": "Place"
+  },
+  "White River": {
+    "id": "place_white_river",
+    "type": "Place"
+  },
+  "马莱拉内": {
+    "id": "place_malelane",
+    "type": "Place"
+  },
+  "Malelane": {
+    "id": "place_malelane",
+    "type": "Place"
+  },
+  "科马提普特": {
+    "id": "place_komatipoort",
+    "type": "Place"
+  },
+  "Komatipoort": {
+    "id": "place_komatipoort",
+    "type": "Place"
+  },
+  "格拉斯科普": {
+    "id": "place_graskop",
+    "type": "Place"
+  },
+  "Graskop": {
+    "id": "place_graskop",
+    "type": "Place"
+  },
+  "开普斯胡普": {
+    "id": "place_kaapsehoop",
+    "type": "Place"
+  },
+  "Kaapsehoop": {
+    "id": "place_kaapsehoop",
+    "type": "Place"
+  },
+  "Kaapschehoop": {
+    "id": "place_kaapsehoop",
+    "type": "Place"
+  },
+  "苏德瓦拉洞穴": {
+    "id": "spot_sudwala_caves",
+    "type": "Spot"
+  },
+  "Sudwala Caves": {
+    "id": "spot_sudwala_caves",
+    "type": "Spot"
+  },
+  "低地植物园": {
+    "id": "spot_lowveld_botanical_garden",
+    "type": "Spot"
+  },
+  "Lowveld Botanical Garden": {
+    "id": "spot_lowveld_botanical_garden",
+    "type": "Spot"
+  },
+  "Lowveld National Botanical Garden": {
+    "id": "spot_lowveld_botanical_garden",
+    "type": "Spot"
+  },
+  "格拉斯科普峡谷电梯": {
+    "id": "spot_graskop_gorge_lift",
+    "type": "Spot"
+  },
+  "Graskop Gorge Lift": {
+    "id": "spot_graskop_gorge_lift",
+    "type": "Spot"
+  },
+  "哈里煎饼店": {
+    "id": "spot_harries_pancakes",
+    "type": "Spot"
+  },
+  "Harrie's Pancakes": {
+    "id": "spot_harries_pancakes",
+    "type": "Spot"
+  },
+  "Harries Pancakes": {
+    "id": "spot_harries_pancakes",
+    "type": "Spot"
+  },
+  "麦克麦克瀑布": {
+    "id": "spot_mac_mac_falls",
+    "type": "Spot"
+  },
+  "Mac-Mac Falls": {
+    "id": "spot_mac_mac_falls",
+    "type": "Spot"
+  },
+  "Mac Mac Falls": {
+    "id": "spot_mac_mac_falls",
+    "type": "Spot"
+  },
+  "开普斯胡普野马": {
+    "id": "spot_kaapsehoop_wild_horses",
+    "type": "Spot"
+  },
+  "Kaapsehoop Wild Horses": {
+    "id": "spot_kaapsehoop_wild_horses",
+    "type": "Spot"
+  },
+  "野马": {
+    "id": "spot_kaapsehoop_wild_horses",
+    "type": "Spot"
+  },
+  "蓝燕自然保护区": {
+    "id": "spot_blue_swallow_reserve",
+    "type": "Spot"
+  },
+  "Blue Swallow Nature Reserve": {
+    "id": "spot_blue_swallow_reserve",
+    "type": "Spot"
+  },
+  "Blue Swallow Reserve": {
+    "id": "spot_blue_swallow_reserve",
+    "type": "Spot"
+  },
+  "恩库赫鲁野餐点": {
+    "id": "spot_nkuhlu_picnic",
+    "type": "Spot"
+  },
+  "Nkuhlu Picnic Site": {
+    "id": "spot_nkuhlu_picnic",
+    "type": "Spot"
+  },
+  "Nkuhlu": {
+    "id": "spot_nkuhlu_picnic",
+    "type": "Spot"
+  },
+  "阿夫萨尔野餐点": {
+    "id": "spot_afsaal_picnic",
+    "type": "Spot"
+  },
+  "Afsaal Picnic Site": {
+    "id": "spot_afsaal_picnic",
+    "type": "Spot"
+  },
+  "Afsaal": {
+    "id": "spot_afsaal_picnic",
+    "type": "Spot"
+  },
+  "马朱鲁水坑": {
+    "id": "spot_matjulu_waterhole",
+    "type": "Spot"
+  },
+  "Matjulu Waterhole": {
+    "id": "spot_matjulu_waterhole",
+    "type": "Spot"
+  },
+  "姆隆多齐水坝": {
+    "id": "spot_mlondozi_dam",
+    "type": "Spot"
+  },
+  "Mlondozi Dam": {
+    "id": "spot_mlondozi_dam",
+    "type": "Spot"
+  },
+  "恩兰古莱尼水坑": {
+    "id": "spot_nhlanguleni_waterhole",
+    "type": "Spot"
+  },
+  "Nhlanguleni Waterhole": {
+    "id": "spot_nhlanguleni_waterhole",
+    "type": "Spot"
+  },
+  "沃尔胡特步道": {
+    "id": "spot_wolhuter_trail",
+    "type": "Spot"
+  },
+  "Wolhuter Trail": {
+    "id": "spot_wolhuter_trail",
+    "type": "Spot"
+  },
+  "Wolhuter Wilderness Trail": {
+    "id": "spot_wolhuter_trail",
+    "type": "Spot"
+  },
+  "奥利凡茨营地": {
+    "id": "spot_olifants_rest_camp",
+    "type": "Spot"
+  },
+  "Olifants Rest Camp": {
+    "id": "spot_olifants_rest_camp",
+    "type": "Spot"
+  },
+  "Olifants Camp": {
+    "id": "spot_olifants_rest_camp",
+    "type": "Spot"
+  },
+  "恩格尔哈德水坝": {
+    "id": "spot_engelhard_dam",
+    "type": "Spot"
+  },
+  "Engelhard Dam": {
+    "id": "spot_engelhard_dam",
+    "type": "Spot"
+  },
+  "曾泽营地": {
+    "id": "spot_tsendze_camp",
+    "type": "Spot"
+  },
+  "Tsendze Rustic Camp": {
+    "id": "spot_tsendze_camp",
+    "type": "Spot"
+  },
+  "Tsendze": {
+    "id": "spot_tsendze_camp",
+    "type": "Spot"
+  },
+  "穆伊普拉斯野餐点": {
+    "id": "spot_mooiplaas_picnic",
+    "type": "Spot"
+  },
+  "Mooiplaas Picnic Site": {
+    "id": "spot_mooiplaas_picnic",
+    "type": "Spot"
+  },
+  "Mooiplaas": {
+    "id": "spot_mooiplaas_picnic",
+    "type": "Spot"
+  },
+  "河马池": {
+    "id": "spot_hippo_pool_lower_sabie",
+    "type": "Spot"
+  },
+  "Hippo Pool": {
+    "id": "spot_hippo_pool_lower_sabie",
+    "type": "Spot"
+  },
+  "恩瓦提米里水坝": {
+    "id": "spot_nwatimhiri_dam",
+    "type": "Spot"
+  },
+  "N'watimhiri Dam": {
+    "id": "spot_nwatimhiri_dam",
+    "type": "Spot"
+  },
+  "恩赫洛瓦路": {
+    "id": "spot_nhlowa_road",
+    "type": "Spot"
+  },
+  "Nhlowa Road": {
+    "id": "spot_nhlowa_road",
+    "type": "Spot"
+  },
+  "S137": {
+    "id": "spot_nhlowa_road",
+    "type": "Spot"
+  },
+  "埃尔默洛": {
+    "id": "place_ermelo",
+    "type": "Place"
+  },
+  "Ermelo": {
+    "id": "place_ermelo",
+    "type": "Place"
+  },
+  "斯坦德顿": {
+    "id": "place_standerton",
+    "type": "Place"
+  },
+  "Standerton": {
+    "id": "place_standerton",
+    "type": "Place"
+  },
+  "福克斯拉斯特": {
+    "id": "place_volksrust",
+    "type": "Place"
+  },
+  "Volksrust": {
+    "id": "place_volksrust",
+    "type": "Place"
+  },
+  "哈里史密斯": {
+    "id": "place_harrismith",
+    "type": "Place"
+  },
+  "Harrismith": {
+    "id": "place_harrismith",
+    "type": "Place"
+  },
+  "伯利恒": {
+    "id": "place_bethlehem",
+    "type": "Place"
+  },
+  "Bethlehem": {
+    "id": "place_bethlehem",
+    "type": "Place"
+  },
+  "纽卡斯尔": {
+    "id": "place_newcastle",
+    "type": "Place"
+  },
+  "Newcastle": {
+    "id": "place_newcastle",
+    "type": "Place"
+  },
+  "雷迪史密斯": {
+    "id": "place_ladysmith",
+    "type": "Place"
+  },
+  "Ladysmith": {
+    "id": "place_ladysmith",
+    "type": "Place"
+  },
+  "尖顶角洞穴": {
+    "id": "spot_pinnacle_point_caves",
+    "type": "Spot"
+  },
+  "Pinnacle Point Caves": {
+    "id": "spot_pinnacle_point_caves",
+    "type": "Spot"
+  },
+  "Pinnacle Point": {
+    "id": "spot_pinnacle_point_caves",
+    "type": "Spot"
+  },
+  "Point of Human Origins": {
+    "id": "spot_pinnacle_point_caves",
+    "type": "Spot"
+  },
+  "人类起源遗址": {
+    "id": "spot_pinnacle_point_caves",
+    "type": "Spot"
+  },
+  "胡曼斯多普": {
+    "id": "spot_humansdorp",
+    "type": "Spot"
+  },
+  "Humansdorp": {
+    "id": "spot_humansdorp",
+    "type": "Spot"
+  },
+  "罗尼酒馆": {
+    "id": "spot_ronnies_sex_shop",
+    "type": "Spot"
+  },
+  "Ronnie's Sex Shop": {
+    "id": "spot_ronnies_sex_shop",
+    "type": "Spot"
+  },
+  "Ronnie Sex Shop": {
+    "id": "spot_ronnies_sex_shop",
+    "type": "Spot"
+  },
+  "Ronnies": {
+    "id": "spot_ronnies_sex_shop",
+    "type": "Spot"
+  },
+  "克莱因蒙德": {
+    "id": "place_kleinmond",
+    "type": "Place"
+  },
+  "Kleinmond": {
+    "id": "place_kleinmond",
+    "type": "Place"
+  },
+  "克莱因蒙德海滩": {
+    "id": "spot_kleinmond_beach",
+    "type": "Spot"
+  },
+  "Kleinmond Beach": {
+    "id": "spot_kleinmond_beach",
+    "type": "Spot"
+  },
+  "克斯滕伯格树冠步道": {
+    "id": "spot_kirstenbosch_boomslang",
+    "type": "Spot"
+  },
+  "Boomslang": {
+    "id": "spot_kirstenbosch_boomslang",
+    "type": "Spot"
+  },
+  "Kirstenbosch Boomslang": {
+    "id": "spot_kirstenbosch_boomslang",
+    "type": "Spot"
+  },
+  "Canopy Walkway": {
+    "id": "spot_kirstenbosch_boomslang",
+    "type": "Spot"
+  },
+  "伍德斯托克老磨坊": {
+    "id": "spot_woodstock_old_biscuit_mill",
+    "type": "Spot"
+  },
+  "Old Biscuit Mill": {
+    "id": "spot_woodstock_old_biscuit_mill",
+    "type": "Spot"
+  },
+  "Woodstock": {
+    "id": "spot_woodstock_old_biscuit_mill",
+    "type": "Spot"
+  },
+  "Neighbourgoods Market": {
+    "id": "spot_woodstock_old_biscuit_mill",
+    "type": "Spot"
+  },
+  "飞翔荷兰人缆车": {
+    "id": "spot_flying_dutchman_funicular",
+    "type": "Spot"
+  },
+  "Flying Dutchman Funicular": {
+    "id": "spot_flying_dutchman_funicular",
+    "type": "Spot"
+  },
+  "Cape Point Funicular": {
+    "id": "spot_flying_dutchman_funicular",
+    "type": "Spot"
+  },
+  "普拉特克利普峡谷步道": {
+    "id": "spot_platteklip_gorge",
+    "type": "Spot"
+  },
+  "Platteklip Gorge": {
+    "id": "spot_platteklip_gorge",
+    "type": "Spot"
+  },
+  "Platteklip": {
+    "id": "spot_platteklip_gorge",
+    "type": "Spot"
+  },
+  "朗斯堡": {
+    "id": "place_laingsburg",
+    "type": "Place"
+  },
+  "Laingsburg": {
+    "id": "place_laingsburg",
+    "type": "Place"
+  },
+  "科尔斯伯格山丘": {
+    "id": "spot_colesberg_koppie",
+    "type": "Spot"
+  },
+  "Colesberg Koppie": {
+    "id": "spot_colesberg_koppie",
+    "type": "Spot"
+  },
+  "朗斯堡洪水纪念碑": {
+    "id": "spot_laingsburg_flood_memorial",
+    "type": "Spot"
+  },
+  "Laingsburg Flood Memorial": {
+    "id": "spot_laingsburg_flood_memorial",
+    "type": "Spot"
+  }
+}

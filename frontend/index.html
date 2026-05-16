@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>南非旅游图谱 - 数据管理</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="lib/element-plus.css">
+  <script src="lib/vue.global.prod.js"></script>
+  <script src="lib/element-plus.min.js"></script>
+  <script src="lib/axios.min.js"></script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Helvetica Neue', Helvetica, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif; background: #f5f7fa; }
+    .app-container { min-height: 100vh; }
+    .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px 40px; display: flex; justify-content: space-between; align-items: center; }
+    .header h1 { font-size: 24px; font-weight: 600; }
+    .header .subtitle { font-size: 14px; opacity: 0.8; margin-top: 4px; }
+    .main-content { padding: 20px 40px; }
+    .stats-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-bottom: 24px; }
+    .stat-card { background: white; border-radius: 12px; padding: 24px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); transition: transform 0.2s; }
+    .stat-card:hover { transform: translateY(-2px); }
+    .stat-card .label { font-size: 14px; color: #909399; margin-bottom: 8px; }
+    .stat-card .value { font-size: 32px; font-weight: 700; }
+    .stat-card.places .value { color: #409eff; }
+    .stat-card.spots .value { color: #67c23a; }
+    .stat-card.waypoints .value { color: #e6a23c; }
+    .stat-card.roads .value { color: #f56c6c; }
+    .content-card { background: white; border-radius: 12px; padding: 24px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); margin-bottom: 24px; }
+    .card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+    .card-header h2 { font-size: 18px; font-weight: 600; color: #303133; }
+    .search-bar { display: flex; gap: 12px; margin-bottom: 20px; }
+    .search-bar .el-input { width: 300px; }
+    .table-container { overflow-x: auto; }
+    .el-table { border-radius: 8px; }
+    .el-button--primary { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border: none; }
+    .el-button--primary:hover { opacity: 0.9; }
+    .dialog-footer { display: flex; justify-content: flex-end; gap: 12px; }
+    .tag-list { display: flex; flex-wrap: wrap; gap: 4px; }
+    .form-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .form-row.full { grid-template-columns: 1fr; }
+    .el-tag { margin: 2px; }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <div class="app-container">
+      <!-- 头部 -->
+      <div class="header">
+        <div>
+          <h1>南非旅游图谱</h1>
+          <div class="subtitle">数据管理后台</div>
+        </div>
+        <el-button type="primary" @click="refreshData" :loading="loading">
+          刷新数据
+        </el-button>
+      </div>
+
+      <div class="main-content">
+        <!-- 统计卡片 -->
+        <div class="stats-cards">
+          <div class="stat-card places">
+            <div class="label">城镇数量</div>
+            <div class="value">{{ places.length }}</div>
+          </div>
+          <div class="stat-card spots">
+            <div class="label">景点数量</div>
+            <div class="value">{{ spots.length }}</div>
+          </div>
+          <div class="stat-card waypoints">
+            <div class="label">垭口/路标</div>
+            <div class="value">{{ waypoints.length }}</div>
+          </div>
+          <div class="stat-card roads">
+            <div class="label">道路数量</div>
+            <div class="value">{{ roads.length }}</div>
+          </div>
+        </div>
+
+        <!-- 标签页 -->
+        <el-tabs v-model="activeTab" type="border-card">
+          <!-- 城镇管理 -->
+          <el-tab-pane label="城镇管理" name="places">
+            <div class="content-card">
+              <div class="card-header">
+                <h2>城镇列表</h2>
+                <el-button type="primary" @click="openDialog('place')">新增城镇</el-button>
+              </div>
+              <div class="search-bar">
+                <el-input v-model="placesSearchQuery" placeholder="搜索城镇名称..." clearable>
+                  <template #append>
+                    <el-button @click="searchPlaces">搜索</el-button>
+                  </template>
+                </el-input>
+              </div>
+              <div class="table-container">
+                <el-table :data="filteredPlaces" stripe>
+                  <el-table-column prop="id" label="ID" width="140">
+                    <template #default="{ row }">{{ row.id }}</template>
+                  </el-table-column>
+                  <el-table-column prop="name" label="名称" width="80">
+                    <template #default="{ row }">{{ row.name }}</template>
+                  </el-table-column>
+                  <el-table-column prop="level" label="级别" width="80">
+                    <template #default="{ row }">{{ row.level }}</template>
+                  </el-table-column>
+                  <el-table-column prop="avg_altitude" label="海拔(m)" width="90">
+                    <template #default="{ row }">{{ row.avg_altitude }}</template>
+                  </el-table-column>
+                  <el-table-column prop="altitude_risk" label="风险等级" width="90">
+                    <template #default="{ row }">
+                      <el-tag :type="getRiskType(row.altitude_risk)">{{ row.altitude_risk }}</el-tag>
+                    </template>
+                  </el-table-column>
+                  <el-table-column label="设施" width="180">
+                    <template #default="{ row }">
+                      <el-tag v-if="row.has_accommodation" type="success" size="small">住宿</el-tag>
+                      <el-tag v-if="row.has_fuel" type="warning" size="small">加油</el-tag>
+                      <el-tag v-if="row.has_hospital" type="danger" size="small">医疗</el-tag>
+                    </template>
+                  </el-table-column>
+                  <el-table-column prop="lat" label="纬度" width="80">
+                    <template #default="{ row }">{{ row.lat }}</template>
+                  </el-table-column>
+                  <el-table-column prop="lng" label="经度" width="80">
+                    <template #default="{ row }">{{ row.lng }}</template>
+                  </el-table-column>
+                  <el-table-column label="操作" width="140">
+                    <template #default="{ row }">
+                      <el-button size="small" @click="editItem('place', row)">编辑</el-button>
+                      <el-button size="small" type="danger" @click="deleteItem('place', row.id)">删除</el-button>
+                    </template>
+                  </el-table-column>
+                </el-table>
+              </div>
+            </div>
+          </el-tab-pane>
+
+          <!-- 景点管理 -->
+          <el-tab-pane label="景点管理" name="spots">
+            <div class="content-card">
+              <div class="card-header">
+                <h2>景点列表</h2>
+                <el-button type="primary" @click="openDialog('spot')">新增景点</el-button>
+              </div>
+              <div class="search-bar">
+                <el-input v-model="spotsSearchQuery" placeholder="搜索景点名称..." clearable>
+                  <template #append>
+                    <el-button @click="searchSpots">搜索</el-button>
+                  </template>
+                </el-input>
+              </div>
+              <div class="table-container">
+                <el-table :data="filteredSpots" stripe>
+                  <el-table-column prop="id" label="ID" width="140">
+                    <template #default="{ row }">{{ row.id }}</template>
+                  </el-table-column>
+                  <el-table-column prop="name" label="名称" width="100">
+                    <template #default="{ row }">{{ row.name }}</template>
+                  </el-table-column>
+                  <el-table-column label="类型" width="180">
+                    <template #default="{ row }">
+                      <div class="tag-list">
+                        <el-tag v-for="cat in row.category" :key="cat" size="small">{{ cat }}</el-tag>
+                      </div>
+                    </template>
+                  </el-table-column>
+                  <el-table-column prop="altitude" label="海拔(m)" width="80">
+                    <template #default="{ row }">{{ row.altitude }}</template>
+                  </el-table-column>
+                  <el-table-column prop="altitude_risk" label="风险等级" width="90">
+                    <template #default="{ row }">
+                      <el-tag :type="getRiskType(row.altitude_risk)">{{ row.altitude_risk }}</el-tag>
+                    </template>
+                  </el-table-column>
+                  <el-table-column prop="scenic_score" label="风景评分" width="140">
+                    <template #default="{ row }">
+                      <el-rate :model-value="row.scenic_score" disabled :max="10" />
+                    </template>
+                  </el-table-column>
+                  <el-table-column prop="visit_hours" label="游玩时长(h)" width="100">
+                    <template #default="{ row }">{{ row.visit_hours }}</template>
+                  </el-table-column>
+                  <el-table-column prop="ticket_price" label="门票(元)" width="80">
+                    <template #default="{ row }">{{ row.ticket_price }}</template>
+                  </el-table-column>
+                  <el-table-column prop="best_season" label="最佳季节" width="90">
+                    <template #default="{ row }">{{ row.best_season }}</template>
+                  </el-table-column>
+                  <el-table-column prop="access_difficulty" label="难度" width="70">
+                    <template #default="{ row }">{{ row.access_difficulty }}</template>
+                  </el-table-column>
+                  <el-table-column prop="near_place" label="归属地" width="90">
+                    <template #default="{ row }">{{ row.near_place }}</template>
+                  </el-table-column>
+                  <el-table-column label="操作" width="140">
+                    <template #default="{ row }">
+                      <el-button size="small" @click="editItem('spot', row)">编辑</el-button>
+                      <el-button size="small" type="danger" @click="deleteItem('spot', row.id)">删除</el-button>
+                    </template>
+                  </el-table-column>
+                </el-table>
+              </div>
+            </div>
+          </el-tab-pane>
+
+          <!-- 垭口管理 -->
+          <el-tab-pane label="垭口/路标" name="waypoints">
+            <div class="content-card">
+              <div class="card-header">
+                <h2>垭口/路标列表</h2>
+                <el-button type="primary" @click="openDialog('waypoint')">新增垭口</el-button>
+              </div>
+              <div class="table-container">
+                <el-table :data="waypoints" stripe>
+                  <el-table-column prop="id" label="ID" width="160">
+                    <template #default="{ row }">{{ row.id }}</template>
+                  </el-table-column>
+                  <el-table-column prop="name" label="名称" width="100">
+                    <template #default="{ row }">{{ row.name }}</template>
+                  </el-table-column>
+                  <el-table-column prop="type" label="类型" width="80">
+                    <template #default="{ row }">{{ row.type }}</template>
+                  </el-table-column>
+                  <el-table-column prop="altitude" label="海拔(m)" width="90">
+                    <template #default="{ row }">{{ row.altitude }}</template>
+                  </el-table-column>
+                  <el-table-column prop="altitude_risk" label="风险等级" width="90">
+                    <template #default="{ row }">
+                      <el-tag :type="getRiskType(row.altitude_risk)">{{ row.altitude_risk }}</el-tag>
+                    </template>
+                  </el-table-column>
+                  <el-table-column prop="road_condition" label="路况" width="80">
+                    <template #default="{ row }">{{ row.road_condition }}</template>
+                  </el-table-column>
+                  <el-table-column label="禁行月份" width="180">
+                    <template #default="{ row }">
+                      <div class="tag-list">
+                        <el-tag v-for="m in row.season_restriction" :key="m" type="danger" size="small">{{ m }}月</el-tag>
+                        <span v-if="!row.season_restriction || row.season_restriction.length === 0">全年通行</span>
+                      </div>
+                    </template>
+                  </el-table-column>
+                  <el-table-column label="操作" width="140">
+                    <template #default="{ row }">
+                      <el-button size="small" @click="editItem('waypoint', row)">编辑</el-button>
+                      <el-button size="small" type="danger" @click="deleteItem('waypoint', row.id)">删除</el-button>
+                    </template>
+                  </el-table-column>
+                </el-table>
+              </div>
+            </div>
+          </el-tab-pane>
+
+          <!-- 道路管理 -->
+          <el-tab-pane label="道路管理" name="roads">
+            <div class="content-card">
+              <div class="card-header">
+                <h2>道路列表</h2>
+                <el-button type="primary" @click="openDialog('road')">新增道路</el-button>
+              </div>
+              <div class="search-bar">
+                <el-input v-model="roadsSearchQuery" placeholder="搜索道路ID或名称..." clearable>
+                  <template #append>
+                    <el-button @click="searchRoads">搜索</el-button>
+                  </template>
+                </el-input>
+              </div>
+              <div class="table-container">
+                <el-table :data="filteredRoads" stripe>
+                  <el-table-column prop="id" label="ID" width="200">
+                    <template #default="{ row }">{{ row.id }}</template>
+                  </el-table-column>
+                  <el-table-column prop="from_id" label="起点" width="140">
+                    <template #default="{ row }">{{ resolveNodeName(row.from_id) }}</template>
+                  </el-table-column>
+                  <el-table-column prop="to_id" label="终点" width="140">
+                    <template #default="{ row }">{{ resolveNodeName(row.to_id) }}</template>
+                  </el-table-column>
+                  <el-table-column prop="grade" label="道路等级" width="90">
+                    <template #default="{ row }">{{ row.grade }}</template>
+                  </el-table-column>
+                  <el-table-column prop="distance_km" label="距离(km)" width="90">
+                    <template #default="{ row }">{{ row.distance_km }}</template>
+                  </el-table-column>
+                  <el-table-column prop="duration_hr" label="时间(h)" width="90">
+                    <template #default="{ row }">{{ row.duration_hr }}</template>
+                  </el-table-column>
+                  <el-table-column prop="scenic_score" label="风景评分" width="90">
+                    <template #default="{ row }">{{ row.scenic_score }}</template>
+                  </el-table-column>
+                  <el-table-column label="类型" width="70">
+                    <template #default="{ row }">
+                      <el-tag :type="row.is_branch ? 'warning' : 'success'" size="small">
+                        {{ row.is_branch ? '支路' : '主干' }}
+                      </el-tag>
+                    </template>
+                  </el-table-column>
+                  <el-table-column label="通行月份" width="120">
+                    <template #default="{ row }">
+                      <el-tag v-if="row.season_open && row.season_open.length === 12" type="success" size="small">全年</el-tag>
+                      <span v-else>{{ row.season_open ? row.season_open.join(',') : '' }}</span>
+                    </template>
+                  </el-table-column>
+                  <el-table-column label="操作" width="140">
+                    <template #default="{ row }">
+                      <el-button size="small" @click="editItem('road', row)">编辑</el-button>
+                      <el-button size="small" type="danger" @click="deleteItem('road', row.id)">删除</el-button>
+                    </template>
+                  </el-table-column>
+                </el-table>
+              </div>
+            </div>
+          </el-tab-pane>
+        </el-tabs>
+      </div>
+
+      <!-- 编辑/新增对话框 -->
+      <el-dialog v-model="dialogVisible" :title="dialogTitle" width="700px">
+        <!-- 城镇表单 -->
+        <template v-if="dialogType === 'place'">
+          <div class="form-row">
+            <el-form-item label="ID">
+              <el-input v-model="formData.id" :disabled="isEdit" />
+            </el-form-item>
+            <el-form-item label="名称">
+              <el-input v-model="formData.name" />
+            </el-form-item>
+          </div>
+          <div class="form-row">
+            <el-form-item label="级别">
+              <el-select v-model="formData.level">
+                <el-option label="省会" value="省会" />
+                <el-option label="地级市" value="地级市" />
+                <el-option label="县城" value="县城" />
+                <el-option label="乡镇" value="乡镇" />
+                <el-option label="村落" value="村落" />
+              </el-select>
+            </el-form-item>
+            <el-form-item label="海拔(m)">
+              <el-input-number v-model="formData.avg_altitude" :min="0" :max="10000" />
+            </el-form-item>
+          </div>
+          <div class="form-row">
+            <el-form-item label="风险等级">
+              <el-select v-model="formData.altitude_risk">
+                <el-option label="低" value="低" />
+                <el-option label="中" value="中" />
+                <el-option label="高" value="高" />
+                <el-option label="极高" value="极高" />
+              </el-select>
+            </el-form-item>
+            <el-form-item label="设施">
+              <el-checkbox v-model="formData.has_accommodation">住宿</el-checkbox>
+              <el-checkbox v-model="formData.has_fuel">加油站</el-checkbox>
+              <el-checkbox v-model="formData.has_hospital">医疗</el-checkbox>
+            </el-form-item>
+          </div>
+          <div class="form-row">
+            <el-form-item label="纬度">
+              <el-input-number v-model="formData.lat" :precision="4" :step="0.01" />
+            </el-form-item>
+            <el-form-item label="经度">
+              <el-input-number v-model="formData.lng" :precision="4" :step="0.01" />
+            </el-form-item>
+          </div>
+        </template>
+
+        <!-- 景点表单 -->
+        <template v-if="dialogType === 'spot'">
+          <div class="form-row">
+            <el-form-item label="ID">
+              <el-input v-model="formData.id" :disabled="isEdit" />
+            </el-form-item>
+            <el-form-item label="名称">
+              <el-input v-model="formData.name" />
+            </el-form-item>
+          </div>
+          <div class="form-row full">
+            <el-form-item label="类型">
+              <el-select v-model="formData.category" multiple>
+                <el-option v-for="cat in spotCategories" :key="cat" :label="cat" :value="cat" />
+              </el-select>
+            </el-form-item>
+          </div>
+          <div class="form-row">
+            <el-form-item label="海拔(m)">
+              <el-input-number v-model="formData.altitude" :min="0" :max="10000" />
+            </el-form-item>
+            <el-form-item label="风险等级">
+              <el-select v-model="formData.altitude_risk">
+                <el-option label="低" value="低" />
+                <el-option label="中" value="中" />
+                <el-option label="高" value="高" />
+                <el-option label="极高" value="极高" />
+              </el-select>
+            </el-form-item>
+          </div>
+          <div class="form-row">
+            <el-form-item label="风景评分">
+              <el-input-number v-model="formData.scenic_score" :min="1" :max="10" />
+            </el-form-item>
+            <el-form-item label="游玩时长(h)">
+              <el-input-number v-model="formData.visit_hours" :min="0.5" :max="24" :step="0.5" />
+            </el-form-item>
+          </div>
+          <div class="form-row">
+            <el-form-item label="门票(元)">
+              <el-input-number v-model="formData.ticket_price" :min="0" />
+            </el-form-item>
+            <el-form-item label="难度">
+              <el-select v-model="formData.access_difficulty">
+                <el-option label="轻松" value="轻松" />
+                <el-option label="一般" value="一般" />
+                <el-option label="较难" value="较难" />
+                <el-option label="极限" value="极限" />
+              </el-select>
+            </el-form-item>
+          </div>
+          <div class="form-row">
+            <el-form-item label="最佳季节">
+              <el-input v-model="formData.best_season" />
+            </el-form-item>
+            <el-form-item label="归属地">
+              <el-select v-model="formData.near_place" filterable>
+                <el-option v-for="p in places" :key="p.id" :label="p.name" :value="p.id" />
+              </el-select>
+            </el-form-item>
+          </div>
+          <div class="form-row">
+            <el-form-item label="纬度">
+              <el-input-number v-model="formData.lat" :precision="4" :step="0.01" />
+            </el-form-item>
+            <el-form-item label="经度">
+              <el-input-number v-model="formData.lng" :precision="4" :step="0.01" />
+            </el-form-item>
+          </div>
+        </template>
+
+        <!-- 垭口表单 -->
+        <template v-if="dialogType === 'waypoint'">
+          <div class="form-row">
+            <el-form-item label="ID">
+              <el-input v-model="formData.id" :disabled="isEdit" />
+            </el-form-item>
+            <el-form-item label="名称">
+              <el-input v-model="formData.name" />
+            </el-form-item>
+          </div>
+          <div class="form-row">
+            <el-form-item label="类型">
+              <el-select v-model="formData.type">
+                <el-option label="垭口" value="垭口" />
+                <el-option label="隧道" value="隧道" />
+                <el-option label="大桥" value="大桥" />
+                <el-option label="观景台" value="观景台" />
+                <el-option label="岔路口" value="岔路口" />
+              </el-select>
+            </el-form-item>
+            <el-form-item label="海拔(m)">
+              <el-input-number v-model="formData.altitude" :min="0" :max="10000" />
+            </el-form-item>
+          </div>
+          <div class="form-row">
+            <el-form-item label="风险等级">
+              <el-select v-model="formData.altitude_risk">
+                <el-option label="低" value="低" />
+                <el-option label="中" value="中" />
+                <el-option label="高" value="高" />
+                <el-option label="极高" value="极高" />
+              </el-select>
+            </el-form-item>
+            <el-form-item label="路况">
+              <el-select v-model="formData.road_condition">
+                <el-option label="良好" value="良好" />
+                <el-option label="一般" value="一般" />
+                <el-option label="较差" value="较差" />
+                <el-option label="越野" value="越野" />
+              </el-select>
+            </el-form-item>
+          </div>
+          <div class="form-row">
+            <el-form-item label="禁行月份">
+              <el-select v-model="formData.season_restriction" multiple>
+                <el-option v-for="m in 12" :key="m" :label="m + '月'" :value="m" />
+              </el-select>
+            </el-form-item>
+          </div>
+          <div class="form-row">
+            <el-form-item label="纬度">
+              <el-input-number v-model="formData.lat" :precision="4" :step="0.01" />
+            </el-form-item>
+            <el-form-item label="经度">
+              <el-input-number v-model="formData.lng" :precision="4" :step="0.01" />
+            </el-form-item>
+          </div>
+        </template>
+
+        <!-- 道路表单 -->
+        <template v-if="dialogType === 'road'">
+          <div class="form-row full">
+            <el-form-item label="ID">
+              <el-input v-model="formData.id" :disabled="isEdit" />
+            </el-form-item>
+          </div>
+          <div class="form-row">
+            <el-form-item label="起点">
+              <el-select v-model="formData.from_id" filterable>
+                <el-option-group label="城镇">
+                  <el-option v-for="p in places" :key="p.id" :label="p.name" :value="p.id" />
+                </el-option-group>
+                <el-option-group label="景点">
+                  <el-option v-for="s in spots" :key="s.id" :label="s.name" :value="s.id" />
+                </el-option-group>
+                <el-option-group label="垭口">
+                  <el-option v-for="w in waypoints" :key="w.id" :label="w.name" :value="w.id" />
+                </el-option-group>
+              </el-select>
+            </el-form-item>
+            <el-form-item label="终点">
+              <el-select v-model="formData.to_id" filterable>
+                <el-option-group label="城镇">
+                  <el-option v-for="p in places" :key="p.id" :label="p.name" :value="p.id" />
+                </el-option-group>
+                <el-option-group label="景点">
+                  <el-option v-for="s in spots" :key="s.id" :label="s.name" :value="s.id" />
+                </el-option-group>
+                <el-option-group label="垭口">
+                  <el-option v-for="w in waypoints" :key="w.id" :label="w.name" :value="w.id" />
+                </el-option-group>
+              </el-select>
+            </el-form-item>
+          </div>
+          <div class="form-row">
+            <el-form-item label="道路等级">
+              <el-select v-model="formData.grade">
+                <el-option label="高速" value="高速" />
+                <el-option label="国省道" value="国省道" />
+                <el-option label="县乡道" value="县乡道" />
+                <el-option label="小路" value="小路" />
+              </el-select>
+            </el-form-item>
+            <el-form-item label="类型">
+              <el-radio-group v-model="formData.is_branch">
+                <el-radio :value="false">主干路</el-radio>
+                <el-radio :value="true">支路</el-radio>
+              </el-radio-group>
+            </el-form-item>
+          </div>
+          <div class="form-row">
+            <el-form-item label="距离(km)">
+              <el-input-number v-model="formData.distance_km" :min="0" :step="1" />
+            </el-form-item>
+            <el-form-item label="时间(h)">
+              <el-input-number v-model="formData.duration_hr" :min="0" :step="0.1" />
+            </el-form-item>
+          </div>
+          <div class="form-row">
+            <el-form-item label="风景评分">
+              <el-input-number v-model="formData.scenic_score" :min="1" :max="10" />
+            </el-form-item>
+            <el-form-item label="通行月份">
+              <el-select v-model="formData.season_open" multiple>
+                <el-option v-for="m in 12" :key="m" :label="m + '月'" :value="m" />
+              </el-select>
+            </el-form-item>
+          </div>
+        </template>
+
+        <template #footer>
+          <div class="dialog-footer">
+            <el-button @click="dialogVisible = false">取消</el-button>
+            <el-button type="primary" @click="saveItem" :loading="saving">保存</el-button>
+          </div>
+        </template>
+      </el-dialog>
+    </div>
+  </div>
+
+  <script>
+    const { createApp, ref, computed, onMounted } = Vue;
+
+    const app = createApp({
+      setup() {
+        const API_BASE = `${window.location.origin}/api`;
+        const loading = ref(false);
+        const saving = ref(false);
+        const activeTab = ref('places');
+        const placesSearchQuery = ref('');
+        const spotsSearchQuery = ref('');
+        const roadsSearchQuery = ref('');
+
+        // 数据
+        const places = ref([]);
+        const spots = ref([]);
+        const waypoints = ref([]);
+        const roads = ref([]);
+
+        // 对话框
+        const dialogVisible = ref(false);
+        const dialogType = ref('');
+        const isEdit = ref(false);
+        const formData = ref({});
+
+        // 景点类型选项
+        const spotCategories = [
+          '雪山', '草原', '湖泊', '峡谷', '森林', '温泉', '花海',
+          '冰川', '河流', '古镇', '寺庙', '碉楼', '牧场', '观景台',
+          '湿地', '石林', '野生动物', '星空营地'
+        ];
+
+        // 计算属性
+        const dialogTitle = computed(() => {
+          const typeNames = { place: '城镇', spot: '景点', waypoint: '垭口', road: '道路' };
+          return `${isEdit.value ? '编辑' : '新增'}${typeNames[dialogType.value] || ''}`;
+        });
+
+        const filteredPlaces = computed(() => {
+          if (!placesSearchQuery.value) return places.value;
+          const q = placesSearchQuery.value.toLowerCase();
+          return places.value.filter(p =>
+            p.name.toLowerCase().includes(q) || p.id.toLowerCase().includes(q)
+          );
+        });
+
+        const filteredSpots = computed(() => {
+          if (!spotsSearchQuery.value) return spots.value;
+          const q = spotsSearchQuery.value.toLowerCase();
+          return spots.value.filter(s =>
+            s.name.toLowerCase().includes(q) ||
+            s.id.toLowerCase().includes(q) ||
+            s.category.some(c => c.includes(q))
+          );
+        });
+
+        const placeNodeMap = computed(() => {
+          const map = {};
+          places.value.forEach(p => { map[p.id] = p.name; });
+          spots.value.forEach(s => { map[s.id] = s.name; });
+          waypoints.value.forEach(w => { map[w.id] = w.name; });
+          return map;
+        });
+
+        function resolveNodeName(id) {
+          return placeNodeMap.value[id] || id;
+        }
+
+        const filteredRoads = computed(() => {
+          const q = placesSearchQuery.value || spotsSearchQuery.value || roadsSearchQuery.value || '';
+          if (!q) return roads.value;
+          const query = q.toLowerCase();
+          return roads.value.filter(r =>
+            r.id.toLowerCase().includes(query) ||
+            r.from_id.toLowerCase().includes(query) ||
+            r.to_id.toLowerCase().includes(query) ||
+            resolveNodeName(r.from_id).toLowerCase().includes(query) ||
+            resolveNodeName(r.to_id).toLowerCase().includes(query)
+          );
+        });
+
+        // 加载数据
+        async function loadData() {
+          loading.value = true;
+          try {
+            const [p, s, w, r] = await Promise.all([
+              axios.get(`${API_BASE}/places`),
+              axios.get(`${API_BASE}/spots`),
+              axios.get(`${API_BASE}/waypoints`),
+              axios.get(`${API_BASE}/roads`)
+            ]);
+            places.value = p.data;
+            spots.value = s.data;
+            waypoints.value = w.data;
+            roads.value = r.data;
+          } catch (err) {
+            ElementPlus.ElMessage.error('加载数据失败: ' + err.message);
+          }
+          loading.value = false;
+        }
+
+        async function refreshData() {
+          await loadData();
+          ElementPlus.ElMessage.success('数据已刷新');
+        }
+
+        // 打开对话框
+        function openDialog(type) {
+          dialogType.value = type;
+          isEdit.value = false;
+          formData.value = getDefaultFormData(type);
+          dialogVisible.value = true;
+        }
+
+        function editItem(type, row) {
+          dialogType.value = type;
+          isEdit.value = true;
+          formData.value = { ...row };
+          dialogVisible.value = true;
+        }
+
+        function getDefaultFormData(type) {
+          switch (type) {
+            case 'place':
+              return { id: '', name: '', level: '县城', avg_altitude: 0, altitude_risk: '低', has_accommodation: true, has_fuel: true, has_hospital: false, lat: 0, lng: 0 };
+            case 'spot':
+              return { id: '', name: '', category: [], altitude: 0, altitude_risk: '低', scenic_score: 5, visit_hours: 2, ticket_price: 0, best_season: '', access_difficulty: '一般', near_place: '', lat: 0, lng: 0 };
+            case 'waypoint':
+              return { id: '', name: '', type: '垭口', altitude: 0, altitude_risk: '低', road_condition: '一般', season_restriction: [], lat: 0, lng: 0 };
+            case 'road':
+              return { id: '', from_id: '', to_id: '', grade: '国省道', distance_km: 0, duration_hr: 0, scenic_score: 5, is_branch: false, season_open: [1,2,3,4,5,6,7,8,9,10,11,12] };
+            default:
+              return {};
+          }
+        }
+
+        // 保存
+        async function saveItem() {
+          saving.value = true;
+          try {
+            const type = dialogType.value;
+            const endpoint = `${API_BASE}/${type}s`;
+
+            if (isEdit.value) {
+              await axios.put(`${endpoint}/${formData.value.id}`, formData.value);
+              ElementPlus.ElMessage.success('更新成功');
+            } else {
+              await axios.post(endpoint, formData.value);
+              ElementPlus.ElMessage.success('创建成功');
+            }
+
+            dialogVisible.value = false;
+            await loadData();
+          } catch (err) {
+            ElementPlus.ElMessage.error('保存失败: ' + (err.response?.data?.detail || err.message));
+          }
+          saving.value = false;
+        }
+
+        // 删除
+        async function deleteItem(type, id) {
+          try {
+            await ElementPlus.ElMessageBox.confirm('确定要删除吗？', '确认删除', { type: 'warning' });
+            const endpoint = `${API_BASE}/${type}s`;
+            await axios.delete(`${endpoint}/${id}`);
+            ElementPlus.ElMessage.success('删除成功');
+            await loadData();
+          } catch (err) {
+            if (err !== 'cancel') {
+              ElementPlus.ElMessage.error('删除失败: ' + err.message);
+            }
+          }
+        }
+
+        // 搜索
+        function searchPlaces() { /* computed自动处理 */ }
+        function searchSpots() { /* computed自动处理 */ }
+        function searchRoads() { /* computed自动处理 */ }
+
+        // 工具函数
+        function getRiskType(risk) {
+          const types = { '低': 'success', '中': 'warning', '高': 'danger', '极高': 'danger' };
+          return types[risk] || 'info';
+        }
+
+        onMounted(loadData);
+
+        return {
+          loading, saving, activeTab,
+          placesSearchQuery, spotsSearchQuery, roadsSearchQuery,
+          places, spots, waypoints, roads,
+          dialogVisible, dialogType, isEdit, formData, dialogTitle,
+          filteredPlaces, filteredSpots, filteredRoads,
+          spotCategories,
+          resolveNodeName,
+          refreshData, openDialog, editItem, saveItem, deleteItem,
+          searchPlaces, searchSpots, searchRoads,
+          getRiskType
+        };
+      }
+    });
+
+    app.use(ElementPlus);
+    app.mount('#app');
+  </script>
+</body>
+</html>

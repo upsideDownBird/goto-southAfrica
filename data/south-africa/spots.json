@@ -1,0 +1,3731 @@
+[
+  {
+    "id": "spot_kruger_national_park",
+    "name": "克鲁格国家公园",
+    "name_en": "Kruger National Park",
+    "category": [
+      "野生动物",
+      "Safari",
+      "国家公园"
+    ],
+    "scenic_score": 10,
+    "visit_hours": 48.0,
+    "ticket_price": 440,
+    "ticket_currency": "ZAR",
+    "best_season": "5-9月(旱季，动物聚集水源)",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -24.0128,
+    "lng": 31.4846,
+    "notes": "南非最大国家公园，五大兽(狮子、豹、大象、犀牛、水牛)栖息地"
+  },
+  {
+    "id": "spot_paul_kruger_gate",
+    "name": "保罗·克鲁格大门",
+    "name_en": "Paul Kruger Gate",
+    "category": [
+      "国家公园"
+    ],
+    "scenic_score": 6,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -24.9833,
+    "lng": 31.55,
+    "notes": "克鲁格国家公园主要入口之一"
+  },
+  {
+    "id": "spot_sabie_river",
+    "name": "萨比河",
+    "name_en": "Sabie River",
+    "category": [
+      "野生动物",
+      "Safari"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 3.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -24.98,
+    "lng": 31.58,
+    "notes": "克鲁格南部主要河流，动物聚集饮水地"
+  },
+  {
+    "id": "spot_lake_panic",
+    "name": "Panic湖",
+    "name_en": "Lake Panic",
+    "category": [
+      "野生动物",
+      "观景台"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -24.99,
+    "lng": 31.57,
+    "notes": "Skukuza附近隐蔽观鸟点"
+  },
+  {
+    "id": "spot_olifants_river",
+    "name": "奥利凡茨河观景点",
+    "name_en": "Olifants River Viewpoint",
+    "category": [
+      "观景台",
+      "野生动物"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_phalaborwa",
+    "lat": -23.95,
+    "lng": 31.55,
+    "notes": "克鲁格中部最佳河谷观景点"
+  },
+  {
+    "id": "spot_elephant_museum",
+    "name": "大象博物馆",
+    "name_en": "Elephant Museum at Letaba",
+    "category": [
+      "历史遗迹"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_phalaborwa",
+    "lat": -23.85,
+    "lng": 31.5667,
+    "notes": "Letaba营地内，展示克鲁格大象历史和巨型象牙"
+  },
+  {
+    "id": "spot_table_mountain",
+    "name": "桌山",
+    "name_en": "Table Mountain",
+    "category": [
+      "山脉",
+      "徒步",
+      "观景台"
+    ],
+    "scenic_score": 10,
+    "visit_hours": 5.0,
+    "ticket_price": 380,
+    "ticket_currency": "ZAR",
+    "best_season": "全年(避开大风天)",
+    "access_difficulty": "一般",
+    "near_place": "place_capetown",
+    "lat": -33.9625,
+    "lng": 18.4038,
+    "notes": "世界新七大自然奇观之一，可徒步或缆车上山"
+  },
+  {
+    "id": "spot_cape_of_good_hope",
+    "name": "好望角",
+    "name_en": "Cape of Good Hope",
+    "category": [
+      "海岸",
+      "国家公园"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 4.0,
+    "ticket_price": 360,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_capetown",
+    "lat": -34.3568,
+    "lng": 18.4738,
+    "notes": "非洲大陆最西南端，好望角自然保护区核心景点"
+  },
+  {
+    "id": "spot_boulders_beach",
+    "name": "企鹅滩",
+    "name_en": "Boulders Beach",
+    "category": [
+      "野生动物",
+      "沙滩"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 2.0,
+    "ticket_price": 176,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_capetown",
+    "lat": -34.1969,
+    "lng": 18.4511,
+    "notes": "非洲企鹅栖息地，可近距离观察企鹅"
+  },
+  {
+    "id": "spot_chapmans_peak",
+    "name": "查普曼峰公路",
+    "name_en": "Chapman's Peak Drive",
+    "category": [
+      "海岸",
+      "观景台"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 1.5,
+    "ticket_price": 65,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_capetown",
+    "lat": -34.088,
+    "lng": 18.3596,
+    "notes": "世界最美海岸公路之一，114个弯道"
+  },
+  {
+    "id": "spot_lions_head",
+    "name": "狮头山",
+    "name_en": "Lion's Head",
+    "category": [
+      "山脉",
+      "徒步"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 2.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "一般",
+    "near_place": "place_capetown",
+    "lat": -33.9347,
+    "lng": 18.3865,
+    "notes": "开普敦最佳日落徒步点，360度城市全景"
+  },
+  {
+    "id": "spot_signal_hill",
+    "name": "信号山",
+    "name_en": "Signal Hill",
+    "category": [
+      "山脉",
+      "徒步",
+      "观景台"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_capetown",
+    "lat": -33.9177,
+    "lng": 18.3871,
+    "notes": "轻徒步，可看桌山和开普敦全景，适合日落"
+  },
+  {
+    "id": "spot_v_and_a_waterfront",
+    "name": "V&A 海滨",
+    "name_en": "V&A Waterfront",
+    "category": [
+      "历史遗迹",
+      "观景台"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 3.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_capetown",
+    "lat": -33.9035,
+    "lng": 18.4213,
+    "notes": "开普敦主要商业区，罗本岛乘船出发点"
+  },
+  {
+    "id": "spot_camps_bay",
+    "name": "坎普斯湾",
+    "name_en": "Camps Bay",
+    "category": [
+      "沙滩",
+      "海岸"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_capetown",
+    "lat": -33.95,
+    "lng": 18.3778,
+    "notes": "开普敦最美海滩，背靠十二门徒峰"
+  },
+  {
+    "id": "spot_robben_island",
+    "name": "罗本岛",
+    "name_en": "Robben Island",
+    "category": [
+      "历史遗迹"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 4.0,
+    "ticket_price": 600,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_capetown",
+    "lat": -33.8076,
+    "lng": 18.3663,
+    "notes": "联合国世界遗产，纳尔逊·曼德拉被关押18年的地方"
+  },
+  {
+    "id": "spot_stellenbosch_wine",
+    "name": "斯泰伦博斯酒庄区",
+    "name_en": "Stellenbosch Wine Region",
+    "category": [
+      "葡萄酒庄"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 6.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_stellenbosch",
+    "lat": -33.9321,
+    "lng": 18.8602,
+    "notes": "南非最著名葡萄酒产区，众多历史酒庄"
+  },
+  {
+    "id": "spot_franschhoek_wine",
+    "name": "法国小镇酒庄区",
+    "name_en": "Franschhoek Wine Region",
+    "category": [
+      "葡萄酒庄"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 6.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_franschhoek",
+    "lat": -33.9167,
+    "lng": 19.1167,
+    "notes": "南非美食之都，法式风情酒庄小镇"
+  },
+  {
+    "id": "spot_st_blaize_trail",
+    "name": "St. Blaize 海岸步道",
+    "name_en": "St. Blaize Trail",
+    "category": [
+      "徒步",
+      "海岸"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 3.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "一般",
+    "near_place": "place_mossel_bay",
+    "lat": -34.18,
+    "lng": 22.15,
+    "notes": "莫塞尔湾悬崖海岸步道，约15km"
+  },
+  {
+    "id": "spot_knysna_heads",
+    "name": "克尼斯纳岬角",
+    "name_en": "Knysna Heads",
+    "category": [
+      "海岸",
+      "观景台"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_knysna",
+    "lat": -34.05,
+    "lng": 23.05,
+    "notes": "花园大道标志性景观，两个砂岩岬角守护入海口"
+  },
+  {
+    "id": "spot_knysna_lagoon",
+    "name": "克尼斯纳泻湖",
+    "name_en": "Knysna Lagoon",
+    "category": [
+      "海岸"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_knysna",
+    "lat": -34.04,
+    "lng": 23.06,
+    "notes": "花园大道核心景点，可乘船游览"
+  },
+  {
+    "id": "spot_half_collared_kingfisher",
+    "name": "Half-Collared Kingfisher 步道",
+    "name_en": "Half-Collared Kingfisher Trail",
+    "category": [
+      "徒步",
+      "森林"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 3.0,
+    "ticket_price": 50,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_wilderness",
+    "lat": -33.98,
+    "lng": 22.58,
+    "notes": "荒野国家公园内森林溪流步道"
+  },
+  {
+    "id": "spot_robberg_nature_reserve",
+    "name": "Robberg 自然保护区",
+    "name_en": "Robberg Nature Reserve",
+    "category": [
+      "徒步",
+      "海岸",
+      "观鲸"
+    ],
+    "scenic_score": 10,
+    "visit_hours": 5.0,
+    "ticket_price": 80,
+    "ticket_currency": "ZAR",
+    "best_season": "全年(6-11月可看鲸)",
+    "access_difficulty": "一般",
+    "near_place": "place_plettenberg_bay",
+    "lat": -34.1,
+    "lng": 23.3833,
+    "notes": "半岛海景环线徒步，可看海豹、鲨鱼和鲸"
+  },
+  {
+    "id": "spot_storms_river_bridge",
+    "name": "风暴河悬索桥",
+    "name_en": "Storms River Mouth Suspension Bridge",
+    "category": [
+      "徒步",
+      "海岸",
+      "峡谷"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 3.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "一般",
+    "near_place": "place_storms_river",
+    "lat": -33.9667,
+    "lng": 23.9,
+    "notes": "Tsitsikamma国家公园标志性景点，峡谷入口悬索桥"
+  },
+  {
+    "id": "spot_bloukrans_bridge",
+    "name": "布劳克朗斯大桥",
+    "name_en": "Bloukrans Bridge",
+    "category": [
+      "观景台"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_storms_river",
+    "lat": -33.96,
+    "lng": 23.64,
+    "notes": "世界最高商业蹦极点(216米)"
+  },
+  {
+    "id": "spot_cango_caves",
+    "name": "甘果洞",
+    "name_en": "Cango Caves",
+    "category": [
+      "溶洞"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 2.0,
+    "ticket_price": 200,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "一般",
+    "near_place": "place_outdshoorn",
+    "lat": -33.4,
+    "lng": 22.21,
+    "notes": "小卡鲁高原溶洞，有轻松和探险两种游览路线"
+  },
+  {
+    "id": "spot_outeniqua_pass",
+    "name": "奥特尼夸山口",
+    "name_en": "Outeniqua Pass",
+    "category": [
+      "观景台",
+      "山脉"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_outdshoorn",
+    "lat": -33.75,
+    "lng": 22.3,
+    "notes": "花园大道进入小卡鲁高原的山口公路"
+  },
+  {
+    "id": "spot_hermanus_whale",
+    "name": "赫曼努斯观鲸点",
+    "name_en": "Hermanus Whale Watching",
+    "category": [
+      "观鲸",
+      "海岸"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 3.0,
+    "ticket_price": 0,
+    "best_season": "6-11月(南露脊鲸季节)",
+    "access_difficulty": "轻松",
+    "near_place": "place_hermanus",
+    "lat": -34.4167,
+    "lng": 19.25,
+    "notes": "世界最佳陆地观鲸点之一，每年南露脊鲸来此繁殖"
+  },
+  {
+    "id": "spot_ivanhoe_seafood",
+    "name": "Ivanhoe 海鲜餐厅",
+    "name_en": "Ivanhoe Seafood Restaurant",
+    "category": [
+      "美食"
+    ],
+    "scenic_score": 6,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_hermanus",
+    "lat": -34.42,
+    "lng": 19.24,
+    "notes": "赫曼努斯知名海鲜餐厅"
+  },
+  {
+    "id": "spot_r62_scenic",
+    "name": "R62 风景公路",
+    "name_en": "Route 62 Scenic Road",
+    "category": [
+      "观景台",
+      "沙漠"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 4.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_outdshoorn",
+    "lat": -33.7,
+    "lng": 21.5,
+    "notes": "世界最长葡萄酒路线，穿越小卡鲁高原"
+  },
+  {
+    "id": "spot_garden_route",
+    "name": "花园大道",
+    "name_en": "Garden Route",
+    "category": [
+      "花园大道",
+      "海岸",
+      "森林"
+    ],
+    "scenic_score": 10,
+    "visit_hours": 72.0,
+    "ticket_price": 0,
+    "best_season": "全年(10-3月最温暖)",
+    "access_difficulty": "轻松",
+    "near_place": "place_mossel_bay",
+    "lat": -34.0,
+    "lng": 23.0,
+    "notes": "南非最著名海岸公路，从莫塞尔湾到齐齐卡马，约300km"
+  },
+  {
+    "id": "spot_lake_panic_birdhide",
+    "name": "Panic湖观鸟台",
+    "name_en": "Lake Panic Bird Hide",
+    "category": [
+      "野生动物",
+      "观景台"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -24.99,
+    "lng": 31.57,
+    "notes": "Skukuza以北约3km，隐蔽式观鸟掩体，可看到河马、鳄鱼、翠鸟等，清晨最佳"
+  },
+  {
+    "id": "spot_sunset_dam",
+    "name": "日落水坝",
+    "name_en": "Sunset Dam",
+    "category": [
+      "野生动物",
+      "观景台"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -24.985,
+    "lng": 31.565,
+    "notes": "Skukuza附近，傍晚常有大象、水牛来饮水，适合日落时分观赏"
+  },
+  {
+    "id": "spot_transport_dam",
+    "name": "Transport水坝",
+    "name_en": "Transport Dam",
+    "category": [
+      "野生动物"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -24.95,
+    "lng": 31.52,
+    "notes": "H1-1公路旁，常见大象和水牛群"
+  },
+  {
+    "id": "spot_mathekenyane_viewpoint",
+    "name": "Mathekenyane观景台",
+    "name_en": "Mathekenyane Viewpoint",
+    "category": [
+      "观景台"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -24.88,
+    "lng": 31.5,
+    "notes": "H1-2公路旁，可俯瞰丛林全景的高地观景点"
+  },
+  {
+    "id": "spot_nwaswitshaka_waterhole",
+    "name": "N'waswitshaka水坑",
+    "name_en": "N'waswitshaka Waterhole",
+    "category": [
+      "野生动物"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "旱季(5-9月)",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -24.92,
+    "lng": 31.53,
+    "notes": "Skukuza北侧，旱季动物聚集饮水，常见大象、长颈鹿"
+  },
+  {
+    "id": "spot_tshokwane_picnic",
+    "name": "Tshokwane野餐点",
+    "name_en": "Tshokwane Picnic Site",
+    "category": [
+      "Safari",
+      "观景台"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -24.75,
+    "lng": 31.55,
+    "notes": "Skukuza和Satara之间的中途休息点，有基本设施，常有大象和野狗出没"
+  },
+  {
+    "id": "spot_nkumbe_viewpoint",
+    "name": "Nkumbe观景台",
+    "name_en": "Nkumbe Viewpoint",
+    "category": [
+      "观景台"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -24.65,
+    "lng": 31.58,
+    "notes": "H1-3公路旁，克鲁格最佳全景观景点之一，可俯瞰开阔草原"
+  },
+  {
+    "id": "spot_satara_camp",
+    "name": "Satara营地",
+    "name_en": "Satara Rest Camp",
+    "category": [
+      "Safari",
+      "野生动物"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 4.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -24.3833,
+    "lng": 31.7667,
+    "notes": "克鲁格\"猫科之都\"，周边狮子、豹子密度最高，H7公路是最佳观赏路"
+  },
+  {
+    "id": "spot_nsemani_dam",
+    "name": "Nsemani水坝",
+    "name_en": "Nsemani Dam",
+    "category": [
+      "野生动物",
+      "观景台"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "旱季(5-9月)",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -24.35,
+    "lng": 31.78,
+    "notes": "Satara附近最佳水坑，旱季大量动物聚集，狮子常在此伏击猎物"
+  },
+  {
+    "id": "spot_h7_road",
+    "name": "H7公路（Orpen-Satara）",
+    "name_en": "H7 Road (Orpen-Satara)",
+    "category": [
+      "Safari",
+      "野生动物"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 3.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -24.45,
+    "lng": 31.55,
+    "notes": "克鲁格公认最佳观赏公路之一，开阔草原+荆棘丛，猎豹、狮子、长颈鹿高密度区"
+  },
+  {
+    "id": "spot_orpen_gate",
+    "name": "Orpen大门",
+    "name_en": "Orpen Gate",
+    "category": [
+      "国家公园"
+    ],
+    "scenic_score": 5,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -24.55,
+    "lng": 31.3833,
+    "notes": "克鲁格西出口，从这里出园前往Kapama最近"
+  },
+  {
+    "id": "spot_blyde_river_canyon",
+    "name": "布莱德河峡谷",
+    "name_en": "Blyde River Canyon",
+    "category": [
+      "峡谷",
+      "观景台"
+    ],
+    "scenic_score": 10,
+    "visit_hours": 4.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -24.5833,
+    "lng": 30.8,
+    "notes": "世界第三大峡谷，全球最大的绿色峡谷(26km长/800m深)，从Kapama出发约1-2小时"
+  },
+  {
+    "id": "spot_gods_window",
+    "name": "上帝之窗",
+    "name_en": "God's Window",
+    "category": [
+      "观景台",
+      "峡谷"
+    ],
+    "scenic_score": 10,
+    "visit_hours": 1.5,
+    "ticket_price": 50,
+    "ticket_currency": "ZAR",
+    "best_season": "全年(清晨云雾最美)",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -24.8333,
+    "lng": 30.8667,
+    "notes": "Panorama Route核心景点，悬崖边俯瞰低地草原，晴天可远眺克鲁格"
+  },
+  {
+    "id": "spot_bourkes_luck_potholes",
+    "name": "伯克幸运壶穴",
+    "name_en": "Bourke's Luck Potholes",
+    "category": [
+      "峡谷"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 2.0,
+    "ticket_price": 80,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -24.6667,
+    "lng": 30.8167,
+    "notes": "河水侵蚀形成的巨型圆柱形壶穴，有步道和桥梁可近距离观赏"
+  },
+  {
+    "id": "spot_three_rondavels",
+    "name": "三圆顶山",
+    "name_en": "Three Rondavels",
+    "category": [
+      "观景台",
+      "峡谷"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -24.6167,
+    "lng": 30.8333,
+    "notes": "布莱德河峡谷标志性景观，三座圆形岩顶酷似非洲传统圆屋"
+  },
+  {
+    "id": "spot_pinnacle_rock",
+    "name": "尖塔岩",
+    "name_en": "The Pinnacle Rock",
+    "category": [
+      "观景台"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -24.85,
+    "lng": 30.87,
+    "notes": "Panorama Route景点之一，独立高耸的砂岩柱"
+  },
+  {
+    "id": "spot_lisbon_falls",
+    "name": "里斯本瀑布",
+    "name_en": "Lisbon Falls",
+    "category": [
+      "峡谷"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 1.0,
+    "ticket_price": 30,
+    "ticket_currency": "ZAR",
+    "best_season": "全年(雨季水量最大)",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -24.87,
+    "lng": 30.88,
+    "notes": "南非最高瀑布之一(94米)，Panorama Route景点"
+  },
+  {
+    "id": "spot_berlin_falls",
+    "name": "柏林瀑布",
+    "name_en": "Berlin Falls",
+    "category": [
+      "峡谷"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 0.5,
+    "ticket_price": 30,
+    "ticket_currency": "ZAR",
+    "best_season": "全年(雨季水量最大)",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -24.88,
+    "lng": 30.89,
+    "notes": "Panorama Route景点，落差约45米的瀑布"
+  },
+  {
+    "id": "spot_hoedspruit_endangered",
+    "name": "胡德斯普雷特濒危物种中心",
+    "name_en": "Hoedspruit Endangered Species Centre",
+    "category": [
+      "野生动物"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 3.0,
+    "ticket_price": 280,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -24.35,
+    "lng": 30.95,
+    "notes": "Kapama附近，近距离看猎豹、野狗、犀牛等濒危动物保护区"
+  },
+  {
+    "id": "spot_moholoholo_rehab",
+    "name": "Moholoholo野生动物康复中心",
+    "name_en": "Moholoholo Wildlife Rehabilitation Centre",
+    "category": [
+      "野生动物"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 2.5,
+    "ticket_price": 250,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -24.3,
+    "lng": 30.98,
+    "notes": "Kapama附近，可近距离接触受伤康复的鹰、豹、蜜獾等"
+  },
+  {
+    "id": "spot_supertubes",
+    "name": "超级管道冲浪点",
+    "name_en": "Supertubes, Jeffreys Bay",
+    "category": [
+      "冲浪",
+      "海岸"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年(6-8月浪最大)",
+    "access_difficulty": "轻松",
+    "near_place": "place_jeffreys_bay",
+    "lat": -34.05,
+    "lng": 24.9167,
+    "notes": "世界十大冲浪点之一，每年7月举办J-Bay Open世界冲浪联赛"
+  },
+  {
+    "id": "spot_shell_museum_jbay",
+    "name": "杰弗里斯湾贝壳博物馆",
+    "name_en": "Shell Museum, Jeffreys Bay",
+    "category": [
+      "历史遗迹"
+    ],
+    "scenic_score": 6,
+    "visit_hours": 1.0,
+    "ticket_price": 40,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_jeffreys_bay",
+    "lat": -34.05,
+    "lng": 24.92,
+    "notes": "收藏丰富的贝壳标本，适合雨天备选"
+  },
+  {
+    "id": "spot_natures_valley",
+    "name": "自然谷",
+    "name_en": "Nature's Valley",
+    "category": [
+      "沙滩",
+      "森林",
+      "徒步"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 3.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_storms_river",
+    "lat": -33.95,
+    "lng": 23.55,
+    "notes": "Otter Trail终点，隐秘的海滩小村，被森林和山脉环绕，非常安静"
+  },
+  {
+    "id": "spot_otter_trail",
+    "name": "水獭步道",
+    "name_en": "Otter Trail",
+    "category": [
+      "徒步",
+      "海岸"
+    ],
+    "scenic_score": 10,
+    "visit_hours": 48.0,
+    "ticket_price": 1200,
+    "ticket_currency": "ZAR",
+    "best_season": "全年(需提前数月预订)",
+    "access_difficulty": "较难",
+    "near_place": "place_storms_river",
+    "lat": -33.9667,
+    "lng": 23.9,
+    "notes": "南非最著名5天42km海岸徒步，从Storms River Mouth到Nature's Valley，每日限12人"
+  },
+  {
+    "id": "spot_tsitsikamma_canopy",
+    "name": "齐齐卡马树冠滑索",
+    "name_en": "Tsitsikamma Canopy Tour",
+    "category": [
+      "森林",
+      "徒步"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 2.5,
+    "ticket_price": 690,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "一般",
+    "near_place": "place_storms_river",
+    "lat": -33.96,
+    "lng": 23.88,
+    "notes": "在古老黄木森林中滑索穿越，10个平台、缆绳高达30米"
+  },
+  {
+    "id": "spot_storms_river_kayak",
+    "name": "风暴河皮划艇",
+    "name_en": "Storms River Kayak & Lilo",
+    "category": [
+      "海岸",
+      "峡谷"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 3.0,
+    "ticket_price": 650,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "一般",
+    "near_place": "place_storms_river",
+    "lat": -33.9667,
+    "lng": 23.9,
+    "notes": "划皮划艇进入风暴河峡谷，穿越悬崖峭壁间的狭窄水道"
+  },
+  {
+    "id": "spot_birds_of_eden",
+    "name": "伊甸鸟园",
+    "name_en": "Birds of Eden",
+    "category": [
+      "野生动物"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 2.0,
+    "ticket_price": 280,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_plettenberg_bay",
+    "lat": -33.96,
+    "lng": 23.48,
+    "notes": "世界最大自由飞行鸟园，2公顷原始森林中3500+只鸟、220+品种"
+  },
+  {
+    "id": "spot_monkeyland",
+    "name": "猴园",
+    "name_en": "Monkeyland",
+    "category": [
+      "野生动物"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 1.5,
+    "ticket_price": 280,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_plettenberg_bay",
+    "lat": -33.96,
+    "lng": 23.485,
+    "notes": "世界首个自由放养多物种灵长类保护区，550+只猴子，含导游森林徒步"
+  },
+  {
+    "id": "spot_knysna_elephant_park",
+    "name": "克尼斯纳大象公园",
+    "name_en": "Knysna Elephant Park",
+    "category": [
+      "野生动物"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 350,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_knysna",
+    "lat": -34.02,
+    "lng": 23.15,
+    "notes": "克尼斯纳附近，可近距离接触和喂食救助的非洲象"
+  },
+  {
+    "id": "spot_featherbed_nature_reserve",
+    "name": "羽毛床自然保护区",
+    "name_en": "Featherbed Nature Reserve",
+    "category": [
+      "海岸",
+      "徒步",
+      "观景台"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 4.0,
+    "ticket_price": 595,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_knysna",
+    "lat": -34.05,
+    "lng": 23.02,
+    "notes": "克尼斯纳泻湖西岬私人保护区，乘船前往，含4x4观光和海岸徒步，含午餐"
+  },
+  {
+    "id": "spot_lookout_beach",
+    "name": "瞭望海滩",
+    "name_en": "Lookout Beach",
+    "category": [
+      "沙滩"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_plettenberg_bay",
+    "lat": -34.04,
+    "lng": 23.37,
+    "notes": "普利登堡湾最受欢迎的海滩，可看鲸鱼和海豚(季节性)"
+  },
+  {
+    "id": "spot_map_of_africa",
+    "name": "非洲地图观景点",
+    "name_en": "Map of Africa Viewpoint",
+    "category": [
+      "观景台"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_wilderness",
+    "lat": -33.99,
+    "lng": 22.55,
+    "notes": "荒野镇附近，河流弯曲形成的地形酷似非洲大陆轮廓"
+  },
+  {
+    "id": "spot_kaaimans_river_bridge",
+    "name": "Kaaimans河桥",
+    "name_en": "Kaaimans River Bridge",
+    "category": [
+      "观景台",
+      "海岸"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_wilderness",
+    "lat": -34.0,
+    "lng": 22.65,
+    "notes": "花园大道经典拍摄点，铁路桥与海岸交汇"
+  },
+  {
+    "id": "spot_wilderness_national_park",
+    "name": "荒野国家公园",
+    "name_en": "Wilderness National Park",
+    "category": [
+      "湿地",
+      "森林"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 3.0,
+    "ticket_price": 50,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_wilderness",
+    "lat": -33.98,
+    "lng": 22.55,
+    "notes": "湖泊、河流、沙滩交织的国家公园，可划独木舟、观鸟"
+  },
+  {
+    "id": "spot_wild_oats_market",
+    "name": "Wild Oats农夫市集",
+    "name_en": "Wild Oats Community Farmers' Market",
+    "category": [
+      "美食"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "每周六上午",
+    "access_difficulty": "轻松",
+    "near_place": "place_wilderness",
+    "lat": -34.02,
+    "lng": 22.8,
+    "notes": "Sedgefield每周六的农夫市集，当地食材、手工食品、早午餐"
+  },
+  {
+    "id": "spot_goukamma_nature_reserve",
+    "name": "Goukamma自然保护区",
+    "name_en": "Goukamma Nature Reserve",
+    "category": [
+      "海岸",
+      "森林",
+      "徒步"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 3.0,
+    "ticket_price": 50,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "一般",
+    "near_place": "place_wilderness",
+    "lat": -34.05,
+    "lng": 22.9,
+    "notes": "Sedgefield附近，河流入海口、沙丘和森林步道"
+  },
+  {
+    "id": "spot_outeniqua_transport_museum",
+    "name": "奥特尼夸交通博物馆",
+    "name_en": "Outeniqua Transport Museum",
+    "category": [
+      "历史遗迹"
+    ],
+    "scenic_score": 6,
+    "visit_hours": 1.5,
+    "ticket_price": 40,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_mossel_bay",
+    "lat": -33.96,
+    "lng": 22.46,
+    "notes": "George的蒸汽火车和交通历史博物馆"
+  },
+  {
+    "id": "spot_garden_route_botanical",
+    "name": "花园大道植物园",
+    "name_en": "Garden Route Botanical Garden",
+    "category": [
+      "森林"
+    ],
+    "scenic_score": 6,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_mossel_bay",
+    "lat": -33.95,
+    "lng": 22.45,
+    "notes": "George的植物园，展示南非南角本土植物和fynbos"
+  },
+  {
+    "id": "spot_dias_museum",
+    "name": "迪亚士博物馆",
+    "name_en": "Dias Museum Complex",
+    "category": [
+      "历史遗迹"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 60,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_mossel_bay",
+    "lat": -34.18,
+    "lng": 22.13,
+    "notes": "纪念1488年葡萄牙航海家迪亚士登陆，含邮局树(水手留言的牛奶wood树)、贝壳博物馆"
+  },
+  {
+    "id": "spot_mossel_bay_shark_cage",
+    "name": "莫塞尔湾鲨鱼笼潜",
+    "name_en": "Mossel Bay Shark Cage Diving",
+    "category": [
+      "潜水",
+      "野生动物"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 4.0,
+    "ticket_price": 1800,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "一般",
+    "near_place": "place_mossel_bay",
+    "lat": -34.17,
+    "lng": 22.12,
+    "notes": "近距离观看大白鲨，含船费和笼潜装备"
+  },
+  {
+    "id": "spot_santos_beach",
+    "name": "桑托斯海滩",
+    "name_en": "Santos Beach",
+    "category": [
+      "沙滩"
+    ],
+    "scenic_score": 6,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_mossel_bay",
+    "lat": -34.18,
+    "lng": 22.14,
+    "notes": "莫塞尔湾蓝旗海滩，适合游泳和日光浴"
+  },
+  {
+    "id": "spot_diaz_express",
+    "name": "迪亚士快车",
+    "name_en": "Diaz Express",
+    "category": [
+      "观景台"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 200,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_mossel_bay",
+    "lat": -34.18,
+    "lng": 22.13,
+    "notes": "莫塞尔湾观光小火车，沿海岸线行驶"
+  },
+  {
+    "id": "spot_groot_brak_river",
+    "name": "大布拉克河村",
+    "name_en": "Groot Brak River",
+    "category": [
+      "历史遗迹",
+      "海岸"
+    ],
+    "scenic_score": 6,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_mossel_bay",
+    "lat": -34.05,
+    "lng": 22.23,
+    "notes": "莫塞尔湾与乔治之间的历史小村，有Heritage Museum和河口湿地，适合短暂停留"
+  },
+  {
+    "id": "spot_victoria_bay",
+    "name": "维多利亚湾",
+    "name_en": "Victoria Bay",
+    "category": [
+      "沙滩",
+      "海岸",
+      "冲浪"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_wilderness",
+    "lat": -33.99,
+    "lng": 22.55,
+    "notes": "荒野镇附近隐秘小海湾，被悬崖环抱，适合游泳和冲浪，花园大道最美小海滩之一"
+  },
+  {
+    "id": "spot_dolphin_point",
+    "name": "海豚观景点",
+    "name_en": "Dolphin Point (Gerickes Point)",
+    "category": [
+      "观景台",
+      "海岸"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_sedgefield",
+    "lat": -34.02,
+    "lng": 22.82,
+    "notes": "赛奇菲尔德附近海岬，常年可看海豚群，6-11月可看鲸鱼"
+  },
+  {
+    "id": "spot_sedgefield_beach",
+    "name": "赛奇菲尔德海滩",
+    "name_en": "Sedgefield Beach",
+    "category": [
+      "沙滩",
+      "海岸"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_sedgefield",
+    "lat": -34.02,
+    "lng": 22.8,
+    "notes": "赛奇菲尔德绵长沙滩，人少安静，适合散步和风筝冲浪"
+  },
+  {
+    "id": "spot_garden_of_eden",
+    "name": "伊甸园森林步道",
+    "name_en": "Garden of Eden",
+    "category": [
+      "森林",
+      "徒步"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 1.0,
+    "ticket_price": 50,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_knysna",
+    "lat": -34.0,
+    "lng": 23.05,
+    "notes": "N2公路旁克尼斯纳西部，原始森林中木栈道环线，高大黄木和蕨类植物"
+  },
+  {
+    "id": "spot_knysna_forest",
+    "name": "克尼斯纳森林",
+    "name_en": "Knysna Forest",
+    "category": [
+      "森林",
+      "徒步"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 3.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "一般",
+    "near_place": "place_knysna",
+    "lat": -34.0,
+    "lng": 23.1,
+    "notes": "南非最大的原始森林之一，有数条徒步路线，曾是象群栖息地"
+  },
+  {
+    "id": "spot_thesen_islands",
+    "name": "特森岛滨水区",
+    "name_en": "Thesen Islands / Knysna Waterfront",
+    "category": [
+      "美食",
+      "观景台"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_knysna",
+    "lat": -34.04,
+    "lng": 23.04,
+    "notes": "克尼斯纳泻湖中的滨水开发区，餐厅、咖啡馆和精品店林立，必吃Knysna生蚝"
+  },
+  {
+    "id": "spot_noetzie_beach",
+    "name": "诺齐海滩",
+    "name_en": "Noetzie Beach",
+    "category": [
+      "沙滩",
+      "海岸"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "一般",
+    "near_place": "place_knysna",
+    "lat": -34.06,
+    "lng": 23.07,
+    "notes": "克尼斯纳东侧隐秘海滩，沙滩上有仿中世纪城堡别墅，需走一段陡坡下山"
+  },
+  {
+    "id": "spot_bloubergstrand",
+    "name": "布劳贝格海滩",
+    "name_en": "Bloubergstrand",
+    "category": [
+      "沙滩",
+      "观景台"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_capetown",
+    "lat": -33.8,
+    "lng": 18.45,
+    "notes": "拍摄桌山经典角度的绝佳地点"
+  },
+  {
+    "id": "spot_plett_game_reserve",
+    "name": "普利登堡湾野生动物保护区",
+    "name_en": "Plettenberg Bay Game Reserve",
+    "category": [
+      "野生动物",
+      "Safari"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 3.0,
+    "ticket_price": 450,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_plettenberg_bay",
+    "lat": -34.01,
+    "lng": 23.42,
+    "notes": "普利登堡湾附近私人保护区，可看非洲五大兽，提供敞篷越野车Safari和徒步追踪"
+  },
+  {
+    "id": "spot_brenton_on_sea",
+    "name": "布伦顿海滩",
+    "name_en": "Brenton-on-Sea",
+    "category": [
+      "沙滩",
+      "海岸",
+      "观景台"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_knysna",
+    "lat": -34.07,
+    "lng": 23.02,
+    "notes": "克尼斯纳西侧安静海滩，可远眺Knysna岬角，退潮时可步行至Buffalo Bay，适合日落"
+  },
+  {
+    "id": "spot_bloukrans_bungee",
+    "name": "布劳克朗斯大桥蹦极",
+    "name_en": "Bloukrans Bridge Bungee Jump",
+    "category": [
+      "极限运动"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 1.5,
+    "ticket_price": 1500,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_storms_river",
+    "lat": -33.96,
+    "lng": 23.64,
+    "notes": "世界最高商业蹦极点(216米)，N2公路必经，需提前预约，也提供步行观景"
+  },
+  {
+    "id": "spot_tsitsikamma_big_tree",
+    "name": "齐齐卡马大树",
+    "name_en": "Tsitsikamma Big Tree",
+    "category": [
+      "森林",
+      "徒步"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_storms_river",
+    "lat": -33.95,
+    "lng": 23.85,
+    "notes": "N2公路旁约800年树龄的巨型黄木树(Yellowwood)，高36.6米，有木栈道环线，免费参观"
+  },
+  {
+    "id": "spot_waterfall_trail",
+    "name": "齐齐卡马瀑布步道",
+    "name_en": "Tsitsikamma Waterfall Trail",
+    "category": [
+      "徒步",
+      "海岸",
+      "峡谷"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 3.0,
+    "ticket_price": 252,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "一般",
+    "near_place": "place_storms_river",
+    "lat": -33.9667,
+    "lng": 23.9,
+    "notes": "从Storms River Mouth出发，沿海岸岩石徒步约3km到达隐藏瀑布，需攀爬铁梯，风景壮丽"
+  },
+  {
+    "id": "spot_kabeljous_nature_reserve",
+    "name": "卡贝尤自然保护区",
+    "name_en": "Kabeljous Nature Reserve",
+    "category": [
+      "徒步",
+      "海岸",
+      "观景台"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_jeffreys_bay",
+    "lat": -34.02,
+    "lng": 25.02,
+    "notes": "杰弗里斯湾东侧海岸保护区，有河口湿地和海滩步道，可看海鸟和羚羊，人少安静"
+  },
+  {
+    "id": "spot_kabeljous_river_mouth",
+    "name": "卡贝尤河口",
+    "name_en": "Kabeljous River Mouth",
+    "category": [
+      "海岸",
+      "观景台"
+    ],
+    "scenic_score": 6,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_jeffreys_bay",
+    "lat": -34.03,
+    "lng": 25.01,
+    "notes": "杰弗里斯湾东侧河口，适合短暂停留拍照，可看到河鸟和海岸风光"
+  },
+  {
+    "id": "spot_jbay_surf_village",
+    "name": "杰弗里斯湾冲浪村",
+    "name_en": "Jeffreys Bay Surf Village",
+    "category": [
+      "冲浪",
+      "海岸"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_jeffreys_bay",
+    "lat": -34.04,
+    "lng": 24.92,
+    "notes": "冲浪文化中心，有冲浪品牌店、咖啡馆和冲浪板工坊，Supertubes旁"
+  },
+  {
+    "id": "spot_dolphin_beach_jbay",
+    "name": "海豚海滩",
+    "name_en": "Dolphin Beach, Jeffreys Bay",
+    "category": [
+      "沙滩",
+      "海岸"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_jeffreys_bay",
+    "lat": -34.04,
+    "lng": 24.9,
+    "notes": "杰弗里斯湾主要海滩，适合游泳和散步，经常可以看到海豚群"
+  },
+  {
+    "id": "spot_tsitsikamma_woodlands_big_tree",
+    "name": "齐齐卡马森林大树",
+    "name_en": "Tsitsikamma Woodlands Big Tree",
+    "category": [
+      "森林",
+      "徒步"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_storms_river",
+    "lat": -33.95,
+    "lng": 24.05,
+    "notes": "Humansdorp附近森林中的巨型黄木树，高28米，树龄超800年，有木栈道，免费参观"
+  },
+  {
+    "id": "spot_storms_river_pass",
+    "name": "风暴河山口",
+    "name_en": "Storms River Pass",
+    "category": [
+      "观景台",
+      "海岸"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_storms_river",
+    "lat": -33.97,
+    "lng": 23.85,
+    "notes": "N2公路穿越风暴河峡谷的山口段，悬崖边可俯瞰入海口，花园大道最壮观的公路段之一"
+  },
+  {
+    "id": "spot_herold_wine_estate",
+    "name": "赫罗尔德酒庄",
+    "name_en": "Herold Wines",
+    "category": [
+      "葡萄酒庄"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_outdshoorn",
+    "lat": -33.88,
+    "lng": 22.45,
+    "notes": "Outeniqua Pass山脚下的精品酒庄，海拔较高，以黑皮诺和长相思闻名，可品酒赏山景"
+  },
+  {
+    "id": "spot_outeniqua_pass_viewpoints",
+    "name": "奥特尼夸山口观景台群",
+    "name_en": "Outeniqua Pass Viewpoints",
+    "category": [
+      "观景台",
+      "山脉"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_george",
+    "lat": -33.82,
+    "lng": 22.35,
+    "notes": "山口沿途多个观景台，可俯瞰乔治城和印度洋，天气好时视野极佳，建议在最高点停车拍照"
+  },
+  {
+    "id": "spot_cango_wildlife_ranch",
+    "name": "甘果野生动物牧场",
+    "name_en": "Cango Wildlife Ranch",
+    "category": [
+      "野生动物"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 195,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_outdshoorn",
+    "lat": -33.57,
+    "lng": 22.21,
+    "notes": "奥茨胡恩附近，可近距离看鳄鱼、白狮、猎豹和蟒蛇，有互动体验，适合亲子"
+  },
+  {
+    "id": "spot_cpk_nel_museum",
+    "name": "CP内尔博物馆",
+    "name_en": "CP Nel Museum",
+    "category": [
+      "历史遗迹"
+    ],
+    "scenic_score": 6,
+    "visit_hours": 1.5,
+    "ticket_price": 30,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_outdshoorn",
+    "lat": -33.587,
+    "lng": 22.202,
+    "notes": "奥茨胡恩市中心，展示小卡鲁地区历史，包括鸵鸟羽毛贸易繁荣期的\"羽毛宫殿\"历史"
+  },
+  {
+    "id": "spot_meerkat_manor",
+    "name": "猫鼬日出之旅",
+    "name_en": "Meerkat Manor Safari",
+    "category": [
+      "野生动物"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 3.0,
+    "ticket_price": 350,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_outdshoorn",
+    "lat": -33.55,
+    "lng": 22.18,
+    "notes": "清晨与野生动物学家一起观察野生猫鼬群体起床觅食，约日出前1小时出发，需提前预约"
+  },
+  {
+    "id": "spot_ostrich_farm_oudtshoorn",
+    "name": "奥茨胡恩鸵鸟农场",
+    "name_en": "Oudtshoorn Ostrich Farm",
+    "category": [
+      "野生动物"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 180,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_outdshoorn",
+    "lat": -33.56,
+    "lng": 22.22,
+    "notes": "小卡鲁地区特色体验，可喂食鸵鸟、骑鸵鸟、了解鸵鸟养殖历史，含导游讲解"
+  },
+  {
+    "id": "spot_swartberg_pass",
+    "name": "斯瓦特山口",
+    "name_en": "Swartberg Pass",
+    "category": [
+      "观景台",
+      "山脉"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年(雨季可能封路)",
+    "access_difficulty": "一般",
+    "near_place": "place_outdshoorn",
+    "lat": -33.37,
+    "lng": 22.08,
+    "notes": "奥茨胡恩西北方向的壮观山路，UNESCO世界遗产，碎石路面但风景绝美，连接Prince Albert小镇"
+  },
+  {
+    "id": "spot_r62_ostrich_capital",
+    "name": "R62鸵鸟首都路标",
+    "name_en": "R62 Ostrich Capital Sign",
+    "category": [
+      "观景台"
+    ],
+    "scenic_score": 5,
+    "visit_hours": 0.2,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_outdshoorn",
+    "lat": -33.59,
+    "lng": 22.2,
+    "notes": "奥茨胡恩入口处的\"世界鸵鸟之都\"标志牌，经典打卡拍照点"
+  },
+  {
+    "id": "spot_towerkop",
+    "name": "Towerkop山",
+    "name_en": "Towerkop",
+    "category": [
+      "山脉",
+      "徒步"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 6.0,
+    "ticket_price": 0,
+    "best_season": "全年(春夏野花季最佳)",
+    "access_difficulty": "较难",
+    "near_place": "place_ladismith",
+    "lat": -33.45,
+    "lng": 21.18,
+    "notes": "拉迪史密斯标志性的双峰山(2138米)，名字意为\"分裂之峰\"，需全天徒步登顶"
+  },
+  {
+    "id": "spot_ladismith_cheese",
+    "name": "拉迪史密斯奶酪农场",
+    "name_en": "Ladismith Cheese Factory",
+    "category": [
+      "美食"
+    ],
+    "scenic_score": 6,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_ladismith",
+    "lat": -33.4889,
+    "lng": 21.2617,
+    "notes": "当地知名奶酪工厂，可品尝和购买各种手工奶酪"
+  },
+  {
+    "id": "spot_tradouw_pass",
+    "name": "特拉杜山口",
+    "name_en": "Tradouw Pass",
+    "category": [
+      "观景台",
+      "山脉"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_barrydale",
+    "lat": -33.86,
+    "lng": 20.58,
+    "notes": "连接小卡鲁和Overberg的壮观山口，R62必经，悬崖峭壁间蜿蜒穿行"
+  },
+  {
+    "id": "spot_diesel_and_creme",
+    "name": "Diesel & Creme复古餐厅",
+    "name_en": "Diesel & Creme",
+    "category": [
+      "美食"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_barrydale",
+    "lat": -33.9047,
+    "lng": 20.7239,
+    "notes": "巴里代尔标志性复古风格餐厅，R62公路上的网红打卡点，汉堡和奶昔出名"
+  },
+  {
+    "id": "spot_warmwaterberg_hot_springs",
+    "name": "温水山温泉",
+    "name_en": "Warmwaterberg Hot Springs",
+    "category": [
+      "温泉"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 3.0,
+    "ticket_price": 120,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_barrydale",
+    "lat": -33.88,
+    "lng": 20.65,
+    "notes": "Barrydale附近天然温泉，水温约38°C，含度假酒店和露营地"
+  },
+  {
+    "id": "spot_montagu_hot_springs",
+    "name": "蒙塔古温泉",
+    "name_en": "Montagu Hot Springs",
+    "category": [
+      "温泉"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 3.0,
+    "ticket_price": 150,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_montagu",
+    "lat": -33.7889,
+    "lng": 20.1167,
+    "notes": "蒙塔古镇天然温泉度假村，有室内外温泉池，含住宿和餐厅"
+  },
+  {
+    "id": "spot_cogmanskloof_hiking",
+    "name": "科格曼峡谷徒步",
+    "name_en": "Cogmanskloof Hiking Trail",
+    "category": [
+      "徒步",
+      "峡谷"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 3.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "一般",
+    "near_place": "place_montagu",
+    "lat": -33.8,
+    "lng": 20.1,
+    "notes": "蒙塔古镇旁的峡谷徒步路线，穿过狭窄的岩石裂缝，可看到岩画"
+  },
+  {
+    "id": "spot_montagu_museum",
+    "name": "蒙塔古镇博物馆",
+    "name_en": "Montagu Museum",
+    "category": [
+      "历史遗迹"
+    ],
+    "scenic_score": 6,
+    "visit_hours": 1.0,
+    "ticket_price": 30,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_montagu",
+    "lat": -33.7889,
+    "lng": 20.1167,
+    "notes": "展示蒙塔古历史的老建筑博物馆，含维多利亚时期生活用品和当地历史"
+  },
+  {
+    "id": "spot_bloupunt_trail",
+    "name": "蓝顶山步道",
+    "name_en": "Bloupunt Hiking Trail",
+    "category": [
+      "徒步",
+      "山脉"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 8.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "较难",
+    "near_place": "place_montagu",
+    "lat": -33.8,
+    "lng": 20.08,
+    "notes": "蒙塔古镇后方的全天登山路线(约18km)，登顶可俯瞰整个Langeberg山脉和小镇"
+  },
+  {
+    "id": "spot_robertson_wine_valley",
+    "name": "罗伯逊葡萄酒谷",
+    "name_en": "Robertson Wine Valley",
+    "category": [
+      "葡萄酒庄"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 6.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_robertson",
+    "lat": -33.8,
+    "lng": 19.8833,
+    "notes": "R62沿线主要葡萄酒产区，拥有50+酒庄，以霞多丽和赤霞珠闻名，可品酒和骑行"
+  },
+  {
+    "id": "spot_viljoensdrift_wine",
+    "name": "Viljoensdrift酒庄河游",
+    "name_en": "Viljoensdrift Wine & River Cruise",
+    "category": [
+      "葡萄酒庄"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 3.0,
+    "ticket_price": 100,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_robertson",
+    "lat": -33.79,
+    "lng": 19.85,
+    "notes": "罗伯逊知名酒庄，可乘船游览Breede河，品酒配奶酪拼盘"
+  },
+  {
+    "id": "spot_karoo_desert_botanical",
+    "name": "卡鲁沙漠植物园",
+    "name_en": "Karoo Desert National Botanical Garden",
+    "category": [
+      "徒步",
+      "观景台"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 50,
+    "ticket_currency": "ZAR",
+    "best_season": "全年(8-9月野花季最佳)",
+    "access_difficulty": "轻松",
+    "near_place": "place_worcester",
+    "lat": -33.62,
+    "lng": 19.45,
+    "notes": "伍斯特郊区，展示卡鲁地区特有的多肉植物和fynbos，春季野花盛开时非常壮观"
+  },
+  {
+    "id": "spot_kleinplasie_museum",
+    "name": "Kleinplasie露天博物馆",
+    "name_en": "Kleinplasie Open Air Museum",
+    "category": [
+      "历史遗迹"
+    ],
+    "scenic_score": 6,
+    "visit_hours": 2.0,
+    "ticket_price": 30,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_worcester",
+    "lat": -33.6467,
+    "lng": 19.44,
+    "notes": "伍斯特的露天历史博物馆，展示早期布尔人农场生活，含老建筑和农具"
+  },
+  {
+    "id": "spot_worcester_brandy_route",
+    "name": "伍斯特白兰地之路",
+    "name_en": "Worcester Brandy Route",
+    "category": [
+      "葡萄酒庄"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 4.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_worcester",
+    "lat": -33.6467,
+    "lng": 19.44,
+    "notes": "南非白兰地产区核心，可参观Klipdrift等知名白兰地酒庄，品鉴各种年份"
+  },
+  {
+    "id": "spot_hexpaswines",
+    "name": "赫克斯河谷酒庄区",
+    "name_en": "Hex River Valley Wine Region",
+    "category": [
+      "葡萄酒庄",
+      "观景台"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 3.0,
+    "ticket_price": 0,
+    "best_season": "全年(2-3月葡萄收获季最佳)",
+    "access_difficulty": "轻松",
+    "near_place": "place_worcester",
+    "lat": -33.55,
+    "lng": 19.6,
+    "notes": "伍斯特北部的Hex River山谷，南非最大的鲜食葡萄产区，紫色山脉环绕的壮观葡萄园"
+  },
+  {
+    "id": "spot_villiersdorp_dam",
+    "name": "Theewaterskloof大坝",
+    "name_en": "Theewaterskloof Dam",
+    "category": [
+      "观景台"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_caledon",
+    "lat": -34.06,
+    "lng": 19.28,
+    "notes": "西开普最大的淡水坝之一，从R62转R43公路上可看到壮阔水面，周围是果园和葡萄园"
+  },
+  {
+    "id": "spot_caledon_hot_springs",
+    "name": "卡利登温泉",
+    "name_en": "Caledon Hot Springs",
+    "category": [
+      "温泉"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 3.0,
+    "ticket_price": 180,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_caledon",
+    "lat": -34.2294,
+    "lng": 19.4258,
+    "notes": "卡利登天然温泉度假村，含温泉spa和高尔夫球场，水温约43°C"
+  },
+  {
+    "id": "spot_caledon_wild_flower_garden",
+    "name": "卡利登野花花园",
+    "name_en": "Caledon Wild Flower Garden",
+    "category": [
+      "徒步",
+      "观景台"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 30,
+    "ticket_currency": "ZAR",
+    "best_season": "8-11月(野花季)",
+    "access_difficulty": "轻松",
+    "near_place": "place_caledon",
+    "lat": -34.2294,
+    "lng": 19.4258,
+    "notes": "卡利登的fynbos野花保护区，春季百花盛开，有步行小径和观景台"
+  },
+  {
+    "id": "spot_botrivier_wine",
+    "name": "Botrivier酒庄区",
+    "name_en": "Botrivier Wine Route",
+    "category": [
+      "葡萄酒庄"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 3.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_hermanus",
+    "lat": -34.23,
+    "lng": 19.15,
+    "notes": "赫曼努斯西侧的精品酒庄区，以黑皮诺和长相思闻名，游客较少，品酒体验更私密"
+  },
+  {
+    "id": "spot_stony_point_penguins",
+    "name": "石角企鹅殖民地",
+    "name_en": "Stony Point Penguin Colony",
+    "category": [
+      "野生动物",
+      "海岸"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 1.5,
+    "ticket_price": 100,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_bettys_bay",
+    "lat": -34.37,
+    "lng": 18.89,
+    "notes": "贝蒂湾的非洲企鹅繁殖地，比开普敦企鹅滩人少，木栈道近距离观察企鹅，可看到企鹅筑巢和小企鹅"
+  },
+  {
+    "id": "spot_kogelberg_reserve",
+    "name": "科格尔山生物圈保护区",
+    "name_en": "Kogelberg Biosphere Reserve",
+    "category": [
+      "徒步",
+      "山脉"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 4.0,
+    "ticket_price": 60,
+    "ticket_currency": "ZAR",
+    "best_season": "全年(8-11月野花季最佳)",
+    "access_difficulty": "一般",
+    "near_place": "place_bettys_bay",
+    "lat": -34.32,
+    "lng": 18.92,
+    "notes": "UNESCO认定的生物圈保护区，拥有全球最丰富的fynbos(灌木丛)植被，多条徒步路线可选"
+  },
+  {
+    "id": "spot_harold_porter_garden",
+    "name": "哈罗德·波特国家植物园",
+    "name_en": "Harold Porter National Botanical Garden",
+    "category": [
+      "徒步",
+      "森林"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 2.5,
+    "ticket_price": 70,
+    "ticket_currency": "ZAR",
+    "best_season": "全年(8-11月野花季最佳)",
+    "access_difficulty": "轻松",
+    "near_place": "place_bettys_bay",
+    "lat": -34.345,
+    "lng": 18.885,
+    "notes": "贝蒂湾国家植物园，占地约200公顷，有瀑布步道、fynbos花园和沙滩，轻松休闲"
+  },
+  {
+    "id": "spot_rooiels_beach",
+    "name": "鲁伊尔斯海滩",
+    "name_en": "Rooiels Beach",
+    "category": [
+      "沙滩",
+      "海岸"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_bettys_bay",
+    "lat": -34.3,
+    "lng": 18.82,
+    "notes": "R43海岸公路旁的小型隐秘海滩，可看到桌山远景，人少安静，适合短暂停留拍照"
+  },
+  {
+    "id": "spot_clarence_drive",
+    "name": "克拉伦斯车道",
+    "name_en": "Clarence Drive",
+    "category": [
+      "海岸",
+      "观景台"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_gordons_bay",
+    "lat": -34.22,
+    "lng": 18.85,
+    "notes": "戈登湾到普林格尔湾之间的海岸公路(R44)，被誉为开普敦最美海岸公路之一，悬崖边蜿蜒，可看鲸海豹"
+  },
+  {
+    "id": "spot_bikini_beach",
+    "name": "比基尼海滩",
+    "name_en": "Bikini Beach",
+    "category": [
+      "沙滩",
+      "海岸"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_gordons_bay",
+    "lat": -34.16,
+    "lng": 18.87,
+    "notes": "戈登湾小型蓝旗海滩，水清沙白，背靠Hottentots Holland山脉，适合游泳和日光浴"
+  },
+  {
+    "id": "spot_gordons_bay_harbour",
+    "name": "戈登湾港口",
+    "name_en": "Gordon's Bay Harbour",
+    "category": [
+      "海岸",
+      "美食"
+    ],
+    "scenic_score": 6,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_gordons_bay",
+    "lat": -34.163,
+    "lng": 18.868,
+    "notes": "戈登湾小港口，有几家海鲜餐厅，可看渔船进出，适合短暂停留喝杯咖啡或吃海鲜"
+  },
+  {
+    "id": "spot_sir_lowrys_pass",
+    "name": "劳里山口观景点",
+    "name_en": "Sir Lowry's Pass Viewpoint",
+    "category": [
+      "观景台",
+      "山脉"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_gordons_bay",
+    "lat": -34.13,
+    "lng": 18.92,
+    "notes": "N2公路穿越Hottentots Holland山脉的山口，顶部有观景台可俯瞰False Bay和戈登湾全景"
+  },
+  {
+    "id": "spot_elgin_valley",
+    "name": "埃尔金谷",
+    "name_en": "Elgin Valley (Grabouw)",
+    "category": [
+      "葡萄酒庄",
+      "美食"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 3.0,
+    "ticket_price": 0,
+    "best_season": "全年(2-4月苹果收获季最佳)",
+    "access_difficulty": "轻松",
+    "near_place": "place_grabouw",
+    "lat": -34.15,
+    "lng": 19.02,
+    "notes": "南非苹果之都，也是新兴的冷凉气候葡萄酒产区，多家精品酒庄和苹果农场可参观品酒"
+  },
+  {
+    "id": "spot_palmiet_beach",
+    "name": "帕尔米特海滩",
+    "name_en": "Palmiet Beach",
+    "category": [
+      "沙滩",
+      "海岸"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_pringle_bay",
+    "lat": -34.335,
+    "lng": 18.835,
+    "notes": "普林格尔湾附近的安静海滩，被原生灌木丛环绕，可看海豹和海鸟，人少"
+  },
+  {
+    "id": "spot_pringle_bay_beach",
+    "name": "普林格尔湾海滩",
+    "name_en": "Pringle Bay Beach",
+    "category": [
+      "沙滩",
+      "海岸"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_pringle_bay",
+    "lat": -34.33,
+    "lng": 18.83,
+    "notes": "普林格尔湾主海滩，白沙细腻，水清浪小，背靠Hangklip山，非常安静，适合散步和野餐"
+  },
+  {
+    "id": "spot_hangklip_point",
+    "name": "汉克利普角",
+    "name_en": "Hangklip Point",
+    "category": [
+      "海岸",
+      "观景台"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_pringle_bay",
+    "lat": -34.36,
+    "lng": 18.83,
+    "notes": "False Bay东南角的岩石海岬，可远眺开普敦方向的海岸线，日落时分景色壮丽"
+  },
+  {
+    "id": "spot_kirstenbosch",
+    "name": "克斯滕伯格国家植物园",
+    "name_en": "Kirstenbosch National Botanical Garden",
+    "category": [
+      "徒步",
+      "森林",
+      "观景台"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 3.0,
+    "ticket_price": 210,
+    "ticket_currency": "ZAR",
+    "best_season": "全年(8-10月野花季最佳)",
+    "access_difficulty": "轻松",
+    "near_place": "place_capetown",
+    "lat": -33.98,
+    "lng": 18.43,
+    "notes": "世界十大植物园之一，占地528公顷，有树冠步道(Century Tree Canopy Walkway)、fynbos花园和药用植物区，背靠桌山东坡"
+  },
+  {
+    "id": "spot_hout_bay",
+    "name": "豪特湾",
+    "name_en": "Hout Bay",
+    "category": [
+      "海岸",
+      "美食",
+      "观景台"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_capetown",
+    "lat": -34.05,
+    "lng": 18.36,
+    "notes": "查普曼峰公路起点，有渔港码头、海鲜市场和工艺品市场，可乘船去海豹岛"
+  },
+  {
+    "id": "spot_duiker_island",
+    "name": "海豹岛",
+    "name_en": "Duiker Island (Seal Island)",
+    "category": [
+      "野生动物",
+      "海岸"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 1.5,
+    "ticket_price": 80,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_capetown",
+    "lat": -34.055,
+    "lng": 18.35,
+    "notes": "豪特湾乘船15分钟到达的小岛，约6000只海豹栖息地，船票约80-100ZAR"
+  },
+  {
+    "id": "spot_noordhoek_beach",
+    "name": "诺德霍克海滩",
+    "name_en": "Noordhoek Beach",
+    "category": [
+      "沙滩",
+      "海岸"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_capetown",
+    "lat": -34.1,
+    "lng": 18.35,
+    "notes": "开普半岛最长的白沙滩之一(约8km)，适合骑马和散步，风大不适合游泳，常有海豚出现"
+  },
+  {
+    "id": "spot_muizenberg_beach",
+    "name": "穆伊岑贝赫海滩",
+    "name_en": "Muizenberg Beach",
+    "category": [
+      "沙滩",
+      "冲浪",
+      "海岸"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_capetown",
+    "lat": -34.11,
+    "lng": 18.47,
+    "notes": "False Bay冲浪圣地，标志性的彩色更衣小屋是开普敦地标，适合初学者冲浪，水温比大西洋侧暖"
+  },
+  {
+    "id": "spot_kalk_bay",
+    "name": "卡尔克湾渔村",
+    "name_en": "Kalk Bay",
+    "category": [
+      "美食",
+      "历史遗迹",
+      "海岸"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 2.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_kalk_bay",
+    "lat": -34.13,
+    "lng": 18.45,
+    "notes": "开普半岛最有特色的渔村，有古董店、独立书店、咖啡馆和海鲜餐厅，必试Kalky's炸鱼薯条和The Brass Bell"
+  },
+  {
+    "id": "spot_simons_town",
+    "name": "西蒙斯镇",
+    "name_en": "Simon's Town",
+    "category": [
+      "历史遗迹",
+      "海岸"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_simons_town",
+    "lat": -34.19,
+    "lng": 18.43,
+    "notes": "南非海军基地所在地，维多利亚风格小镇，有海军博物馆和Boulders Beach企鹅滩"
+  },
+  {
+    "id": "spot_fish_hoek_beach",
+    "name": "鱼湾海滩",
+    "name_en": "Fish Hoek Beach",
+    "category": [
+      "沙滩",
+      "海岸"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_capetown",
+    "lat": -34.14,
+    "lng": 18.43,
+    "notes": "False Bay侧安全的游泳海滩，水温较暖，适合家庭，有防鲨网保护"
+  },
+  {
+    "id": "spot_scarborough_beach",
+    "name": "斯卡伯勒海滩",
+    "name_en": "Scarborough Beach",
+    "category": [
+      "沙滩",
+      "海岸"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_capetown",
+    "lat": -34.2,
+    "lng": 18.37,
+    "notes": "开普半岛西侧的隐秘海滩，远离游客区，适合冲浪和散步，附近有自然保护区"
+  },
+  {
+    "id": "spot_cape_point_lighthouse",
+    "name": "开普角灯塔",
+    "name_en": "Cape Point Lighthouse",
+    "category": [
+      "海岸",
+      "观景台",
+      "历史遗迹"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "一般",
+    "near_place": "place_capetown",
+    "lat": -34.3568,
+    "lng": 18.4738,
+    "notes": "好望角自然保护区内的制高点，可步行或乘坐缆车上山，灯塔建于1859年，可俯瞰整个半岛末端"
+  },
+  {
+    "id": "spot_district_six_museum",
+    "name": "第六区博物馆",
+    "name_en": "District Six Museum",
+    "category": [
+      "历史遗迹"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 1.5,
+    "ticket_price": 50,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_capetown",
+    "lat": -33.928,
+    "lng": 18.427,
+    "notes": "记录种族隔离时期6万居民被强制迁移的历史，有原街道地图和居民故事，开普敦必去的历史地标"
+  },
+  {
+    "id": "spot_bo_kaap",
+    "name": "波卡普区",
+    "name_en": "Bo-Kaap (Malay Quarter)",
+    "category": [
+      "历史遗迹",
+      "美食"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_capetown",
+    "lat": -33.923,
+    "lng": 18.417,
+    "notes": "开普敦标志性彩色房屋街区，马来裔社区，有Bo-Kaap Museum和传统Cape Malay美食(咖喱角、bobotie)"
+  },
+  {
+    "id": "spot_company_garden",
+    "name": "公司花园",
+    "name_en": "Company's Garden",
+    "category": [
+      "历史遗迹",
+      "徒步"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_capetown",
+    "lat": -33.929,
+    "lng": 18.419,
+    "notes": "开普敦市中心的古老花园，始建于1652年荷兰东印度公司时期，有350年历史的古树和松鼠"
+  },
+  {
+    "id": "spot_zeitz_mocaa",
+    "name": "Zeitz非洲当代艺术博物馆",
+    "name_en": "Zeitz MOCAA",
+    "category": [
+      "历史遗迹"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 3.0,
+    "ticket_price": 250,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_capetown",
+    "lat": -33.905,
+    "lng": 18.423,
+    "notes": "非洲最大当代艺术博物馆，位于V&A Waterfront的旧谷仓改造建筑内，建筑本身也是艺术品，周三免费"
+  },
+  {
+    "id": "spot_sea_point_promenade",
+    "name": "海角滨海步道",
+    "name_en": "Sea Point Promenade",
+    "category": [
+      "海岸",
+      "徒步"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_capetown",
+    "lat": -33.91,
+    "lng": 18.385,
+    "notes": "Sea Point到Clifton之间的海滨步道，约6km，可看大西洋日落、公共泳池和街头艺术"
+  },
+  {
+    "id": "spot_clifton_beaches",
+    "name": "克利夫顿海滩",
+    "name_en": "Clifton Beaches",
+    "category": [
+      "沙滩",
+      "海岸"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_capetown",
+    "lat": -33.94,
+    "lng": 18.375,
+    "notes": "开普敦最著名的4个相连海滩，2nd Beach最受欢迎，白沙细腻，背靠花岗岩巨石，大西洋侧水冷"
+  },
+  {
+    "id": "spot_greenmarket_square",
+    "name": "绿地广场",
+    "name_en": "Greenmarket Square",
+    "category": [
+      "历史遗迹",
+      "美食"
+    ],
+    "scenic_score": 6,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_capetown",
+    "lat": -33.923,
+    "lng": 18.421,
+    "notes": "开普敦市中心的露天市场，有非洲手工艺品、纪念品和街头艺人，可淘到木雕、珠饰和画作"
+  },
+  {
+    "id": "spot_woodhead_dam",
+    "name": "伍德黑德水坝",
+    "name_en": "Woodhead Dam",
+    "category": [
+      "徒步",
+      "观景台"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "一般",
+    "near_place": "place_capetown",
+    "lat": -33.965,
+    "lng": 18.395,
+    "notes": "桌山顶上的维多利亚时代水坝(1897年)，步行约45分钟可达，可远眺开普敦全景"
+  },
+  {
+    "id": "spot_constantia_wine",
+    "name": "康斯坦蒂亚酒庄区",
+    "name_en": "Constantia Wine Route",
+    "category": [
+      "葡萄酒庄"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 4.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_constantia",
+    "lat": -34.03,
+    "lng": 18.42,
+    "notes": "南非最古老的葡萄酒产区(1685年)，距开普敦市中心仅20分钟车程，有多家历史名庄"
+  },
+  {
+    "id": "spot_groot_constantia",
+    "name": "大康斯坦蒂亚酒庄",
+    "name_en": "Groot Constantia",
+    "category": [
+      "葡萄酒庄",
+      "历史遗迹"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 2.5,
+    "ticket_price": 100,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_constantia",
+    "lat": -34.028,
+    "lng": 18.42,
+    "notes": "南非最古老的酒庄(1685年)，有博物馆展示开普殖民历史，品酒+参观庄园，Grand Constance甜酒闻名世界"
+  },
+  {
+    "id": "spot_buitenverwachting",
+    "name": "比滕瓦赫廷酒庄",
+    "name_en": "Buitenverwachting",
+    "category": [
+      "葡萄酒庄",
+      "美食"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 2.0,
+    "ticket_price": 60,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_constantia",
+    "lat": -34.035,
+    "lng": 18.415,
+    "notes": "Constantia精品酒庄，以长相思和波尔多混酿闻名，餐厅被评为开普敦最佳酒庄餐厅之一"
+  },
+  {
+    "id": "spot_klein_constantia",
+    "name": "小康斯坦蒂亚酒庄",
+    "name_en": "Klein Constantia",
+    "category": [
+      "葡萄酒庄"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 2.0,
+    "ticket_price": 80,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_constantia",
+    "lat": -34.038,
+    "lng": 18.418,
+    "notes": "Constantia名庄，以Vin de Constance甜酒闻名(拿破仑流放圣赫勒拿岛时最爱的酒)"
+  },
+  {
+    "id": "spot_babylonstoren",
+    "name": "巴比伦斯托伦庄园",
+    "name_en": "Babylonstoren",
+    "category": [
+      "葡萄酒庄",
+      "徒步",
+      "美食"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 3.0,
+    "ticket_price": 100,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_stellenbosch",
+    "lat": -33.85,
+    "lng": 18.93,
+    "notes": "Franschhoek附近的300年历史农场，有300多种植物的有机花园、酒庄和两家餐厅，需提前预订花园导览"
+  },
+  {
+    "id": "spot_vergelegen",
+    "name": "费赫勒赫伦庄园",
+    "name_en": "Vergelegen",
+    "category": [
+      "葡萄酒庄",
+      "历史遗迹"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 2.5,
+    "ticket_price": 10,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_capetown",
+    "lat": -34.08,
+    "lng": 18.87,
+    "notes": "Somerset West的400年历史庄园，有古老橡树花园和历史建筑，品酒参观约2小时"
+  },
+  {
+    "id": "spot_franschhoek_wine_tram",
+    "name": "法国小镇品酒电车",
+    "name_en": "Franschhoek Wine Tram",
+    "category": [
+      "葡萄酒庄"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 6.0,
+    "ticket_price": 690,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_franschhoek",
+    "lat": -33.9167,
+    "lng": 19.1167,
+    "notes": "法国小镇的品酒观光电车/巴士，可选6-8家酒庄线路，含品酒和午餐，不用自己开车，需提前预约"
+  },
+  {
+    "id": "spot_paarl_rock",
+    "name": "帕尔岩",
+    "name_en": "Paarl Rock",
+    "category": [
+      "山脉",
+      "观景台"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "一般",
+    "near_place": "place_paarl",
+    "lat": -33.73,
+    "lng": 18.96,
+    "notes": "Paarl标志性的巨型花岗岩，可徒步攀登，山顶可俯瞰整个Paarl谷和葡萄园"
+  },
+  {
+    "id": "spot_spier_estate",
+    "name": "斯皮尔酒庄",
+    "name_en": "Spier Wine Estate",
+    "category": [
+      "葡萄酒庄",
+      "美食"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 3.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_stellenbosch",
+    "lat": -33.97,
+    "lng": 18.82,
+    "notes": "Stellenbosch附近大型酒庄，有老鹰表演、野餐、Segway游园和品酒，适合亲子"
+  },
+  {
+    "id": "spot_hex_river_pass",
+    "name": "赫克斯河谷山口",
+    "name_en": "Hex River Pass",
+    "category": [
+      "山脉",
+      "观景台",
+      "自驾"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "全年(2-3月葡萄收获季紫色山脉最美)",
+    "access_difficulty": "轻松",
+    "near_place": "place_worcester",
+    "lat": -33.55,
+    "lng": 19.65,
+    "notes": "N1公路穿越Hex River山脉的壮观山口，隧道前后风景截然不同，从开普酒乡进入卡鲁高原的分界点"
+  },
+  {
+    "id": "spot_matjiesfontein_village",
+    "name": "马奇斯方丹历史村",
+    "name_en": "Matjiesfontein Historic Village",
+    "category": [
+      "历史遗迹",
+      "文化体验"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_matjiesfontein",
+    "lat": -33.2333,
+    "lng": 20.5833,
+    "notes": "1884年由苏格兰人Logan建立的维多利亚时代小村，整个村庄被列为国家古迹，有The Lord Milner Hotel、老式红色双层巴士、橄榄油庄园和历史博物馆，N1自驾必停歇脚点"
+  },
+  {
+    "id": "spot_matjiesfontein_transport_museum",
+    "name": "马奇斯方丹交通博物馆",
+    "name_en": "Matjiesfontein Transport Museum",
+    "category": [
+      "历史遗迹"
+    ],
+    "scenic_score": 6,
+    "visit_hours": 1.0,
+    "ticket_price": 30,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_matjiesfontein",
+    "lat": -33.2333,
+    "lng": 20.5833,
+    "notes": "收藏古董汽车、火车车厢和布尔战争时期文物，了解卡鲁地区铁路历史"
+  },
+  {
+    "id": "spot_touws_river",
+    "name": "图斯河小镇",
+    "name_en": "Touws River",
+    "category": [
+      "小镇",
+      "中转站"
+    ],
+    "scenic_score": 4,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_touws_river",
+    "lat": -33.3333,
+    "lng": 20.0333,
+    "notes": "N1沿线小型铁路城镇，可作为从开普敦出发的中途加油休息点"
+  },
+  {
+    "id": "spot_karoo_national_park",
+    "name": "卡鲁国家公园",
+    "name_en": "Karoo National Park",
+    "category": [
+      "野生动物",
+      "国家公园",
+      "徒步"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 4.0,
+    "ticket_price": 252,
+    "ticket_currency": "ZAR",
+    "best_season": "全年(春季9-10月野花季最佳)",
+    "access_difficulty": "轻松",
+    "near_place": "place_beaufort_west",
+    "lat": -32.35,
+    "lng": 22.55,
+    "notes": "南非面积最大的自然保护区之一，位于大卡鲁地区，有斑马、角马、犀牛等，自驾游猎路线约40km，也可以徒步。比克鲁格安静很多，适合喜欢清静的游客"
+  },
+  {
+    "id": "spot_chris_barnard_museum",
+    "name": "克里斯·巴纳德博物馆",
+    "name_en": "Chris Barnard Museum",
+    "category": [
+      "历史遗迹"
+    ],
+    "scenic_score": 6,
+    "visit_hours": 1.0,
+    "ticket_price": 30,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_beaufort_west",
+    "lat": -32.35,
+    "lng": 22.5833,
+    "notes": "纪念世界首例心脏移植手术医生克里斯·巴纳德的博物馆，他出生在博福特西，馆内有手术器械和生平介绍"
+  },
+  {
+    "id": "spot_beaufort_west_church",
+    "name": "博福特西荷兰归正会教堂",
+    "name_en": "Dutch Reformed Church Beaufort West",
+    "category": [
+      "历史遗迹"
+    ],
+    "scenic_score": 5,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_beaufort_west",
+    "lat": -32.3533,
+    "lng": 22.58,
+    "notes": "1869年建成的砂岩教堂，是卡鲁高原的标志性建筑，内部有精致的木质天花板"
+  },
+  {
+    "id": "spot_three_sisters",
+    "name": "三姐妹岩",
+    "name_en": "Three Sisters",
+    "category": [
+      "山脉",
+      "观景台",
+      "自驾"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_beaufort_west",
+    "lat": -31.8833,
+    "lng": 24.0833,
+    "notes": "N1公路旁三座形似姐妹的平顶山峰，卡鲁高原标志性地标，可在路边停车拍照，日出日落时分最美"
+  },
+  {
+    "id": "spot_coleskop_viewpoint",
+    "name": "科尔斯科普山观景点",
+    "name_en": "Coleskop Viewpoint",
+    "category": [
+      "山脉",
+      "观景台"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_colesberg",
+    "lat": -30.7167,
+    "lng": 25.0833,
+    "notes": "科尔斯伯格镇旁的标志性山丘，曾是19世纪边境战争的瞭望点，登上可俯瞰整个卡鲁高原和小镇"
+  },
+  {
+    "id": "spot_colesberg_museum",
+    "name": "科尔斯伯格博物馆",
+    "name_en": "Colesberg Museum",
+    "category": [
+      "历史遗迹"
+    ],
+    "scenic_score": 5,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_colesberg",
+    "lat": -30.7167,
+    "lng": 25.1,
+    "notes": "展示科尔斯伯格地区殖民和边境战争历史，包括早期布尔人农场生活和格里夸人文化"
+  },
+  {
+    "id": "spot_gariep_dam",
+    "name": "加里普大坝",
+    "name_en": "Gariep Dam",
+    "category": [
+      "观景台",
+      "水上运动"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年(夏季水上运动最佳)",
+    "access_difficulty": "轻松",
+    "near_place": "place_colesberg",
+    "lat": -30.6167,
+    "lng": 25.5167,
+    "notes": "南非最大淡水坝，位于科尔斯伯格东北约50km，可进行帆船、钓鱼等活动，大坝本身也是一处壮观的人造景观"
+  },
+  {
+    "id": "spot_anglo_boer_war_museum",
+    "name": "英布战争博物馆",
+    "name_en": "Anglo-Boer War Museum",
+    "category": [
+      "历史遗迹"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 40,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_bloemfontein",
+    "lat": -29.1206,
+    "lng": 26.2041,
+    "notes": "南非最重要的英布战争博物馆，详细展示了1899-1902年两次英布战争的历史，收藏丰富，包含大量文物、照片和艺术品"
+  },
+  {
+    "id": "spot_naval_hill",
+    "name": "海军山自然保护区",
+    "name_en": "Naval Hill Nature Reserve",
+    "category": [
+      "观景台",
+      "自然保护区"
+    ],
+    "scenic_score": 6,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_bloemfontein",
+    "lat": -29.0986,
+    "lng": 26.21,
+    "notes": "位于布隆方丹市中心的小山丘，可俯瞰全城景色，山上有白色大佛雕像(Nelson Mandela statue)，也是观赏日落的好去处"
+  },
+  {
+    "id": "spot_oliewenhuis_art_museum",
+    "name": "橄榄屋艺术博物馆",
+    "name_en": "Oliewenhuis Art Museum",
+    "category": [
+      "历史遗迹"
+    ],
+    "scenic_score": 6,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_bloemfontein",
+    "lat": -29.0947,
+    "lng": 26.2278,
+    "notes": "建于1941年的荷兰式建筑，现为南非艺术博物馆，收藏南非及国际艺术品，周围有美丽的花园和雕塑公园"
+  },
+  {
+    "id": "spot_kings_park",
+    "name": "国王公园",
+    "name_en": "Kings Park",
+    "category": [
+      "徒步"
+    ],
+    "scenic_score": 5,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_bloemfontein",
+    "lat": -29.0989,
+    "lng": 26.2247,
+    "notes": "布隆方丹市中心公园，有大片绿地和花卉，适合散步休憩，是当地人休闲的好去处"
+  },
+  {
+    "id": "spot_hanover_olive_schreiner_museum",
+    "name": "奥莉芙·施赖纳博物馆",
+    "name_en": "Olive Schreiner House Museum",
+    "category": [
+      "历史遗迹"
+    ],
+    "scenic_score": 5,
+    "visit_hours": 1.0,
+    "ticket_price": 30,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_hanover",
+    "lat": -31.0681,
+    "lng": 24.4153,
+    "notes": "南非著名女作家奥莉芙·施赖纳(《非洲农场的故事》作者)的故居，展示了她的生平和文学成就，哈诺弗小镇也因她而闻名"
+  },
+  {
+    "id": "spot_richmond_book_town",
+    "name": "里士满书镇",
+    "name_en": "Richmond Book Town",
+    "category": [
+      "历史遗迹"
+    ],
+    "scenic_score": 5,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_richmond",
+    "lat": -31.4022,
+    "lng": 23.9475,
+    "notes": "南非首个被认证的书镇(Book Town)，小镇上有多家二手书店、古董书店，充满文艺气息，适合爱书人驻足"
+  },
+  {
+    "id": "spot_kroonstad_kroonpark",
+    "name": "克龙公园水上运动中心",
+    "name_en": "Kroonpark Dam Resort",
+    "category": [
+      "水上运动"
+    ],
+    "scenic_score": 5,
+    "visit_hours": 2.0,
+    "ticket_price": 50,
+    "ticket_currency": "ZAR",
+    "best_season": "全年(夏季最佳)",
+    "access_difficulty": "轻松",
+    "near_place": "place_kroonstad",
+    "lat": -27.6667,
+    "lng": 27.2167,
+    "notes": "位于Vaal河畔的水上运动中心，可进行帆船、钓鱼、划船等活动，是N1长途驾驶途中不错的休息站"
+  },
+  {
+    "id": "spot_sudwala_caves",
+    "name": "苏德瓦拉洞穴",
+    "name_en": "Sudwala Caves",
+    "category": [
+      "溶洞",
+      "历史遗迹"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 1.5,
+    "ticket_price": 120,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "一般",
+    "near_place": "place_nelspruit",
+    "lat": -25.3667,
+    "lng": 30.7167,
+    "notes": "约2.4亿年历史的世界最古老洞穴之一，壮观的钟乳石和石笋 formations"
+  },
+  {
+    "id": "spot_lowveld_botanical_garden",
+    "name": "低地植物园",
+    "name_en": "Lowveld National Botanical Garden",
+    "category": [
+      "自然保护区",
+      "森林"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 80,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_nelspruit",
+    "lat": -25.4667,
+    "lng": 30.9833,
+    "notes": "159公顷，以苏铁和亚热带植物闻名，Nels河和鳄鱼河交汇处"
+  },
+  {
+    "id": "spot_graskop_gorge_lift",
+    "name": "格拉斯科普峡谷电梯",
+    "name_en": "Graskop Gorge Lift",
+    "category": [
+      "观景台",
+      "极限运动"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 2.0,
+    "ticket_price": 150,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_graskop",
+    "lat": -24.9333,
+    "lng": 30.85,
+    "notes": "观景电梯下降至峡谷底部，配有森林步道，全景 Route 必游"
+  },
+  {
+    "id": "spot_harries_pancakes",
+    "name": "哈里煎饼店",
+    "name_en": "Harrie's Pancakes",
+    "category": [
+      "美食"
+    ],
+    "scenic_score": 6,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_graskop",
+    "lat": -24.9333,
+    "lng": 30.85,
+    "notes": "格拉斯科普著名煎饼餐厅，各种甜咸口味，全景 Route 经典美食站"
+  },
+  {
+    "id": "spot_mac_mac_falls",
+    "name": "麦克麦克瀑布",
+    "name_en": "Mac-Mac Falls",
+    "category": [
+      "观景台",
+      "徒步"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 1.0,
+    "ticket_price": 30,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_graskop",
+    "lat": -25.0833,
+    "lng": 30.8167,
+    "notes": "双子瀑布，落差约65米，位于Sabie附近的R532公路旁"
+  },
+  {
+    "id": "spot_kaapsehoop_wild_horses",
+    "name": "开普斯胡普野马",
+    "name_en": "Kaapsehoop Wild Horses",
+    "category": [
+      "野生动物",
+      "文化体验"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_kaapsehoop",
+    "lat": -25.5833,
+    "lng": 30.7833,
+    "notes": "村庄中自由漫步的野马群，起源有争议(布尔战争遗弃或采矿逃脱)"
+  },
+  {
+    "id": "spot_blue_swallow_reserve",
+    "name": "蓝燕自然保护区",
+    "name_en": "Blue Swallow Nature Reserve",
+    "category": [
+      "自然保护区",
+      "野生动物"
+    ],
+    "scenic_score": 6,
+    "visit_hours": 2.0,
+    "ticket_price": 50,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "一般",
+    "near_place": "place_kaapsehoop",
+    "lat": -25.5667,
+    "lng": 30.8,
+    "notes": "保护濒危蓝燕的自然保护区，有徒步小径"
+  },
+  {
+    "id": "spot_nkuhlu_picnic",
+    "name": "恩库赫鲁野餐点",
+    "name_en": "Nkuhlu Picnic Site",
+    "category": [
+      "Safari",
+      "野生动物"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -24.95,
+    "lng": 31.62,
+    "notes": "S1萨比河路边的河畔野餐点，常有动物出没"
+  },
+  {
+    "id": "spot_afsaal_picnic",
+    "name": "阿夫萨尔野餐点",
+    "name_en": "Afsaal Picnic Site",
+    "category": [
+      "Safari"
+    ],
+    "scenic_score": 6,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -25.1,
+    "lng": 31.55,
+    "notes": "Skukuza和Malelane之间的野餐点"
+  },
+  {
+    "id": "spot_matjulu_waterhole",
+    "name": "马朱鲁水坑",
+    "name_en": "Matjulu Waterhole",
+    "category": [
+      "野生动物",
+      "Safari"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "旱季(5-9月)",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -25.15,
+    "lng": 31.48,
+    "notes": "Skukuza南侧的知名观赏点，旱季动物聚集"
+  },
+  {
+    "id": "spot_mlondozi_dam",
+    "name": "姆隆多齐水坝",
+    "name_en": "Mlondozi Dam",
+    "category": [
+      "野生动物",
+      "观景台"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -25.08,
+    "lng": 31.9,
+    "notes": "Lower Sabie附近的水坝，壮丽全景，大型动物常出没"
+  },
+  {
+    "id": "spot_nhlanguleni_waterhole",
+    "name": "恩兰古莱尼水坑",
+    "name_en": "Nhlanguleni Waterhole",
+    "category": [
+      "野生动物",
+      "Safari"
+    ],
+    "scenic_score": 6,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "旱季(5-9月)",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -24.85,
+    "lng": 31.65,
+    "notes": "Skukuza北部的可靠观赏水坑"
+  },
+  {
+    "id": "spot_wolhuter_trail",
+    "name": "沃尔胡特步道",
+    "name_en": "Wolhuter Wilderness Trail",
+    "category": [
+      "徒步",
+      "野生动物"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 16.0,
+    "ticket_price": 3500,
+    "ticket_currency": "ZAR",
+    "best_season": "5-9月",
+    "access_difficulty": "较难",
+    "near_place": "place_hazyview",
+    "lat": -25.05,
+    "lng": 31.5,
+    "notes": "Skukuza附近的2夜丛林徒步步道，需预约向导"
+  },
+  {
+    "id": "spot_olifants_rest_camp",
+    "name": "奥利凡茨营地",
+    "name_en": "Olifants Rest Camp",
+    "category": [
+      "Safari",
+      "观景台"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_phalaborwa",
+    "lat": -24.0167,
+    "lng": 31.7333,
+    "notes": "坐落在悬崖上俯瞰Olifants河谷，克鲁格最佳观景营地之一"
+  },
+  {
+    "id": "spot_engelhard_dam",
+    "name": "恩格尔哈德水坝",
+    "name_en": "Engelhard Dam",
+    "category": [
+      "野生动物",
+      "Safari"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "旱季(5-9月)",
+    "access_difficulty": "轻松",
+    "near_place": "place_phalaborwa",
+    "lat": -23.9,
+    "lng": 31.55,
+    "notes": "Letaba附近的大象观测热点水坝"
+  },
+  {
+    "id": "spot_tsendze_camp",
+    "name": "曾泽营地",
+    "name_en": "Tsendze Rustic Camp",
+    "category": [
+      "Safari"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 8.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_phalaborwa",
+    "lat": -24.1,
+    "lng": 31.75,
+    "notes": "Letaba南侧的简朴营地，无电力供应，原生态体验"
+  },
+  {
+    "id": "spot_mooiplaas_picnic",
+    "name": "穆伊普拉斯野餐点",
+    "name_en": "Mooiplaas Picnic Site",
+    "category": [
+      "Safari"
+    ],
+    "scenic_score": 6,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_phalaborwa",
+    "lat": -24.2,
+    "lng": 31.6,
+    "notes": "Letaba和Satara之间的野餐点"
+  },
+  {
+    "id": "spot_hippo_pool_lower_sabie",
+    "name": "河马池",
+    "name_en": "Hippo Pool (Lower Sabie)",
+    "category": [
+      "野生动物",
+      "Safari"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -25.13,
+    "lng": 31.92,
+    "notes": "Lower Sabie附近著名的河马观测点"
+  },
+  {
+    "id": "spot_nwatimhiri_dam",
+    "name": "恩瓦提米里水坝",
+    "name_en": "N'watimhiri Dam",
+    "category": [
+      "野生动物",
+      "Safari"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "旱季(5-9月)",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -25.08,
+    "lng": 31.88,
+    "notes": "Lower Sabie区域的可靠水坑，旱季吸引大量动物"
+  },
+  {
+    "id": "spot_nhlowa_road",
+    "name": "恩赫洛瓦路",
+    "name_en": "Nhlowa Road (S137)",
+    "category": [
+      "Safari",
+      "野生动物"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_hazyview",
+    "lat": -25.1,
+    "lng": 31.85,
+    "notes": "Lower Sabie附近的S137景观路，以优秀动物观赏闻名"
+  },
+  {
+    "id": "spot_pinnacle_point_caves",
+    "name": "尖顶角洞穴",
+    "name_en": "Pinnacle Point Caves",
+    "category": [
+      "历史遗迹",
+      "海岸"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 2.0,
+    "ticket_price": 350,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "一般",
+    "near_place": "place_mossel_bay",
+    "lat": -34.2167,
+    "lng": 22.0833,
+    "notes": "人类起源遗址，发现16万年前早期人类使用贝壳和红色赭石的证据，联合国世界遗产潜力地"
+  },
+  {
+    "id": "spot_humansdorp",
+    "name": "胡曼斯多普",
+    "name_en": "Humansdorp",
+    "category": [
+      "中转站"
+    ],
+    "scenic_score": 4,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_jeffreys_bay",
+    "lat": -34.0333,
+    "lng": 24.7667,
+    "notes": "PE到花园大道的中转补给站，Jeffreys Bay附近"
+  },
+  {
+    "id": "spot_ronnies_sex_shop",
+    "name": "罗尼酒馆",
+    "name_en": "Ronnie's Sex Shop",
+    "category": [
+      "美食",
+      "文化体验"
+    ],
+    "scenic_score": 6,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_barrydale",
+    "lat": -33.85,
+    "lng": 20.85,
+    "notes": "R62上著名的怪趣路边酒吧，涂满签名和旗帜的标志性南非公路文化地标"
+  },
+  {
+    "id": "spot_kleinmond_beach",
+    "name": "克莱因蒙德海滩",
+    "name_en": "Kleinmond Beach",
+    "category": [
+      "沙滩",
+      "观鲸"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 1.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_kleinmond",
+    "lat": -34.35,
+    "lng": 19.0333,
+    "notes": "宁静的海滨小镇，可观赏南露脊鲸(6-11月)，有泻湖和河口"
+  },
+  {
+    "id": "spot_kirstenbosch_boomslang",
+    "name": "克斯滕伯格树冠步道",
+    "name_en": "Kirstenbosch Boomslang Canopy Walkway",
+    "category": [
+      "自然保护区",
+      "徒步"
+    ],
+    "scenic_score": 8,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_capetown",
+    "lat": -33.9833,
+    "lng": 18.4333,
+    "notes": "克斯滕伯格植物园内的树冠步道，蜿蜒于树冠之间，免费(含植物园门票)"
+  },
+  {
+    "id": "spot_woodstock_old_biscuit_mill",
+    "name": "伍德斯托克老磨坊",
+    "name_en": "Old Biscuit Mill (Woodstock)",
+    "category": [
+      "美食",
+      "文化体验"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 2.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_capetown",
+    "lat": -33.9333,
+    "lng": 18.45,
+    "notes": "伍德斯托克区的创意集市和美食广场，周六Neighbourgoods Market最热闹"
+  },
+  {
+    "id": "spot_flying_dutchman_funicular",
+    "name": "飞翔荷兰人缆车",
+    "name_en": "Flying Dutchman Funicular",
+    "category": [
+      "观景台"
+    ],
+    "scenic_score": 7,
+    "visit_hours": 0.5,
+    "ticket_price": 85,
+    "ticket_currency": "ZAR",
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_simons_town",
+    "lat": -34.3567,
+    "lng": 18.4736,
+    "notes": "Cape Point的齿轨缆车，轻松到达老灯塔观景台"
+  },
+  {
+    "id": "spot_platteklip_gorge",
+    "name": "普拉特克利普峡谷步道",
+    "name_en": "Platteklip Gorge Trail",
+    "category": [
+      "徒步",
+      "山脉"
+    ],
+    "scenic_score": 9,
+    "visit_hours": 3.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "较难",
+    "near_place": "place_capetown",
+    "lat": -33.955,
+    "lng": 18.405,
+    "notes": "桌山最经典的徒步路线，直上峡谷到达山顶，约2.5小时上升"
+  },
+  {
+    "id": "spot_colesberg_koppie",
+    "name": "科尔斯伯格山丘",
+    "name_en": "Colesberg Koppie",
+    "category": [
+      "观景台",
+      "历史遗迹"
+    ],
+    "scenic_score": 6,
+    "visit_hours": 1.0,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "一般",
+    "near_place": "place_colesberg",
+    "lat": -30.7167,
+    "lng": 25.1,
+    "notes": "科尔斯伯格标志性的锥形山丘，可登顶俯瞰小镇和周围高原"
+  },
+  {
+    "id": "spot_laingsburg_flood_memorial",
+    "name": "朗斯堡洪水纪念碑",
+    "name_en": "Laingsburg Flood Memorial",
+    "category": [
+      "历史遗迹"
+    ],
+    "scenic_score": 5,
+    "visit_hours": 0.5,
+    "ticket_price": 0,
+    "best_season": "全年",
+    "access_difficulty": "轻松",
+    "near_place": "place_laingsburg",
+    "lat": -33.2,
+    "lng": 20.85,
+    "notes": "纪念1981年毁灭性洪水的纪念碑，104人遇难"
+  }
+]

@@ -1,0 +1,982 @@
+{
+  "成都": {
+    "id": "place_chengdu",
+    "type": "Place"
+  },
+  "雅安": {
+    "id": "place_yaan",
+    "type": "Place"
+  },
+  "泸定": {
+    "id": "place_luding",
+    "type": "Place"
+  },
+  "康定": {
+    "id": "place_kangding",
+    "type": "Place"
+  },
+  "新都桥": {
+    "id": "place_xinduqiao",
+    "type": "Place"
+  },
+  "丹巴": {
+    "id": "place_danba",
+    "type": "Place"
+  },
+  "八美": {
+    "id": "place_bamei",
+    "type": "Place"
+  },
+  "道孚": {
+    "id": "place_daofu",
+    "type": "Place"
+  },
+  "炉霍": {
+    "id": "place_luhuo",
+    "type": "Place"
+  },
+  "甘孜": {
+    "id": "place_ganzi",
+    "type": "Place"
+  },
+  "甘孜县": {
+    "id": "place_ganzi",
+    "type": "Place"
+  },
+  "德格": {
+    "id": "place_dege",
+    "type": "Place"
+  },
+  "色达": {
+    "id": "place_seda",
+    "type": "Place"
+  },
+  "壤塘": {
+    "id": "place_rangtang",
+    "type": "Place"
+  },
+  "新龙": {
+    "id": "place_xinlong",
+    "type": "Place"
+  },
+  "理县": {
+    "id": "place_lixian",
+    "type": "Place"
+  },
+  "小金": {
+    "id": "place_xiaojin",
+    "type": "Place"
+  },
+  "日隆": {
+    "id": "place_rilong",
+    "type": "Place"
+  },
+  "雅江": {
+    "id": "place_yajiang",
+    "type": "Place"
+  },
+  "理塘": {
+    "id": "place_litang",
+    "type": "Place"
+  },
+  "稻城": {
+    "id": "place_daocheng",
+    "type": "Place"
+  },
+  "巴塘": {
+    "id": "place_batang",
+    "type": "Place"
+  },
+  "九龙": {
+    "id": "place_jiulong",
+    "type": "Place"
+  },
+  "汶川": {
+    "id": "place_wenchuan",
+    "type": "Place"
+  },
+  "茂县": {
+    "id": "place_maoxian",
+    "type": "Place"
+  },
+  "松潘": {
+    "id": "place_songpan",
+    "type": "Place"
+  },
+  "九寨沟县": {
+    "id": "place_jiuzhaigou",
+    "type": "Place"
+  },
+  "马尔康": {
+    "id": "place_maerkang",
+    "type": "Place"
+  },
+  "金川": {
+    "id": "place_jinchuan",
+    "type": "Place"
+  },
+  "黑水": {
+    "id": "place_heishui",
+    "type": "Place"
+  },
+  "红原": {
+    "id": "place_hongyuan",
+    "type": "Place"
+  },
+  "若尔盖": {
+    "id": "place_zoige",
+    "type": "Place"
+  },
+  "海螺沟": {
+    "id": "spot_hailuogou",
+    "type": "Spot"
+  },
+  "木格措": {
+    "id": "spot_mugecuo",
+    "type": "Spot"
+  },
+  "塔公草原": {
+    "id": "spot_tagong",
+    "type": "Spot"
+  },
+  "塔公": {
+    "id": "spot_tagong",
+    "type": "Spot"
+  },
+  "甲居藏寨": {
+    "id": "spot_jiaju",
+    "type": "Spot"
+  },
+  "甲居": {
+    "id": "spot_jiaju",
+    "type": "Spot"
+  },
+  "四姑娘山": {
+    "id": "spot_siguniang",
+    "type": "Spot"
+  },
+  "贡嘎雪山": {
+    "id": "spot_gongga",
+    "type": "Spot"
+  },
+  "贡嘎": {
+    "id": "spot_gongga",
+    "type": "Spot"
+  },
+  "贡嘎山": {
+    "id": "spot_gongga",
+    "type": "Spot"
+  },
+  "毕棚沟": {
+    "id": "spot_bipenggou",
+    "type": "Spot"
+  },
+  "雅拉雪山": {
+    "id": "spot_yala",
+    "type": "Spot"
+  },
+  "雅拉": {
+    "id": "spot_yala",
+    "type": "Spot"
+  },
+  "花湖": {
+    "id": "spot_huahu",
+    "type": "Spot"
+  },
+  "色达五明佛学院": {
+    "id": "spot_seda",
+    "type": "Spot"
+  },
+  "佛学院": {
+    "id": "spot_seda",
+    "type": "Spot"
+  },
+  "五明佛学院": {
+    "id": "spot_seda",
+    "type": "Spot"
+  },
+  "稻城亚丁": {
+    "id": "spot_yading",
+    "type": "Spot"
+  },
+  "亚丁": {
+    "id": "spot_yading",
+    "type": "Spot"
+  },
+  "折多山观景台": {
+    "id": "spot_zheduoshan",
+    "type": "Spot"
+  },
+  "海子山": {
+    "id": "spot_haizi",
+    "type": "Spot"
+  },
+  "新都桥摄影天堂": {
+    "id": "spot_xinduqiao",
+    "type": "Spot"
+  },
+  "摄影天堂": {
+    "id": "spot_xinduqiao",
+    "type": "Spot"
+  },
+  "措普沟": {
+    "id": "spot_gou",
+    "type": "Spot"
+  },
+  "九寨沟": {
+    "id": "spot_jiuzhaigou",
+    "type": "Spot"
+  },
+  "黄龙": {
+    "id": "spot_huanglong",
+    "type": "Spot"
+  },
+  "若尔盖大草原": {
+    "id": "spot_ruergai_grassland",
+    "type": "Spot"
+  },
+  "若尔盖草原": {
+    "id": "spot_ruergai_grassland",
+    "type": "Spot"
+  },
+  "红原草原": {
+    "id": "spot_hongyuan_grassland",
+    "type": "Spot"
+  },
+  "红原大草原": {
+    "id": "spot_hongyuan_grassland",
+    "type": "Spot"
+  },
+  "莲花湖": {
+    "id": "spot_lianhua_lake",
+    "type": "Spot"
+  },
+  "鱼子西": {
+    "id": "spot_yuzixi",
+    "type": "Spot"
+  },
+  "墨石公园": {
+    "id": "spot_moshi",
+    "type": "Spot"
+  },
+  "塔公寺": {
+    "id": "spot_tagongsi",
+    "type": "Spot"
+  },
+  "长青春科尔寺": {
+    "id": "spot_changqing",
+    "type": "Spot"
+  },
+  "毛垭大草原": {
+    "id": "spot_maoya",
+    "type": "Spot"
+  },
+  "毛垭大草坝": {
+    "id": "spot_maoya",
+    "type": "Spot"
+  },
+  "天葬台": {
+    "id": "spot_tianzangtai",
+    "type": "Spot"
+  },
+  "卡萨湖": {
+    "id": "spot_kasa_lake",
+    "type": "Spot"
+  },
+  "龙灯草原": {
+    "id": "spot_longdeng",
+    "type": "Spot"
+  },
+  "玉隆拉措": {
+    "id": "spot_yulonglacuo",
+    "type": "Spot"
+  },
+  "新路海": {
+    "id": "spot_yulonglacuo",
+    "type": "Spot"
+  },
+  "德格印经院": {
+    "id": "spot_degePrinting",
+    "type": "Spot"
+  },
+  "伍须海": {
+    "id": "spot_wuxuhai",
+    "type": "Spot"
+  },
+  "炉霍温泉": {
+    "id": "spot_luhuohotspring",
+    "type": "Spot"
+  },
+  "折多山": {
+    "id": "waypoint_zheduoshan",
+    "type": "Waypoint"
+  },
+  "折多山垭口": {
+    "id": "waypoint_zheduoshan",
+    "type": "Waypoint"
+  },
+  "剪子弯山": {
+    "id": "waypoint_jianziwan",
+    "type": "Waypoint"
+  },
+  "剪子弯": {
+    "id": "waypoint_jianziwan",
+    "type": "Waypoint"
+  },
+  "卡子拉山": {
+    "id": "waypoint_kazila",
+    "type": "Waypoint"
+  },
+  "高尔寺山": {
+    "id": "waypoint_gaor",
+    "type": "Waypoint"
+  },
+  "海子山垭口": {
+    "id": "waypoint_haizi",
+    "type": "Waypoint"
+  },
+  "巴朗山": {
+    "id": "waypoint_balang",
+    "type": "Waypoint"
+  },
+  "巴朗山垭口": {
+    "id": "waypoint_balang",
+    "type": "Waypoint"
+  },
+  "磨西隧道": {
+    "id": "waypoint_muo",
+    "type": "Waypoint"
+  },
+  "泸定桥": {
+    "id": "waypoint_luqiao",
+    "type": "Waypoint"
+  },
+  "惠远寺": {
+    "id": "spot_huiyuan",
+    "type": "Spot"
+  },
+  "金刚寺": {
+    "id": "spot_jingang",
+    "type": "Spot"
+  },
+  "南无寺": {
+    "id": "spot_namo",
+    "type": "Spot"
+  },
+  "高尔寺": {
+    "id": "spot_gaoertemple",
+    "type": "Spot"
+  },
+  "灵雀寺": {
+    "id": "spot_lingque",
+    "type": "Spot"
+  },
+  "寿灵寺": {
+    "id": "spot_shouling",
+    "type": "Spot"
+  },
+  "甘孜寺": {
+    "id": "spot_ganzitemple",
+    "type": "Spot"
+  },
+  "八邦寺": {
+    "id": "spot_babang",
+    "type": "Spot"
+  },
+  "更庆寺": {
+    "id": "spot_gengqing",
+    "type": "Spot"
+  },
+  "噶陀寺": {
+    "id": "spot_getuo",
+    "type": "Spot"
+  },
+  "竹庆寺": {
+    "id": "spot_zhuqing",
+    "type": "Spot"
+  },
+  "金川观音桥寺": {
+    "id": "spot_guanyinqiao",
+    "type": "Spot"
+  },
+  "观音桥寺": {
+    "id": "spot_guanyinqiao",
+    "type": "Spot"
+  },
+  "卓克基土司官寨": {
+    "id": "spot_zhuokeji",
+    "type": "Spot"
+  },
+  "卓克基": {
+    "id": "spot_zhuokeji",
+    "type": "Spot"
+  },
+  "官寨": {
+    "id": "spot_zhuokeji",
+    "type": "Spot"
+  },
+  "亚拉寺": {
+    "id": "spot_yalatemple",
+    "type": "Spot"
+  },
+  "达绒寺": {
+    "id": "spot_darong",
+    "type": "Spot"
+  },
+  "章绒寺": {
+    "id": "spot_zhangrong",
+    "type": "Spot"
+  },
+  "热乌寺": {
+    "id": "spot_rewu",
+    "type": "Spot"
+  },
+  "雄龙扎嘎寺": {
+    "id": "spot_xionglong",
+    "type": "Spot"
+  },
+  "中扎西曲林寺": {
+    "id": "spot_zhaxiquelin",
+    "type": "Spot"
+  },
+  "扎西曲林寺": {
+    "id": "spot_zhaxiquelin",
+    "type": "Spot"
+  },
+  "觉吾寺": {
+    "id": "spot_juewu",
+    "type": "Spot"
+  },
+  "二郎山隧道": {
+    "id": "waypoint_erglang",
+    "type": "Waypoint"
+  },
+  "二郎山": {
+    "id": "waypoint_erglang",
+    "type": "Waypoint"
+  },
+  "鹧鸪山隧道": {
+    "id": "waypoint_zhegu",
+    "type": "Waypoint"
+  },
+  "鹧鸪山": {
+    "id": "waypoint_zhegu",
+    "type": "Waypoint"
+  },
+  "雀儿山隧道": {
+    "id": "waypoint_queershan",
+    "type": "Waypoint"
+  },
+  "雀儿山": {
+    "id": "waypoint_queershan",
+    "type": "Waypoint"
+  },
+  "宗巴拉山": {
+    "id": "waypoint_zongbala",
+    "type": "Waypoint"
+  },
+  "莫拉山": {
+    "id": "waypoint_mola",
+    "type": "Waypoint"
+  },
+  "波瓦山": {
+    "id": "waypoint_bowa",
+    "type": "Waypoint"
+  },
+  "龙灯山": {
+    "id": "waypoint_longdeng",
+    "type": "Waypoint"
+  },
+  "老折山": {
+    "id": "waypoint_laozhe",
+    "type": "Waypoint"
+  },
+  "日尔郎山": {
+    "id": "waypoint_rerlang",
+    "type": "Waypoint"
+  },
+  "青山垭口": {
+    "id": "waypoint_qingshan",
+    "type": "Waypoint"
+  },
+  "杜鹃山": {
+    "id": "waypoint_dujuanshan",
+    "type": "Waypoint"
+  },
+  "昌列山": {
+    "id": "waypoint_changlieshan",
+    "type": "Waypoint"
+  },
+  "夹金山": {
+    "id": "waypoint_jiajin",
+    "type": "Waypoint"
+  },
+  "夹金山垭口": {
+    "id": "waypoint_jiajin",
+    "type": "Waypoint"
+  },
+  "雅克夏雪山": {
+    "id": "waypoint_yakexia",
+    "type": "Waypoint"
+  },
+  "雅克夏": {
+    "id": "waypoint_yakexia",
+    "type": "Waypoint"
+  },
+  "大雪山垭口": {
+    "id": "waypoint_daxueshan",
+    "type": "Waypoint"
+  },
+  "大雪山": {
+    "id": "waypoint_daxueshan",
+    "type": "Waypoint"
+  },
+  "子梅垭口": {
+    "id": "waypoint_ziduoshan",
+    "type": "Waypoint"
+  },
+  "子梅": {
+    "id": "spot_zimei",
+    "type": "Spot"
+  },
+  "雅哈垭口": {
+    "id": "waypoint_yahayakou",
+    "type": "Waypoint"
+  },
+  "光头山": {
+    "id": "spot_guangtou",
+    "type": "Spot"
+  },
+  "塔公草原观景台": {
+    "id": "spot_tagong_view",
+    "type": "Spot"
+  },
+  "黑石城": {
+    "id": "waypoint_tuofengguan",
+    "type": "Waypoint"
+  },
+  "梭坡碉楼": {
+    "id": "spot_suopo",
+    "type": "Spot"
+  },
+  "梭坡": {
+    "id": "spot_suopo",
+    "type": "Spot"
+  },
+  "天路十八弯": {
+    "id": "spot_tianlu",
+    "type": "Spot"
+  },
+  "卡子拉山观景台": {
+    "id": "spot_kazila_view",
+    "type": "Spot"
+  },
+  "剪子弯山观景台": {
+    "id": "spot_jianziwan_view",
+    "type": "Spot"
+  },
+  "玛吉垭口": {
+    "id": "spot_maji",
+    "type": "Spot"
+  },
+  "兔儿山观景台": {
+    "id": "spot_tuer",
+    "type": "Spot"
+  },
+  "稻城白塔": {
+    "id": "spot_baita",
+    "type": "Spot"
+  },
+  "尊胜塔林": {
+    "id": "spot_baita",
+    "type": "Spot"
+  },
+  "格聂之眼": {
+    "id": "spot_geneye",
+    "type": "Spot"
+  },
+  "猫鼻梁": {
+    "id": "spot_maobiling",
+    "type": "Spot"
+  },
+  "猫鼻梁观景台": {
+    "id": "spot_maobiling",
+    "type": "Spot"
+  },
+  "达古冰川": {
+    "id": "spot_dagu",
+    "type": "Spot"
+  },
+  "牛背山": {
+    "id": "waypoint_niupeishan",
+    "type": "Waypoint"
+  },
+  "阿坝": {
+    "id": "place_abaxian",
+    "type": "Place"
+  },
+  "阿坝镇": {
+    "id": "place_abaxian",
+    "type": "Place"
+  },
+  "石渠": {
+    "id": "place_shiqu",
+    "type": "Place"
+  },
+  "石渠县": {
+    "id": "place_shiqu",
+    "type": "Place"
+  },
+  "白玉": {
+    "id": "place_baiyu",
+    "type": "Place"
+  },
+  "白玉县": {
+    "id": "place_baiyu",
+    "type": "Place"
+  },
+  "得荣": {
+    "id": "place_derong",
+    "type": "Place"
+  },
+  "得荣县": {
+    "id": "place_derong",
+    "type": "Place"
+  },
+  "乡城": {
+    "id": "place_xiangcheng",
+    "type": "Place"
+  },
+  "乡城县": {
+    "id": "place_xiangcheng",
+    "type": "Place"
+  },
+  "荥经": {
+    "id": "place_xingjing",
+    "type": "Place"
+  },
+  "荥经县": {
+    "id": "place_xingjing",
+    "type": "Place"
+  },
+  "汉源": {
+    "id": "place_hanyuan",
+    "type": "Place"
+  },
+  "汉源县": {
+    "id": "place_hanyuan",
+    "type": "Place"
+  },
+  "石棉": {
+    "id": "place_shimian",
+    "type": "Place"
+  },
+  "石棉县": {
+    "id": "place_shimian",
+    "type": "Place"
+  },
+  "天全": {
+    "id": "place_tianquan",
+    "type": "Place"
+  },
+  "天全县": {
+    "id": "place_tianquan",
+    "type": "Place"
+  },
+  "芦山": {
+    "id": "place_lushan",
+    "type": "Place"
+  },
+  "芦山县": {
+    "id": "place_lushan",
+    "type": "Place"
+  },
+  "宝兴": {
+    "id": "place_baoxing",
+    "type": "Place"
+  },
+  "宝兴县": {
+    "id": "place_baoxing",
+    "type": "Place"
+  },
+  "莲宝叶则": {
+    "id": "spot_lianbao_yeze",
+    "type": "Spot"
+  },
+  "各莫寺": {
+    "id": "spot_gemosi",
+    "type": "Spot"
+  },
+  "格尔登寺": {
+    "id": "spot_gedengsi",
+    "type": "Spot"
+  },
+  "九曲黄河第一湾": {
+    "id": "spot_jiuquhuanghe",
+    "type": "Spot"
+  },
+  "九曲黄河": {
+    "id": "spot_jiuquhuanghe",
+    "type": "Spot"
+  },
+  "黄河九曲": {
+    "id": "spot_jiuquhuanghe",
+    "type": "Spot"
+  },
+  "红原月亮湾": {
+    "id": "spot_hongyuan_yueliangwan",
+    "type": "Spot"
+  },
+  "月亮湾": {
+    "id": "spot_hongyuan_yueliangwan",
+    "type": "Spot"
+  },
+  "桃坪羌寨": {
+    "id": "spot_taopingqiangzhai",
+    "type": "Spot"
+  },
+  "桃坪": {
+    "id": "spot_taopingqiangzhai",
+    "type": "Spot"
+  },
+  "松潘古城": {
+    "id": "spot_songpan_gucheng",
+    "type": "Spot"
+  },
+  "色须寺": {
+    "id": "spot_sequsi",
+    "type": "Spot"
+  },
+  "巴格玛尼石经墙": {
+    "id": "spot_bagemani",
+    "type": "Spot"
+  },
+  "巴格玛尼": {
+    "id": "spot_bagemani",
+    "type": "Spot"
+  },
+  "玛尼石堆": {
+    "id": "spot_bagemani",
+    "type": "Spot"
+  },
+  "扎溪卡草原": {
+    "id": "spot_zhaxika",
+    "type": "Spot"
+  },
+  "扎溪卡": {
+    "id": "spot_zhaxika",
+    "type": "Spot"
+  },
+  "亚青寺": {
+    "id": "spot_yaqingsi",
+    "type": "Spot"
+  },
+  "亚青": {
+    "id": "spot_yaqingsi",
+    "type": "Spot"
+  },
+  "拉龙措": {
+    "id": "spot_lalongcuo",
+    "type": "Spot"
+  },
+  "拉龙湖": {
+    "id": "spot_lalongcuo",
+    "type": "Spot"
+  },
+  "白玉寺": {
+    "id": "spot_baiyusi",
+    "type": "Spot"
+  },
+  "金沙江第一湾": {
+    "id": "spot_jinshajiangwan",
+    "type": "Spot"
+  },
+  "金沙江大拐弯": {
+    "id": "spot_jinshajiangwan",
+    "type": "Spot"
+  },
+  "太阳谷": {
+    "id": "spot_taiyanggu",
+    "type": "Spot"
+  },
+  "翁甲寺": {
+    "id": "spot_wengjiasi",
+    "type": "Spot"
+  },
+  "白藏房": {
+    "id": "spot_baicangfang",
+    "type": "Spot"
+  },
+  "乡城白藏房": {
+    "id": "spot_baicangfang",
+    "type": "Spot"
+  },
+  "佛珠峡": {
+    "id": "spot_fozhuxia",
+    "type": "Spot"
+  },
+  "桑披岭寺": {
+    "id": "spot_sangpilingsi",
+    "type": "Spot"
+  },
+  "热坑温泉": {
+    "id": "spot_rekengwenquan",
+    "type": "Spot"
+  },
+  "温泉": {
+    "id": "spot_rekengwenquan",
+    "type": "Spot"
+  },
+  "竹巴龙自然保护区": {
+    "id": "spot_zhubalong",
+    "type": "Spot"
+  },
+  "竹巴龙": {
+    "id": "spot_zhubalong",
+    "type": "Spot"
+  },
+  "拉乌山": {
+    "id": "waypoint_lawu",
+    "type": "Waypoint"
+  },
+  "拉乌山垭口": {
+    "id": "waypoint_lawu",
+    "type": "Waypoint"
+  },
+  "觉巴山": {
+    "id": "waypoint_jueba",
+    "type": "Waypoint"
+  },
+  "觉巴山垭口": {
+    "id": "waypoint_jueba",
+    "type": "Waypoint"
+  },
+  "东达山": {
+    "id": "waypoint_dongda",
+    "type": "Waypoint"
+  },
+  "东达山垭口": {
+    "id": "waypoint_dongda",
+    "type": "Waypoint"
+  },
+  "业拉山": {
+    "id": "waypoint_yela",
+    "type": "Waypoint"
+  },
+  "业拉山垭口": {
+    "id": "waypoint_yela",
+    "type": "Waypoint"
+  },
+  "怒江72拐": {
+    "id": "waypoint_yela",
+    "type": "Waypoint"
+  },
+  "怒江72道拐": {
+    "id": "waypoint_yela",
+    "type": "Waypoint"
+  },
+  "安久拉山": {
+    "id": "waypoint_anjiula",
+    "type": "Waypoint"
+  },
+  "安久拉山垭口": {
+    "id": "waypoint_anjiula",
+    "type": "Waypoint"
+  },
+  "兔儿山": {
+    "id": "waypoint_tuershan",
+    "type": "Waypoint"
+  },
+  "兔儿山垭口": {
+    "id": "waypoint_tuershan",
+    "type": "Waypoint"
+  },
+  "格聂": {
+    "id": "waypoint_genezhenshan",
+    "type": "Waypoint"
+  },
+  "格聂垭口": {
+    "id": "waypoint_genezhenshan",
+    "type": "Waypoint"
+  },
+  "格聂神山": {
+    "id": "waypoint_genezhenshan",
+    "type": "Waypoint"
+  },
+  "梦笔山": {
+    "id": "waypoint_mengbishan",
+    "type": "Waypoint"
+  },
+  "梦笔山垭口": {
+    "id": "waypoint_mengbishan",
+    "type": "Waypoint"
+  },
+  "达古冰川垭口": {
+    "id": "waypoint_dagu_bingchuan",
+    "type": "Waypoint"
+  },
+  "乃龙山": {
+    "id": "waypoint_nailongshan",
+    "type": "Waypoint"
+  },
+  "乃龙山垭口": {
+    "id": "waypoint_nailongshan",
+    "type": "Waypoint"
+  },
+  "凤凰山": {
+    "id": "waypoint_houshan",
+    "type": "Waypoint"
+  },
+  "牛背山观景台": {
+    "id": "waypoint_niupeishan",
+    "type": "Waypoint"
+  },
+  "黑石城观景台": {
+    "id": "waypoint_tuofengguan",
+    "type": "Waypoint"
+  },
+  "怒江72拐观景台": {
+    "id": "waypoint_nujiang_72guai",
+    "type": "Waypoint"
+  },
+  "黄河九曲第一湾": {
+    "id": "waypoint_huanghe_jiuqu",
+    "type": "Waypoint"
+  },
+  "黄河九曲第一湾观景台": {
+    "id": "waypoint_huanghe_jiuqu",
+    "type": "Waypoint"
+  },
+  "冷嘎措": {
+    "id": "waypoint_lengcuo",
+    "type": "Waypoint"
+  },
+  "仙女湾": {
+    "id": "waypoint_xiannuowan",
+    "type": "Waypoint"
+  },
+  "仙女湾观景台": {
+    "id": "waypoint_xiannuowan",
+    "type": "Waypoint"
+  },
+  "火药关": {
+    "id": "waypoint_huohuoguan",
+    "type": "Waypoint"
+  },
+  "木雅大寺": {
+    "id": "spot_muyadasi",
+    "type": "Spot"
+  },
+  "木雅金塔": {
+    "id": "spot_muyadasi",
+    "type": "Spot"
+  },
+  "姑弄村": {
+    "id": "place_gunongcun",
+    "type": "Place"
+  },
+  "姑弄": {
+    "id": "place_gunongcun",
+    "type": "Place"
+  }
+}

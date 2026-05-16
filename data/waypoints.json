@@ -1,0 +1,542 @@
+[
+  {
+    "id": "waypoint_zheduoshan",
+    "name": "折多山垭口",
+    "type": "垭口",
+    "altitude": 4298,
+    "altitude_risk": "高",
+    "road_condition": "一般",
+    "season_restriction": [],
+    "lat": 30.0554,
+    "lng": 101.8665
+  },
+  {
+    "id": "waypoint_jianziwan",
+    "name": "剪子弯山",
+    "type": "垭口",
+    "altitude": 4659,
+    "altitude_risk": "高",
+    "road_condition": "一般",
+    "season_restriction": [],
+    "lat": 30.0629,
+    "lng": 101.1234
+  },
+  {
+    "id": "waypoint_kazila",
+    "name": "卡子拉山",
+    "type": "垭口",
+    "altitude": 4718,
+    "altitude_risk": "高",
+    "road_condition": "一般",
+    "season_restriction": [],
+    "lat": 29.9876,
+    "lng": 100.8765
+  },
+  {
+    "id": "waypoint_gaor",
+    "name": "高尔寺山",
+    "type": "垭口",
+    "altitude": 4412,
+    "altitude_risk": "高",
+    "road_condition": "一般",
+    "season_restriction": [],
+    "lat": 30.0321,
+    "lng": 101.5432
+  },
+  {
+    "id": "waypoint_haizi",
+    "name": "海子山垭口",
+    "type": "垭口",
+    "altitude": 4685,
+    "altitude_risk": "高",
+    "road_condition": "较差",
+    "season_restriction": [],
+    "lat": 29.6543,
+    "lng": 100.1234
+  },
+  {
+    "id": "waypoint_balang",
+    "name": "巴朗山垭口",
+    "type": "垭口",
+    "altitude": 4523,
+    "altitude_risk": "高",
+    "road_condition": "一般",
+    "season_restriction": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "lat": 31.0987,
+    "lng": 102.8765
+  },
+  {
+    "id": "waypoint_muo",
+    "name": "磨西隧道",
+    "type": "隧道",
+    "altitude": 1500,
+    "altitude_risk": "低",
+    "road_condition": "良好",
+    "season_restriction": [],
+    "lat": 29.6543,
+    "lng": 102.1234
+  },
+  {
+    "id": "waypoint_luqiao",
+    "name": "泸定桥",
+    "type": "大桥",
+    "altitude": 1300,
+    "altitude_risk": "低",
+    "road_condition": "良好",
+    "season_restriction": [],
+    "lat": 29.9145,
+    "lng": 102.2346
+  },
+  {
+    "id": "waypoint_erglang",
+    "name": "二郎山隧道",
+    "type": "隧道",
+    "altitude": 2200,
+    "altitude_risk": "低",
+    "road_condition": "良好",
+    "season_restriction": [],
+    "lat": 29.87,
+    "lng": 102.27
+  },
+  {
+    "id": "waypoint_zhegu",
+    "name": "鹧鸪山隧道",
+    "type": "隧道",
+    "altitude": 3800,
+    "altitude_risk": "中",
+    "road_condition": "良好",
+    "season_restriction": [],
+    "lat": 31.85,
+    "lng": 102.7
+  },
+  {
+    "id": "waypoint_queershan",
+    "name": "雀儿山隧道",
+    "type": "隧道",
+    "altitude": 4378,
+    "altitude_risk": "高",
+    "road_condition": "良好",
+    "season_restriction": [],
+    "lat": 31.93,
+    "lng": 98.8
+  },
+  {
+    "id": "waypoint_zongbala",
+    "name": "宗巴拉山",
+    "type": "垭口",
+    "altitude": 4170,
+    "altitude_risk": "高",
+    "road_condition": "良好",
+    "season_restriction": [
+      12,
+      1,
+      2
+    ],
+    "lat": 29.92,
+    "lng": 99.28
+  },
+  {
+    "id": "waypoint_mola",
+    "name": "莫拉山",
+    "type": "垭口",
+    "altitude": 4500,
+    "altitude_risk": "高",
+    "road_condition": "一般",
+    "season_restriction": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "lat": 29.7,
+    "lng": 100.35
+  },
+  {
+    "id": "waypoint_bowa",
+    "name": "波瓦山",
+    "type": "垭口",
+    "altitude": 4513,
+    "altitude_risk": "高",
+    "road_condition": "一般",
+    "season_restriction": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "lat": 28.78,
+    "lng": 100.25
+  },
+  {
+    "id": "waypoint_longdeng",
+    "name": "龙灯山",
+    "type": "垭口",
+    "altitude": 4500,
+    "altitude_risk": "高",
+    "road_condition": "较差",
+    "season_restriction": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "lat": 31.05,
+    "lng": 100.55
+  },
+  {
+    "id": "waypoint_laozhe",
+    "name": "老折山",
+    "type": "垭口",
+    "altitude": 3910,
+    "altitude_risk": "中",
+    "road_condition": "一般",
+    "season_restriction": [
+      12,
+      1,
+      2
+    ],
+    "lat": 31.33,
+    "lng": 100.83
+  },
+  {
+    "id": "waypoint_rerlang",
+    "name": "日尔郎山",
+    "type": "垭口",
+    "altitude": 4345,
+    "altitude_risk": "高",
+    "road_condition": "良好",
+    "season_restriction": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "lat": 33.25,
+    "lng": 102.5
+  },
+  {
+    "id": "waypoint_qingshan",
+    "name": "青山垭口",
+    "type": "垭口",
+    "altitude": 3000,
+    "altitude_risk": "中",
+    "road_condition": "良好",
+    "season_restriction": [],
+    "lat": 31.8,
+    "lng": 103.7
+  },
+  {
+    "id": "waypoint_dujuanshan",
+    "name": "杜鹃山",
+    "type": "垭口",
+    "altitude": 4150,
+    "altitude_risk": "高",
+    "road_condition": "一般",
+    "season_restriction": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "lat": 33.18,
+    "lng": 103.85
+  },
+  {
+    "id": "waypoint_changlieshan",
+    "name": "昌列山",
+    "type": "垭口",
+    "altitude": 4300,
+    "altitude_risk": "高",
+    "road_condition": "一般",
+    "season_restriction": [
+      12,
+      1,
+      2
+    ],
+    "lat": 31.6,
+    "lng": 101.95
+  },
+  {
+    "id": "waypoint_jiajin",
+    "name": "夹金山垭口",
+    "type": "垭口",
+    "altitude": 4114,
+    "altitude_risk": "高",
+    "road_condition": "一般",
+    "season_restriction": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "lat": 30.72,
+    "lng": 102.58
+  },
+  {
+    "id": "waypoint_yakexia",
+    "name": "雅克夏雪山",
+    "type": "垭口",
+    "altitude": 4100,
+    "altitude_risk": "高",
+    "road_condition": "较差",
+    "season_restriction": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "lat": 32.5,
+    "lng": 102.5
+  },
+  {
+    "id": "waypoint_daxueshan",
+    "name": "大雪山垭口",
+    "type": "垭口",
+    "altitude": 4618,
+    "altitude_risk": "高",
+    "road_condition": "较差",
+    "season_restriction": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "lat": 31.5,
+    "lng": 100.2
+  },
+  {
+    "id": "waypoint_lawu",
+    "name": "拉乌山垭口",
+    "type": "垭口",
+    "altitude": 4338,
+    "altitude_risk": "高",
+    "road_condition": "一般",
+    "season_restriction": [],
+    "lat": 29.65,
+    "lng": 98.15
+  },
+  {
+    "id": "waypoint_jueba",
+    "name": "觉巴山垭口",
+    "type": "垭口",
+    "altitude": 3911,
+    "altitude_risk": "中",
+    "road_condition": "较差",
+    "season_restriction": [12, 1, 2],
+    "lat": 29.62,
+    "lng": 98.05
+  },
+  {
+    "id": "waypoint_dongda",
+    "name": "东达山垭口",
+    "type": "垭口",
+    "altitude": 5130,
+    "altitude_risk": "极高",
+    "road_condition": "一般",
+    "season_restriction": [11, 12, 1, 2, 3],
+    "lat": 29.55,
+    "lng": 97.65
+  },
+  {
+    "id": "waypoint_yela",
+    "name": "业拉山垭口",
+    "type": "垭口",
+    "altitude": 4658,
+    "altitude_risk": "高",
+    "road_condition": "一般",
+    "season_restriction": [],
+    "lat": 30.05,
+    "lng": 96.85
+  },
+  {
+    "id": "waypoint_anjiula",
+    "name": "安久拉山垭口",
+    "type": "垭口",
+    "altitude": 4468,
+    "altitude_risk": "高",
+    "road_condition": "一般",
+    "season_restriction": [11, 12, 1, 2, 3],
+    "lat": 29.55,
+    "lng": 96.65
+  },
+  {
+    "id": "waypoint_tuershan",
+    "name": "兔儿山垭口",
+    "type": "垭口",
+    "altitude": 4696,
+    "altitude_risk": "高",
+    "road_condition": "一般",
+    "season_restriction": [],
+    "lat": 29.48,
+    "lng": 100.25
+  },
+  {
+    "id": "waypoint_genezhenshan",
+    "name": "格聂垭口",
+    "type": "垭口",
+    "altitude": 4970,
+    "altitude_risk": "高",
+    "road_condition": "较差",
+    "season_restriction": [10, 11, 12, 1, 2, 3, 4],
+    "lat": 29.25,
+    "lng": 99.85
+  },
+  {
+    "id": "waypoint_mengbishan",
+    "name": "梦笔山垭口",
+    "type": "垭口",
+    "altitude": 4075,
+    "altitude_risk": "高",
+    "road_condition": "一般",
+    "season_restriction": [11, 12, 1, 2, 3],
+    "lat": 31.65,
+    "lng": 102.45
+  },
+  {
+    "id": "waypoint_dagu_bingchuan",
+    "name": "达古冰川垭口",
+    "type": "垭口",
+    "altitude": 4860,
+    "altitude_risk": "高",
+    "road_condition": "良好",
+    "season_restriction": [],
+    "lat": 32.55,
+    "lng": 102.65
+  },
+  {
+    "id": "waypoint_nailongshan",
+    "name": "乃龙山垭口",
+    "type": "垭口",
+    "altitude": 4300,
+    "altitude_risk": "高",
+    "road_condition": "一般",
+    "season_restriction": [11, 12, 1, 2, 3],
+    "lat": 31.85,
+    "lng": 100.55
+  },
+  {
+    "id": "waypoint_ziduoshan",
+    "name": "子梅垭口",
+    "type": "垭口",
+    "altitude": 4500,
+    "altitude_risk": "高",
+    "road_condition": "较差",
+    "season_restriction": [11, 12, 1, 2, 3],
+    "lat": 29.55,
+    "lng": 101.75
+  },
+  {
+    "id": "waypoint_yahayakou",
+    "name": "雅哈垭口",
+    "type": "垭口",
+    "altitude": 4568,
+    "altitude_risk": "高",
+    "road_condition": "较差",
+    "season_restriction": [11, 12, 1, 2, 3],
+    "lat": 29.58,
+    "lng": 101.65
+  },
+  {
+    "id": "waypoint_houshan",
+    "name": "翻越凤凰山",
+    "type": "垭口",
+    "altitude": 3700,
+    "altitude_risk": "中",
+    "road_condition": "一般",
+    "season_restriction": [],
+    "lat": 29.75,
+    "lng": 102.0
+  },
+  {
+    "id": "waypoint_niupeishan",
+    "name": "牛背山观景台",
+    "type": "观景台",
+    "altitude": 3666,
+    "altitude_risk": "中",
+    "road_condition": "一般",
+    "season_restriction": [],
+    "lat": 29.75,
+    "lng": 102.25
+  },
+  {
+    "id": "waypoint_tuofengguan",
+    "name": "观景台（黑石城）",
+    "type": "观景台",
+    "altitude": 4300,
+    "altitude_risk": "高",
+    "road_condition": "一般",
+    "season_restriction": [],
+    "lat": 30.05,
+    "lng": 101.55
+  },
+  {
+    "id": "waypoint_nujiang_72guai",
+    "name": "怒江72拐观景台",
+    "type": "观景台",
+    "altitude": 4658,
+    "altitude_risk": "高",
+    "road_condition": "良好",
+    "season_restriction": [],
+    "lat": 30.05,
+    "lng": 96.85
+  },
+  {
+    "id": "waypoint_huanghe_jiuqu",
+    "name": "黄河九曲第一湾观景台",
+    "type": "观景台",
+    "altitude": 3400,
+    "altitude_risk": "中",
+    "road_condition": "良好",
+    "season_restriction": [],
+    "lat": 33.55,
+    "lng": 102.25
+  },
+  {
+    "id": "waypoint_lengcuo",
+    "name": "冷嘎措",
+    "type": "观景台",
+    "altitude": 4500,
+    "altitude_risk": "高",
+    "road_condition": "较差",
+    "season_restriction": [11, 12, 1, 2, 3],
+    "lat": 29.55,
+    "lng": 101.7
+  },
+  {
+    "id": "waypoint_xiannuowan",
+    "name": "仙女湾",
+    "type": "观景台",
+    "altitude": 3500,
+    "altitude_risk": "中",
+    "road_condition": "良好",
+    "season_restriction": [],
+    "lat": 33.55,
+    "lng": 102.65
+  },
+  {
+    "id": "waypoint_huohuoguan",
+    "name": "火药关",
+    "type": "垭口",
+    "altitude": 3800,
+    "altitude_risk": "中",
+    "road_condition": "较差",
+    "season_restriction": [11, 12, 1, 2],
+    "lat": 31.55,
+    "lng": 101.9
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "bdd" : 
+  {
+    "host" : "localhost",
+    "user" : "",
+    "password" : "",
+    "database" : "",
+    "port" : 3306
+  },
+  "tokenKey" : "tokenTest",
+  "mail" : 
+  {
+    "to" : "",
+    "auth_user" : "",
+    "auth_pass" : "",
+    "host" : "",
+    "port" : 0
+  }
+}
